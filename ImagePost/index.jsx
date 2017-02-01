@@ -27,7 +27,7 @@ const ImagePost = () =>
           <div>
             <Image
               src={'https://cdn-images-1.medium.com/max/2000/1*1Kua7bNJfvLlTxWqgxVKfw.jpeg'}
-              width={'220px'}
+              width={'15em'}
               border={'rounded'}
             />
           </div>
@@ -39,13 +39,12 @@ const ImagePost = () =>
             </span>
             <Text size={'small'}>via web</Text>
           </div>
-          <div>
+          <div className={style['post-author']}>
             <span className={style['post-details-author-image']}>
               <Image
                 alt={'Ash'}
                 src={'https://buffer-uploads.s3.amazonaws.com/510521020a19000b6a00001e/a476fed03b1de4e06563d6063d7d3ee0.jpg'}
-                height={'16px'}
-                width={'16px'}
+                width={'1em'}
                 border={'circle'}
               />
             </span>

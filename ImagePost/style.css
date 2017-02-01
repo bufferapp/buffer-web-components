@@ -37,3 +37,7 @@
   display: flex;
   padding: 1em;
 }
+
+.post-author {
+  display: flex;
+}
