@@ -19,6 +19,7 @@ const ImagePost = () =>
             <Image
               src={'https://cdn-images-1.medium.com/max/2000/1*1Kua7bNJfvLlTxWqgxVKfw.jpeg'}
               width={'220px'}
+              border={'rounded'}
             />
           </div>
         </div>
