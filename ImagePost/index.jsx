@@ -17,7 +17,9 @@ const ImagePost = () =>
       </div>
       <div className={style['button-panel']}>
         <Button>Approve Post</Button>
-        <Button secondary>Move to Drafts</Button>
+        <div className={style['bottom-button']}>
+          <Button secondary>Move to Drafts</Button>
+        </div>
       </div>
     </div>
   </div>;
