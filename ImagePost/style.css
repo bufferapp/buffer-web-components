@@ -22,6 +22,9 @@
 
 .post-details {
   display: flex;
+  padding: 1em;
+  background: #FCFCFC;
+  border-top: 1px solid #E6EBEF;
 }
 
 .post-source {
@@ -30,4 +33,5 @@
 
 .post-content {
   display: flex;
+  padding: 1em;
 }

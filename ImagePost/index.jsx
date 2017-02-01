@@ -14,7 +14,7 @@ const ImagePost = () =>
     <Text>Image Post</Text>
     <div className={style['post-container']}>
       <div className={style.post}>
-        <Card>
+        <Card noPadding>
           <div className={style['post-content']}>
             <LinkifiedText>What is a Product Designer? An awesome story by @jgadapee over on Medium! http://buff.ly/1LTbUqv</LinkifiedText>
             <div>
