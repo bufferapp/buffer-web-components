@@ -15,3 +15,15 @@
 .bottom-button {
   margin-top: 0.5em;
 }
+
+.post-icon {
+  margin-right: 0.5em;
+}
+
+.post-details {
+  display: flex;
+}
+
+.post-source {
+  flex-grow: 1;
+}

@@ -2,6 +2,8 @@ import React from 'react';
 import {
   Button,
   Card,
+  Icon,
+  Image,
   Text,
 } from '@bufferapp/components';
 import style from './style.css';
@@ -12,7 +14,25 @@ const ImagePost = () =>
     <div className={style['post-container']}>
       <div className={style.post}>
         <Card>
-          Post
+          <div>Post Meta</div>
+          <div className={style['post-details']}>
+            <div className={style['post-source']}>
+              <span className={style['post-icon']}>
+                <Icon type={'image'} size={'small'} />
+              </span>
+              <Text size={'small'}>via web</Text>
+            </div>
+            <div>
+              <Image
+                alt={'Ash'}
+                src={'https://buffer-uploads.s3.amazonaws.com/510521020a19000b6a00001e/a476fed03b1de4e06563d6063d7d3ee0.jpg'}
+                height={'16px'}
+                width={'16px'}
+                border={'circle'}
+              />
+              <Text size={'small'}>ash@buffer.com</Text>
+            </div>
+          </div>
         </Card>
       </div>
       <div className={style['button-panel']}>
