@@ -1,5 +1,6 @@
 import React from 'react';
 import {
+  Button,
   Card,
   Text,
 } from '@bufferapp/components';
@@ -14,9 +15,10 @@ const ImagePost = () =>
           Post
         </Card>
       </div>
-      <Card>
-        Buttons
-      </Card>
+      <div className={style['button-panel']}>
+        <Button>Approve Post</Button>
+        <Button secondary>Move to Drafts</Button>
+      </div>
     </div>
   </div>;
 

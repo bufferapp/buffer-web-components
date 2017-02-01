@@ -5,3 +5,8 @@
 .post {
   flex-grow: 1;
 }
+
+.button-panel {
+  display: flex;
+  flex-direction: column;
+}
