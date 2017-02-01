@@ -4,7 +4,7 @@
   "description": "UI components for buffer web",
   "main": "index.js",
   "scripts": {
-    "start": "start-storybook -p 9001",
+    "start": "start-storybook -p 9002",
     "deploy-storybook": "storybook-to-ghpages",
     "lint": "./node_modules/eslint/bin/eslint.js . --ignore-pattern coverage .storybook node_modules",
     "test": "npm run lint && jest --coverage",
