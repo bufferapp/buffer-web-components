@@ -1,0 +1,7 @@
+.post-container {
+  display: flex;
+}
+
+.post {
+  flex-grow: 1;
+}
