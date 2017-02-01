@@ -27,3 +27,7 @@
 .post-source {
   flex-grow: 1;
 }
+
+.post-content {
+  display: flex;
+}

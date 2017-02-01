@@ -4,6 +4,7 @@ import {
   Card,
   Icon,
   Image,
+  LinkifiedText,
   Text,
 } from '@bufferapp/components';
 import style from './style.css';
@@ -14,7 +15,15 @@ const ImagePost = () =>
     <div className={style['post-container']}>
       <div className={style.post}>
         <Card>
-          <div>Post Meta</div>
+          <div className={style['post-content']}>
+            <LinkifiedText>What is a Product Designer? An awesome story by @jgadapee over on Medium! http://buff.ly/1LTbUqv</LinkifiedText>
+            <div>
+              <Image
+                src={'https://cdn-images-1.medium.com/max/2000/1*1Kua7bNJfvLlTxWqgxVKfw.jpeg'}
+                width={'220px'}
+              />
+            </div>
+          </div>
           <div className={style['post-details']}>
             <div className={style['post-source']}>
               <span className={style['post-icon']}>
