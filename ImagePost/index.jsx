@@ -55,9 +55,9 @@ const ImagePost = () =>
       </Card>
     </div>
     <div className={style['button-panel']}>
-      <Button>Approve Post</Button>
+      <Button fillContainer>Approve Post</Button>
       <div className={style['bottom-button']}>
-        <Button secondary>Move to Drafts</Button>
+        <Button secondary fillContainer>Move to Drafts</Button>
       </div>
     </div>
   </div>;
