@@ -13,6 +13,10 @@
   display: flex;
 }
 
+.post-icon {
+  color: #59626a;
+}
+
 .post-icon, .post-details-author-image {
   margin-right: 0.5em;
 }
