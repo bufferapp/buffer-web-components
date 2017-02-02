@@ -1,6 +1,5 @@
 import React from 'react';
 import {
-  Button,
   Card,
   Icon,
   Image,
@@ -8,6 +7,7 @@ import {
   Text,
 } from '@bufferapp/components';
 import style from './style.css';
+import PostButtonPanel from '../Shared/PostButtonPanel';
 
 const ImagePost = () =>
   <div className={style['post-container']}>
@@ -53,12 +53,7 @@ const ImagePost = () =>
         </div>
       </Card>
     </div>
-    <div className={style['button-panel']}>
-      <Button fillContainer>Approve Post</Button>
-      <div className={style['bottom-button']}>
-        <Button secondary fillContainer>Move to Drafts</Button>
-      </div>
-    </div>
+    <PostButtonPanel />
   </div>;
 
 export default ImagePost;
