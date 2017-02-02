@@ -27,7 +27,7 @@ const renderDefault = () =>
   </div>;
 
 
-const PostDetails = ({ isHovered }) =>
+const PostDetails = ({ isHovered, profile }) =>
   <div className={style['post-details']}>
     <div className={style['post-source']}>
       {isHovered ? renderHovered() : renderDefault()}
@@ -35,18 +35,23 @@ const PostDetails = ({ isHovered }) =>
     <div className={style['post-author']}>
       <span className={style['post-details-author-image']}>
         <Image
-          alt={'Ash'}
-          src={'https://buffer-uploads.s3.amazonaws.com/510521020a19000b6a00001e/a476fed03b1de4e06563d6063d7d3ee0.jpg'}
+          alt={profile.name}
+          src={profile.avatarUrl}
           width={'1em'}
           border={'circle'}
         />
       </span>
-      <Text size={'small'}>ash@buffer.com</Text>
+      <Text size={'small'}>{profile.email}</Text>
     </div>
   </div>;
 
 PostDetails.propTypes = {
   isHovered: PropTypes.boolean,
+  profile: PropTypes.shape({
+    name: PropTypes.string,
+    avatarUrl: PropTypes.string,
+    email: PropTypes.string,
+  }).isRequired,
 };
 
 PostDetails.defaultProps = {
