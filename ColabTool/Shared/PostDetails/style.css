@@ -1,7 +1,9 @@
 .post-details {
   display: flex;
   padding: 1em;
+  /* use variable */
   background: #FCFCFC;
+  /* use variable */
   border-top: 1px solid #E6EBEF;
 }
 
@@ -14,6 +16,7 @@
 }
 
 .post-icon {
+  /* use variable */
   color: #59626a;
 }
 
