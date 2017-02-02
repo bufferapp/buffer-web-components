@@ -23,3 +23,8 @@
 .post-icon, .post-details-author-image {
   margin-right: 0.5em;
 }
+
+.post-icon-edit {
+  composes: post-icon;
+  margin-left: 0.5em;
+}

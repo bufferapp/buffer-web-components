@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { PropTypes } from 'react';
 import {
   Icon,
   Image,
@@ -6,13 +6,31 @@ import {
 } from '@bufferapp/components';
 import style from './style.css';
 
-const PostDetails = () =>
+const renderHovered = () =>
+  <div>
+    <span className={style['post-icon']}>
+      <Icon type={'x'} size={'small'} />
+    </span>
+    <Text size={'small'}>Delete Post</Text>
+    <span className={style['post-icon-edit']}>
+      <Icon type={'edit'} size={'small'} />
+    </span>
+    <Text size={'small'}>Edit Post</Text>
+  </div>;
+
+const renderDefault = () =>
+  <div>
+    <span className={style['post-icon']}>
+      <Icon type={'image'} size={'small'} />
+    </span>
+    <Text size={'small'}>via web</Text>
+  </div>;
+
+
+const PostDetails = ({ isHovered }) =>
   <div className={style['post-details']}>
     <div className={style['post-source']}>
-      <span className={style['post-icon']}>
-        <Icon type={'image'} size={'small'} />
-      </span>
-      <Text size={'small'}>via web</Text>
+      {isHovered ? renderHovered() : renderDefault()}
     </div>
     <div className={style['post-author']}>
       <span className={style['post-details-author-image']}>
@@ -26,5 +44,13 @@ const PostDetails = () =>
       <Text size={'small'}>ash@buffer.com</Text>
     </div>
   </div>;
+
+PostDetails.propTypes = {
+  isHovered: PropTypes.boolean,
+};
+
+PostDetails.defaultProps = {
+  isHovered: false,
+};
 
 export default PostDetails;

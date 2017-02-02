@@ -5,4 +5,7 @@ import PostDetails from './index';
 storiesOf('PostDetails')
   .add('default', () => (
     <PostDetails />
+  ))
+  .add('isHovered', () => (
+    <PostDetails isHovered />
   ));
