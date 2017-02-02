@@ -1,0 +1,18 @@
+.post-details {
+  display: flex;
+  padding: 1em;
+  background: #FCFCFC;
+  border-top: 1px solid #E6EBEF;
+}
+
+.post-source {
+  flex-grow: 1;
+}
+
+.post-author {
+  display: flex;
+}
+
+.post-icon, .post-details-author-image {
+  margin-right: 0.5em;
+}
