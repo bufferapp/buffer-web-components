@@ -10,8 +10,11 @@ const profile = {
 
 storiesOf('PostDetails')
   .add('default', () => (
-    <PostDetails profile={profile} />
+    <PostDetails profile={profile} postType={'image'} />
   ))
   .add('isHovered', () => (
-    <PostDetails profile={profile} isHovered />
+    <PostDetails profile={profile} postType={'image'} isHovered />
+  ))
+  .add('postType=link', () => (
+    <PostDetails profile={profile} postType={'link'} />
   ));

@@ -26,5 +26,5 @@
 
 .post-icon-edit {
   composes: post-icon;
-  margin-left: 0.5em;
+  margin-left: 2em;
 }

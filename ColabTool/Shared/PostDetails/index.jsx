@@ -18,19 +18,19 @@ const renderHovered = () =>
     <Text size={'small'}>Edit Post</Text>
   </div>;
 
-const renderDefault = () =>
+const renderDefault = postType =>
   <div>
     <span className={style['post-icon']}>
-      <Icon type={'image'} size={'small'} />
+      <Icon type={postType} size={'small'} />
     </span>
     <Text size={'small'}>via web</Text>
   </div>;
 
 
-const PostDetails = ({ isHovered, profile }) =>
+const PostDetails = ({ isHovered, profile, postType }) =>
   <div className={style['post-details']}>
     <div className={style['post-source']}>
-      {isHovered ? renderHovered() : renderDefault()}
+      {isHovered ? renderHovered() : renderDefault(postType)}
     </div>
     <div className={style['post-author']}>
       <span className={style['post-details-author-image']}>
@@ -52,6 +52,7 @@ PostDetails.propTypes = {
     avatarUrl: PropTypes.string,
     email: PropTypes.string,
   }).isRequired,
+  postType: PropTypes.oneOf(['image', 'link']).isRequired,
 };
 
 PostDetails.defaultProps = {
