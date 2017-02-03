@@ -10,6 +10,7 @@ import PostDetails from '../Shared/PostDetails';
 
 const ImagePost = ({
   isConfirmingDelete,
+  isDeleting,
   isHovering,
   imageSrc,
   links,
@@ -42,6 +43,7 @@ const ImagePost = ({
           </div>
         </div>
         <PostDetails
+          isDeleting={isDeleting}
           isConfirmingDelete={isConfirmingDelete}
           isHovering={isHovering}
           onCancelConfirmClick={onCancelConfirmClick}
@@ -62,6 +64,7 @@ const ImagePost = ({
 
 ImagePost.propTypes = {
   isConfirmingDelete: PropTypes.bool,
+  isDeleting: PropTypes.bool,
   isHovering: PropTypes.bool,
   imageSrc: PropTypes.string.isRequired,
   links: PropTypes.arrayOf(
@@ -88,6 +91,7 @@ ImagePost.propTypes = {
 
 ImagePost.defaultProps = {
   isConfirmingDelete: false,
+  isDeleting: false,
   isHovering: false,
   manager: false,
 };
