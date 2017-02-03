@@ -17,7 +17,7 @@ storiesOf('PostDetails')
     <PostDetails
       onCancelConfirmClick={linkTo('PostDetails', 'isHovered')}
       onDeleteClick={linkTo('PostDetails', 'isConfirmingDelete')}
-      onDeleteConfirmClick={action('delete-confirm-click')}
+      onDeleteConfirmClick={linkTo('PostDetails', 'isDeleting')}
       onEditClick={action('edit-click')}
       profile={profile}
       postType={'image'}
@@ -27,7 +27,7 @@ storiesOf('PostDetails')
     <PostDetails
       onCancelConfirmClick={linkTo('PostDetails', 'isHovered')}
       onDeleteClick={linkTo('PostDetails', 'isConfirmingDelete')}
-      onDeleteConfirmClick={action('delete-confirm-click')}
+      onDeleteConfirmClick={linkTo('PostDetails', 'isDeleting')}
       onEditClick={action('edit-click')}
       postType={'image'}
       profile={profile}
@@ -38,7 +38,7 @@ storiesOf('PostDetails')
     <PostDetails
       onCancelConfirmClick={linkTo('PostDetails', 'isHovered')}
       onDeleteClick={linkTo('PostDetails', 'isConfirmingDelete')}
-      onDeleteConfirmClick={action('delete-confirm-click')}
+      onDeleteConfirmClick={linkTo('PostDetails', 'isDeleting')}
       onEditClick={action('edit-click')}
       profile={profile}
       postType={'link'}
@@ -47,11 +47,22 @@ storiesOf('PostDetails')
   .add('isConfirmingDelete', () => (
     <PostDetails
       onDeleteClick={linkTo('PostDetails', 'isConfirmingDelete')}
-      onDeleteConfirmClick={action('delete-confirm-click')}
+      onDeleteConfirmClick={linkTo('PostDetails', 'isDeleting')}
       onCancelConfirmClick={linkTo('PostDetails', 'isHovered')}
       onEditClick={action('edit-click')}
       postType={'image'}
       profile={profile}
       isConfirmingDelete
+    />
+  ))
+  .add('isDeleting', () => (
+    <PostDetails
+      onDeleteClick={linkTo('PostDetails', 'isConfirmingDelete')}
+      onDeleteConfirmClick={linkTo('PostDetails', 'isDeleting')}
+      onCancelConfirmClick={linkTo('PostDetails', 'isHovered')}
+      onEditClick={action('edit-click')}
+      postType={'image'}
+      profile={profile}
+      isDeleting
     />
   ));

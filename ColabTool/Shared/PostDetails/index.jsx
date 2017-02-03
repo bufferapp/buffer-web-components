@@ -7,9 +7,11 @@ import {
 } from '@bufferapp/components';
 import style from './style.css';
 
+/* eslint-disable react/prop-types */
+
 const renderConfirmDelete = ({
-  isConfirmingDelete, // eslint-disable-line react/prop-types
-  onCancelConfirmClick, // eslint-disable-line react/prop-types
+  isConfirmingDelete,
+  onCancelConfirmClick,
 }) => {
   if (isConfirmingDelete) {
     return (
@@ -22,47 +24,71 @@ const renderConfirmDelete = ({
   }
 };
 
+const renderDeleteButton = ({
+  isConfirmingDelete,
+  onDeleteConfirmClick,
+  onDeleteClick,
+}) =>
+  <Button onClick={isConfirmingDelete ? onDeleteConfirmClick : onDeleteClick} noStyle>
+    <span className={isConfirmingDelete ? style['post-confirming-delete'] : undefined}>
+      <span className={style['post-icon']}>
+        <Icon type={'x'} size={'small'} />
+      </span>
+      <Text size={'small'}>{ isConfirmingDelete ? 'Confirm' : 'Delete Post' }</Text>
+    </span>
+  </Button>;
+
 const renderDelete = ({
-  isConfirmingDelete, // eslint-disable-line react/prop-types
-  onCancelConfirmClick, // eslint-disable-line react/prop-types
-  onDeleteConfirmClick, // eslint-disable-line react/prop-types
-  onDeleteClick, // eslint-disable-line react/prop-types
+  isDeleting,
+  isConfirmingDelete,
+  onCancelConfirmClick,
+  onDeleteConfirmClick,
+  onDeleteClick,
 }) =>
   <span>
-    <Button onClick={isConfirmingDelete ? onDeleteConfirmClick : onDeleteClick} noStyle>
-      <span className={isConfirmingDelete ? style['post-confirming-delete'] : undefined}>
-        <span className={style['post-icon']}>
-          <Icon type={'x'} size={'small'} />
-        </span>
-        <Text size={'small'}>{ isConfirmingDelete ? 'Confirm' : 'Delete Post' }</Text>
-      </span>
-    </Button>
+    { !isDeleting ? renderDeleteButton({
+      isConfirmingDelete,
+      onDeleteConfirmClick,
+      onDeleteClick,
+    }) : <Text size={'small'}> Deleting... </Text> }
     {renderConfirmDelete({ isConfirmingDelete, onCancelConfirmClick })}
-  </span>
-  ;
+  </span>;
+
+const renderEdit = ({ isDeleting, onEditClick }) => {
+  if (!isDeleting) {
+    return (
+      <span className={style['post-button-last']}>
+        <Button onClick={onEditClick} noStyle>
+          <span className={style['post-icon']}>
+            <Icon type={'edit'} size={'small'} />
+          </span>
+          <Text size={'small'}>Edit Post</Text>
+        </Button>
+      </span>
+    );
+  }
+};
 
 const renderHovered = ({
-  isConfirmingDelete, // eslint-disable-line react/prop-types
-  onCancelConfirmClick, // eslint-disable-line react/prop-types
-  onDeleteClick, // eslint-disable-line react/prop-types
-  onEditClick, // eslint-disable-line react/prop-types
-  onDeleteConfirmClick, // eslint-disable-line react/prop-types
+  isDeleting,
+  isConfirmingDelete,
+  onCancelConfirmClick,
+  onDeleteClick,
+  onEditClick,
+  onDeleteConfirmClick,
 }) =>
   <div>
     {renderDelete({
+      isDeleting,
       isConfirmingDelete,
       onCancelConfirmClick,
       onDeleteConfirmClick,
       onDeleteClick,
     })}
-    <span className={style['post-button-last']}>
-      <Button onClick={onEditClick} noStyle>
-        <span className={style['post-icon']}>
-          <Icon type={'edit'} size={'small'} />
-        </span>
-        <Text size={'small'}>Edit Post</Text>
-      </Button>
-    </span>
+    {renderEdit({
+      isDeleting,
+      onEditClick,
+    })}
   </div>;
 
 const renderDefault = postType =>
@@ -73,8 +99,10 @@ const renderDefault = postType =>
     <Text size={'small'}>via web</Text>
   </div>;
 
+/* eslint-enable react/prop-types */
 
 const PostDetails = ({
+  isDeleting,
   isHovered,
   isConfirmingDelete,
   onCancelConfirmClick,
@@ -86,7 +114,8 @@ const PostDetails = ({
 }) =>
   <div className={style['post-details']}>
     <div className={style['post-source']}>
-      {isHovered || isConfirmingDelete ? renderHovered({
+      {isHovered || isConfirmingDelete || isDeleting ? renderHovered({
+        isDeleting,
         isConfirmingDelete,
         onCancelConfirmClick,
         onDeleteClick,
@@ -108,6 +137,7 @@ const PostDetails = ({
   </div>;
 
 PostDetails.propTypes = {
+  isDeleting: PropTypes.bool,
   isConfirmingDelete: PropTypes.bool,
   isHovered: PropTypes.bool,
   onCancelConfirmClick: PropTypes.func.isRequired,
@@ -123,6 +153,7 @@ PostDetails.propTypes = {
 };
 
 PostDetails.defaultProps = {
+  isDeleting: false,
   isConfirmingDelete: false,
   isHovered: false,
 };
