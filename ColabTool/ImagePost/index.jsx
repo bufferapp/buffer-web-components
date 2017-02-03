@@ -1,53 +1,89 @@
-import React from 'react';
+import React, { PropTypes } from 'react';
 import {
   Card,
-  Icon,
   Image,
   LinkifiedText,
-  Text,
 } from '@bufferapp/components';
 import style from './style.css';
 import PostButtonPanel from '../Shared/PostButtonPanel';
 import PostDetails from '../Shared/PostDetails';
 
-const ImagePost = () =>
+const ImagePost = ({
+  isHovering,
+  imageSrc,
+  links,
+  manager,
+  onApproveClick,
+  onCancelConfirmClick,
+  onDeleteClick,
+  onDeleteConfirmClick,
+  onEditClick,
+  profile,
+  text,
+}) =>
   <div className={style['post-container']}>
     <div className={style.post}>
       <Card noPadding>
         <div className={style['post-content']}>
           <LinkifiedText
-            links={[{
-              rawString: 'http://buff.ly/1LTbUqv',
-              displayString: 'http://buff.ly/1LTbUqv',
-              url: 'https://austinstartups.com/what-is-a-product-designer-who-cares-eb38fc7afa7b#.i3r34a75x',
-              indices: [74, 96],
-            }]}
+            links={links}
           >
-            {'What is a Product Designer? An awesome story by @jgadapee over on Medium! http://buff.ly/1LTbUqv'}
+            {text}
           </LinkifiedText>
           <div>
             <Image
-              src={'https://cdn-images-1.medium.com/max/2000/1*1Kua7bNJfvLlTxWqgxVKfw.jpeg'}
+              src={imageSrc}
               width={'15em'}
               border={'rounded'}
             />
           </div>
         </div>
         <PostDetails
-          onCancelConfirmClick={() => {}}
-          onDeleteClick={() => {}}
-          onDeleteConfirmClick={() => {}}
-          onEditClick={() => {}}
-          profile={{
-            name: 'Ash',
-            avatarUrl: 'https://buffer-uploads.s3.amazonaws.com/510521020a19000b6a00001e/a476fed03b1de4e06563d6063d7d3ee0.jpg',
-            email: 'ash@buffer.com',
-          }}
+          isHovering={isHovering}
+          onCancelConfirmClick={onCancelConfirmClick}
+          onDeleteClick={onDeleteClick}
+          onDeleteConfirmClick={onDeleteConfirmClick}
+          onEditClick={onEditClick}
+          profile={profile}
           postType={'image'}
         />
       </Card>
     </div>
-    <PostButtonPanel />
+    <PostButtonPanel
+      disabled={isHovering}
+      manager={manager}
+      onApproveClick={onApproveClick}
+    />
   </div>;
+
+ImagePost.propTypes = {
+  isHovering: PropTypes.bool,
+  imageSrc: PropTypes.string.isRequired,
+  links: PropTypes.arrayOf(
+    PropTypes.shape({
+      rawString: PropTypes.string,
+      displayString: PropTypes.string,
+      expandedUrl: PropTypes.string,
+      indices: PropTypes.arrayOf(React.PropTypes.number),
+    }),
+  ).isRequired,
+  manager: PropTypes.bool,
+  onApproveClick: PropTypes.func.isRequired,
+  onCancelConfirmClick: PropTypes.func.isRequired,
+  onDeleteClick: PropTypes.func.isRequired,
+  onDeleteConfirmClick: PropTypes.func.isRequired,
+  onEditClick: PropTypes.func.isRequired,
+  profile: PropTypes.shape({
+    name: PropTypes.string,
+    avatarUrl: PropTypes.string,
+    email: PropTypes.string,
+  }).isRequired,
+  text: PropTypes.string.isRequired,
+};
+
+ImagePost.defaultProps = {
+  isHovering: false,
+  manager: false,
+};
 
 export default ImagePost;

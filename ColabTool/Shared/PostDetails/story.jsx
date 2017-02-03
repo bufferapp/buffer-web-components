@@ -15,7 +15,7 @@ const profile = {
 storiesOf('PostDetails')
   .add('default', () => (
     <PostDetails
-      onCancelConfirmClick={linkTo('PostDetails', 'isHovered')}
+      onCancelConfirmClick={linkTo('PostDetails', 'isHovering')}
       onDeleteClick={linkTo('PostDetails', 'isConfirmingDelete')}
       onDeleteConfirmClick={linkTo('PostDetails', 'isDeleting')}
       onEditClick={action('edit-click')}
@@ -23,20 +23,20 @@ storiesOf('PostDetails')
       postType={'image'}
     />
   ))
-  .add('isHovered', () => (
+  .add('isHovering', () => (
     <PostDetails
-      onCancelConfirmClick={linkTo('PostDetails', 'isHovered')}
+      onCancelConfirmClick={linkTo('PostDetails', 'isHovering')}
       onDeleteClick={linkTo('PostDetails', 'isConfirmingDelete')}
       onDeleteConfirmClick={linkTo('PostDetails', 'isDeleting')}
       onEditClick={action('edit-click')}
       postType={'image'}
       profile={profile}
-      isHovered
+      isHovering
     />
   ))
   .add('postType=link', () => (
     <PostDetails
-      onCancelConfirmClick={linkTo('PostDetails', 'isHovered')}
+      onCancelConfirmClick={linkTo('PostDetails', 'isHovering')}
       onDeleteClick={linkTo('PostDetails', 'isConfirmingDelete')}
       onDeleteConfirmClick={linkTo('PostDetails', 'isDeleting')}
       onEditClick={action('edit-click')}
@@ -48,7 +48,7 @@ storiesOf('PostDetails')
     <PostDetails
       onDeleteClick={linkTo('PostDetails', 'isConfirmingDelete')}
       onDeleteConfirmClick={linkTo('PostDetails', 'isDeleting')}
-      onCancelConfirmClick={linkTo('PostDetails', 'isHovered')}
+      onCancelConfirmClick={linkTo('PostDetails', 'isHovering')}
       onEditClick={action('edit-click')}
       postType={'image'}
       profile={profile}
@@ -59,7 +59,7 @@ storiesOf('PostDetails')
     <PostDetails
       onDeleteClick={linkTo('PostDetails', 'isConfirmingDelete')}
       onDeleteConfirmClick={linkTo('PostDetails', 'isDeleting')}
-      onCancelConfirmClick={linkTo('PostDetails', 'isHovered')}
+      onCancelConfirmClick={linkTo('PostDetails', 'isHovering')}
       onEditClick={action('edit-click')}
       postType={'image'}
       profile={profile}
