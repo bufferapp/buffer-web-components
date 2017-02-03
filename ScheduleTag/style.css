@@ -1,0 +1,26 @@
+@import '@bufferapp/components/layout.css';
+@import '@bufferapp/components/variables.css';
+
+.scheduleTag {
+    position: relative;
+    background-color: var(--curious-blue);
+    color: var(--white);
+    padding: 0.5em;
+    display: inline-block;
+    border-radius: var(--border-radius) 0 0 var(--border-radius);
+}
+
+.scheduleTag span {
+    color: var(--white);
+}
+
+.arrow {
+    position: absolute;
+    right: -1.25em;
+    width: 0;
+    height: 0;
+    top: 0;
+    border-top: 1.25em solid transparent;
+    border-bottom: 1.25em solid transparent;
+    border-left: 1.25em solid var(--curious-blue);
+}
