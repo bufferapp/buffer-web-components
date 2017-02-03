@@ -25,11 +25,13 @@ const ImagePost = ({
     <div className={style.post}>
       <Card noPadding>
         <div className={style['post-content']}>
-          <LinkifiedText
-            links={links}
-          >
-            {text}
-          </LinkifiedText>
+          <span className={style['post-content-text']}>
+            <LinkifiedText
+              links={links}
+            >
+              {text}
+            </LinkifiedText>
+          </span>
           <div>
             <Image
               src={imageSrc}
