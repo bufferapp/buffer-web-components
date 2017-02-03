@@ -32,7 +32,7 @@ storiesOf('ImagePost')
       text={text}
       onMouseEnter={linkTo('ImagePost', 'hovered')}
       onMouseLeave={linkTo('ImagePost', 'default')}
-      onApproveClick={action('approve-click')}
+      onApproveClick={linkTo('ImagePost', 'isWorking')}
       onCancelConfirmClick={linkTo('ImagePost', 'hovered')}
       onDeleteClick={linkTo('ImagePost', 'isConfirmingDelete')}
       onDeleteConfirmClick={linkTo('ImagePost', 'isDeleting')}
@@ -45,8 +45,8 @@ storiesOf('ImagePost')
       links={links}
       profile={profile}
       text={text}
-      onMouseEnter={linkTo('ImagePost', 'hovered')}
-      onMouseLeave={linkTo('ImagePost', 'default')}
+      onMouseEnter={action('on-mouse-enter')}
+      onMouseLeave={action('on-mouse-leave')}
       onApproveClick={action('approve-click')}
       onCancelConfirmClick={action('cancel-confirm-click')}
       onDeleteClick={action('delete-click')}
@@ -63,7 +63,7 @@ storiesOf('ImagePost')
       text={text}
       onMouseEnter={linkTo('ImagePost', 'hovered')}
       onMouseLeave={linkTo('ImagePost', 'default')}
-      onApproveClick={action('approve-click')}
+      onApproveClick={linkTo('ImagePost', 'isWorking')}
       onCancelConfirmClick={linkTo('ImagePost', 'hovered')}
       onDeleteClick={linkTo('ImagePost', 'isConfirmingDelete')}
       onDeleteConfirmClick={linkTo('ImagePost', 'isDeleting')}
@@ -79,7 +79,7 @@ storiesOf('ImagePost')
       text={text}
       onMouseEnter={linkTo('ImagePost', 'hovered')}
       onMouseLeave={linkTo('ImagePost', 'default')}
-      onApproveClick={action('approve-click')}
+      onApproveClick={linkTo('ImagePost', 'isWorking')}
       onCancelConfirmClick={linkTo('ImagePost', 'hovered')}
       onDeleteClick={linkTo('ImagePost', 'isConfirmingDelete')}
       onDeleteConfirmClick={linkTo('ImagePost', 'isDeleting')}
@@ -95,11 +95,27 @@ storiesOf('ImagePost')
       text={text}
       onMouseEnter={linkTo('ImagePost', 'hovered')}
       onMouseLeave={linkTo('ImagePost', 'default')}
-      onApproveClick={action('approve-click')}
+      onApproveClick={linkTo('ImagePost', 'isWorking')}
       onCancelConfirmClick={linkTo('ImagePost', 'hovered')}
       onDeleteClick={linkTo('ImagePost', 'isConfirmingDelete')}
       onDeleteConfirmClick={linkTo('ImagePost', 'isDeleting')}
       onEditClick={action('edit-click')}
       isDeleting
+    />
+  ))
+  .add('isWorking', () => (
+    <ImagePost
+      imageSrc={imageSrc}
+      links={links}
+      profile={profile}
+      text={text}
+      onMouseEnter={linkTo('ImagePost', 'hovered')}
+      onMouseLeave={linkTo('ImagePost', 'default')}
+      onApproveClick={linkTo('ImagePost', 'isWorking')}
+      onCancelConfirmClick={linkTo('ImagePost', 'hovered')}
+      onDeleteClick={linkTo('ImagePost', 'isConfirmingDelete')}
+      onDeleteConfirmClick={linkTo('ImagePost', 'isDeleting')}
+      onEditClick={action('edit-click')}
+      isWorking
     />
   ));

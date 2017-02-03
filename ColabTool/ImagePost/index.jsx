@@ -11,6 +11,7 @@ import PostDetails from '../Shared/PostDetails';
 const ImagePost = ({
   isConfirmingDelete,
   isDeleting,
+  isWorking,
   hovered,
   imageSrc,
   links,
@@ -66,12 +67,14 @@ const ImagePost = ({
       disabled={hovered || isConfirmingDelete || isDeleting}
       manager={manager}
       onApproveClick={onApproveClick}
+      isWorking={isWorking}
     />
   </div>;
 
 ImagePost.propTypes = {
   isConfirmingDelete: PropTypes.bool,
   isDeleting: PropTypes.bool,
+  isWorking: PropTypes.bool,
   hovered: PropTypes.bool,
   imageSrc: PropTypes.string.isRequired,
   links: PropTypes.arrayOf(
@@ -101,6 +104,7 @@ ImagePost.propTypes = {
 ImagePost.defaultProps = {
   isConfirmingDelete: false,
   isDeleting: false,
+  isWorking: false,
   hovered: false,
   manager: false,
 };
