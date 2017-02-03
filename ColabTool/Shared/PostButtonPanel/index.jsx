@@ -4,12 +4,12 @@ import {
 } from '@bufferapp/components';
 import style from './style.css';
 
-const calculateButtonText = ({ manager, working }) => {
-  if (manager && !working) {
+const calculateButtonText = ({ manager, isWorking }) => {
+  if (manager && !isWorking) {
     return 'Approve';
   } else if (manager) {
     return 'Approving ...';
-  } else if (!working) {
+  } else if (!isWorking) {
     return 'Request Approval';
   }
   return 'Requesting Approval ...';
@@ -19,15 +19,15 @@ const PostButtonPanel = ({
   disabled,
   manager,
   onApproveClick,
-  working,
+  isWorking,
 }) =>
   <div className={style['button-panel']}>
     <Button
       onClick={() => onApproveClick({ manager })}
-      disabled={working || disabled}
+      disabled={isWorking || disabled}
       fillContainer
     >
-      {calculateButtonText({ manager, working })}
+      {calculateButtonText({ manager, isWorking })}
     </Button>
   </div>;
 
@@ -35,13 +35,13 @@ PostButtonPanel.propTypes = {
   disabled: PropTypes.bool,
   manager: PropTypes.bool,
   onApproveClick: PropTypes.func.isRequired,
-  working: PropTypes.bool,
+  isWorking: PropTypes.bool,
 };
 
 PostButtonPanel.defaultProps = {
   disabled: false,
   manager: false,
-  working: false,
+  isWorking: false,
 };
 
 export default PostButtonPanel;

@@ -6,26 +6,26 @@ import PostButtonPanel from './index';
 storiesOf('PostButtonPanel')
   .add('member', () => (
     <PostButtonPanel
-      onApproveClick={linkTo('PostButtonPanel', 'member, working')}
+      onApproveClick={linkTo('PostButtonPanel', 'member, isWorking')}
     />
   ))
-  .add('member, working', () => (
+  .add('member, isWorking', () => (
     <PostButtonPanel
       onApproveClick={action('approve-click')}
-      working
+      isWorking
     />
   ))
   .add('manager', () => (
     <PostButtonPanel
-      onApproveClick={linkTo('PostButtonPanel', 'manager, working')}
+      onApproveClick={linkTo('PostButtonPanel', 'manager, isWorking')}
       manager
     />
   ))
-  .add('manager, working', () => (
+  .add('manager, isWorking', () => (
     <PostButtonPanel
       onApproveClick={action('approve-click')}
       manager
-      working
+      isWorking
     />
   ))
   .add('disabled', () => (
