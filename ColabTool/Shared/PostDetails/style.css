@@ -3,10 +3,8 @@
 .post-details {
   display: flex;
   padding: 1em;
-  /* use variable */
   background: #FCFCFC;
-  /* use variable */
-  border-top: 1px solid #E6EBEF;
+  border-top: var(--border-width) solid var(--mystic);
 }
 
 .post-source {
@@ -18,8 +16,7 @@
 }
 
 .post-icon {
-  /* use variable */
-  color: #59626a;
+  color: var(--shuttle-gray);
 }
 
 .post-icon, .post-details-author-image {
