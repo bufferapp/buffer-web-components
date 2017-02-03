@@ -13,11 +13,18 @@ const profile = {
 
 storiesOf('PostDetails')
   .add('default', () => (
-    <PostDetails profile={profile} postType={'image'} />
+    <PostDetails
+      onDeleteClick={action('delete-click')}
+      onDeleteConfirmClick={action('delete-confirm-click')}
+      onEditClick={action('edit-click')}
+      profile={profile}
+      postType={'image'}
+    />
   ))
   .add('isHovered', () => (
     <PostDetails
       onDeleteClick={action('delete-click')}
+      onDeleteConfirmClick={action('delete-confirm-click')}
       onEditClick={action('edit-click')}
       postType={'image'}
       profile={profile}
@@ -25,5 +32,22 @@ storiesOf('PostDetails')
     />
   ))
   .add('postType=link', () => (
-    <PostDetails profile={profile} postType={'link'} />
+    <PostDetails
+      onDeleteClick={action('delete-click')}
+      onDeleteConfirmClick={action('delete-confirm-click')}
+      onEditClick={action('edit-click')}
+      profile={profile}
+      postType={'link'}
+    />
+  ))
+  .add('isConfirmingDelete', () => (
+    <PostDetails
+      onDeleteClick={action('delete-click')}
+      onDeleteConfirmClick={action('delete-confirm-click')}
+      onEditClick={action('edit-click')}
+      postType={'image'}
+      profile={profile}
+      isHovered
+      isConfirmingDelete
+    />
   ));

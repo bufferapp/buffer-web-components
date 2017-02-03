@@ -7,13 +7,20 @@ import {
 } from '@bufferapp/components';
 import style from './style.css';
 
-const renderHovered = (onDeleteClick, onEditClick) =>
+const renderHovered = ({
+  isConfirmingDelete, // eslint-disable-line react/prop-types
+  onDeleteClick, // eslint-disable-line react/prop-types
+  onEditClick, // eslint-disable-line react/prop-types
+  onDeleteConfirmClick, // eslint-disable-line react/prop-types
+}) =>
   <div>
-    <Button onClick={onDeleteClick} noStyle>
-      <span className={style['post-icon']}>
-        <Icon type={'x'} size={'small'} />
+    <Button onClick={isConfirmingDelete ? onDeleteConfirmClick : onDeleteClick} noStyle>
+      <span className={isConfirmingDelete ? style['post-confirming-delete'] : undefined}>
+        <span className={style['post-icon']}>
+          <Icon type={'x'} size={'small'} />
+        </span>
+        <Text size={'small'}>{ isConfirmingDelete ? 'Confirm Delete' : 'Delete Post' }</Text>
       </span>
-      <Text size={'small'}>Delete Post</Text>
     </Button>
     <span className={style['post-button-last']}>
       <Button onClick={onEditClick} noStyle>
@@ -36,14 +43,21 @@ const renderDefault = postType =>
 
 const PostDetails = ({
   isHovered,
+  isConfirmingDelete,
   onDeleteClick,
+  onDeleteConfirmClick,
   onEditClick,
   profile,
   postType,
 }) =>
   <div className={style['post-details']}>
     <div className={style['post-source']}>
-      {isHovered ? renderHovered(onDeleteClick, onEditClick) : renderDefault(postType)}
+      {isHovered ? renderHovered({
+        isConfirmingDelete,
+        onDeleteClick,
+        onEditClick,
+        onDeleteConfirmClick,
+      }) : renderDefault(postType)}
     </div>
     <div className={style['post-author']}>
       <span className={style['post-details-author-image']}>
@@ -59,9 +73,11 @@ const PostDetails = ({
   </div>;
 
 PostDetails.propTypes = {
-  isHovered: PropTypes.boolean,
-  onDeleteClick: PropTypes.func,
-  onEditClick: PropTypes.func,
+  isConfirmingDelete: PropTypes.bool,
+  isHovered: PropTypes.bool,
+  onDeleteClick: PropTypes.func.isRequired,
+  onDeleteConfirmClick: PropTypes.func.isRequired,
+  onEditClick: PropTypes.func.isRequired,
   profile: PropTypes.shape({
     name: PropTypes.string,
     avatarUrl: PropTypes.string,
@@ -71,6 +87,7 @@ PostDetails.propTypes = {
 };
 
 PostDetails.defaultProps = {
+  isConfirmingDelete: false,
   isHovered: false,
 };
 

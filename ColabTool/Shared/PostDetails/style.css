@@ -1,3 +1,5 @@
+@import '@bufferapp/components/variables.css';
+
 .post-details {
   display: flex;
   padding: 1em;
@@ -26,4 +28,9 @@
 
 .post-button-last {
   margin-left: 2em;
+}
+
+.post-confirming-delete > .post-icon,
+.post-confirming-delete > span {
+  color: var(--torch-red);
 }
