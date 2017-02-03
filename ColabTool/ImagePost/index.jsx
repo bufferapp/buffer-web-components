@@ -8,6 +8,7 @@ import {
 } from '@bufferapp/components';
 import style from './style.css';
 import PostButtonPanel from '../Shared/PostButtonPanel';
+import PostDetails from '../Shared/PostDetails';
 
 const ImagePost = () =>
   <div className={style['post-container']}>
@@ -32,25 +33,18 @@ const ImagePost = () =>
             />
           </div>
         </div>
-        <div className={style['post-details']}>
-          <div className={style['post-source']}>
-            <span className={style['post-icon']}>
-              <Icon type={'image'} size={'small'} />
-            </span>
-            <Text size={'small'}>via web</Text>
-          </div>
-          <div className={style['post-author']}>
-            <span className={style['post-details-author-image']}>
-              <Image
-                alt={'Ash'}
-                src={'https://buffer-uploads.s3.amazonaws.com/510521020a19000b6a00001e/a476fed03b1de4e06563d6063d7d3ee0.jpg'}
-                width={'1em'}
-                border={'circle'}
-              />
-            </span>
-            <Text size={'small'}>ash@buffer.com</Text>
-          </div>
-        </div>
+        <PostDetails
+          onCancelConfirmClick={() => {}}
+          onDeleteClick={() => {}}
+          onDeleteConfirmClick={() => {}}
+          onEditClick={() => {}}
+          profile={{
+            name: 'Ash',
+            avatarUrl: 'https://buffer-uploads.s3.amazonaws.com/510521020a19000b6a00001e/a476fed03b1de4e06563d6063d7d3ee0.jpg',
+            email: 'ash@buffer.com',
+          }}
+          postType={'image'}
+        />
       </Card>
     </div>
     <PostButtonPanel />
