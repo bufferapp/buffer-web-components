@@ -3,6 +3,7 @@ import {
   storiesOf,
   action,
 } from '@kadira/storybook';
+import { linkTo } from '@kadira/storybook-addon-links';
 import PostDetails from './index';
 
 const profile = {
@@ -14,7 +15,8 @@ const profile = {
 storiesOf('PostDetails')
   .add('default', () => (
     <PostDetails
-      onDeleteClick={action('delete-click')}
+      onCancelConfirmClick={linkTo('PostDetails', 'isHovered')}
+      onDeleteClick={linkTo('PostDetails', 'isConfirmingDelete')}
       onDeleteConfirmClick={action('delete-confirm-click')}
       onEditClick={action('edit-click')}
       profile={profile}
@@ -23,7 +25,8 @@ storiesOf('PostDetails')
   ))
   .add('isHovered', () => (
     <PostDetails
-      onDeleteClick={action('delete-click')}
+      onCancelConfirmClick={linkTo('PostDetails', 'isHovered')}
+      onDeleteClick={linkTo('PostDetails', 'isConfirmingDelete')}
       onDeleteConfirmClick={action('delete-confirm-click')}
       onEditClick={action('edit-click')}
       postType={'image'}
@@ -33,7 +36,8 @@ storiesOf('PostDetails')
   ))
   .add('postType=link', () => (
     <PostDetails
-      onDeleteClick={action('delete-click')}
+      onCancelConfirmClick={linkTo('PostDetails', 'isHovered')}
+      onDeleteClick={linkTo('PostDetails', 'isConfirmingDelete')}
       onDeleteConfirmClick={action('delete-confirm-click')}
       onEditClick={action('edit-click')}
       profile={profile}
@@ -42,12 +46,12 @@ storiesOf('PostDetails')
   ))
   .add('isConfirmingDelete', () => (
     <PostDetails
-      onDeleteClick={action('delete-click')}
+      onDeleteClick={linkTo('PostDetails', 'isConfirmingDelete')}
       onDeleteConfirmClick={action('delete-confirm-click')}
+      onCancelConfirmClick={linkTo('PostDetails', 'isHovered')}
       onEditClick={action('edit-click')}
       postType={'image'}
       profile={profile}
-      isHovered
       isConfirmingDelete
     />
   ));

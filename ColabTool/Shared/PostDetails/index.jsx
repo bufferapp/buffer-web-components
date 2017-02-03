@@ -7,21 +7,54 @@ import {
 } from '@bufferapp/components';
 import style from './style.css';
 
-const renderHovered = ({
+const renderConfirmDelete = ({
   isConfirmingDelete, // eslint-disable-line react/prop-types
-  onDeleteClick, // eslint-disable-line react/prop-types
-  onEditClick, // eslint-disable-line react/prop-types
+  onCancelConfirmClick, // eslint-disable-line react/prop-types
+}) => {
+  if (isConfirmingDelete) {
+    return (
+      <span className={style['post-cancel-delete']}>
+        <Button onClick={onCancelConfirmClick} noStyle>
+          <Text size={'small'}>Cancel</Text>
+        </Button>
+      </span>
+    );
+  }
+};
+
+const renderDelete = ({
+  isConfirmingDelete, // eslint-disable-line react/prop-types
+  onCancelConfirmClick, // eslint-disable-line react/prop-types
   onDeleteConfirmClick, // eslint-disable-line react/prop-types
+  onDeleteClick, // eslint-disable-line react/prop-types
 }) =>
-  <div>
+  <span>
     <Button onClick={isConfirmingDelete ? onDeleteConfirmClick : onDeleteClick} noStyle>
       <span className={isConfirmingDelete ? style['post-confirming-delete'] : undefined}>
         <span className={style['post-icon']}>
           <Icon type={'x'} size={'small'} />
         </span>
-        <Text size={'small'}>{ isConfirmingDelete ? 'Confirm Delete' : 'Delete Post' }</Text>
+        <Text size={'small'}>{ isConfirmingDelete ? 'Confirm' : 'Delete Post' }</Text>
       </span>
     </Button>
+    {renderConfirmDelete({ isConfirmingDelete, onCancelConfirmClick })}
+  </span>
+  ;
+
+const renderHovered = ({
+  isConfirmingDelete, // eslint-disable-line react/prop-types
+  onCancelConfirmClick, // eslint-disable-line react/prop-types
+  onDeleteClick, // eslint-disable-line react/prop-types
+  onEditClick, // eslint-disable-line react/prop-types
+  onDeleteConfirmClick, // eslint-disable-line react/prop-types
+}) =>
+  <div>
+    {renderDelete({
+      isConfirmingDelete,
+      onCancelConfirmClick,
+      onDeleteConfirmClick,
+      onDeleteClick,
+    })}
     <span className={style['post-button-last']}>
       <Button onClick={onEditClick} noStyle>
         <span className={style['post-icon']}>
@@ -44,6 +77,7 @@ const renderDefault = postType =>
 const PostDetails = ({
   isHovered,
   isConfirmingDelete,
+  onCancelConfirmClick,
   onDeleteClick,
   onDeleteConfirmClick,
   onEditClick,
@@ -52,8 +86,9 @@ const PostDetails = ({
 }) =>
   <div className={style['post-details']}>
     <div className={style['post-source']}>
-      {isHovered ? renderHovered({
+      {isHovered || isConfirmingDelete ? renderHovered({
         isConfirmingDelete,
+        onCancelConfirmClick,
         onDeleteClick,
         onEditClick,
         onDeleteConfirmClick,
@@ -75,6 +110,7 @@ const PostDetails = ({
 PostDetails.propTypes = {
   isConfirmingDelete: PropTypes.bool,
   isHovered: PropTypes.bool,
+  onCancelConfirmClick: PropTypes.func.isRequired,
   onDeleteClick: PropTypes.func.isRequired,
   onDeleteConfirmClick: PropTypes.func.isRequired,
   onEditClick: PropTypes.func.isRequired,

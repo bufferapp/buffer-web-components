@@ -34,3 +34,7 @@
 .post-confirming-delete > span {
   color: var(--torch-red);
 }
+
+.post-cancel-delete {
+  margin-left: 0.5em;
+}
