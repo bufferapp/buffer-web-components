@@ -9,6 +9,7 @@ import PostButtonPanel from '../Shared/PostButtonPanel';
 import PostDetails from '../Shared/PostDetails';
 
 const ImagePost = ({
+  isConfirmingDelete,
   isHovering,
   imageSrc,
   links,
@@ -41,6 +42,7 @@ const ImagePost = ({
           </div>
         </div>
         <PostDetails
+          isConfirmingDelete={isConfirmingDelete}
           isHovering={isHovering}
           onCancelConfirmClick={onCancelConfirmClick}
           onDeleteClick={onDeleteClick}
@@ -52,13 +54,14 @@ const ImagePost = ({
       </Card>
     </div>
     <PostButtonPanel
-      disabled={isHovering}
+      disabled={isHovering || isConfirmingDelete}
       manager={manager}
       onApproveClick={onApproveClick}
     />
   </div>;
 
 ImagePost.propTypes = {
+  isConfirmingDelete: PropTypes.bool,
   isHovering: PropTypes.bool,
   imageSrc: PropTypes.string.isRequired,
   links: PropTypes.arrayOf(
@@ -84,6 +87,7 @@ ImagePost.propTypes = {
 };
 
 ImagePost.defaultProps = {
+  isConfirmingDelete: false,
   isHovering: false,
   manager: false,
 };
