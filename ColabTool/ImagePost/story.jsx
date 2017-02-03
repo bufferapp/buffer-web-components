@@ -3,6 +3,7 @@ import {
   storiesOf,
   action,
 } from '@kadira/storybook';
+import { linkTo } from '@kadira/storybook-addon-links';
 import ImagePost from './index';
 
 const links = [{
@@ -30,9 +31,9 @@ storiesOf('ImagePost')
       profile={profile}
       text={text}
       onApproveClick={action('approve-click')}
-      onCancelConfirmClick={action('cancel-confirm-click')}
-      onDeleteClick={action('delete-click')}
-      onDeleteConfirmClick={action('delete-confirm-click')}
+      onCancelConfirmClick={linkTo('ImagePost', 'isHovering')}
+      onDeleteClick={linkTo('ImagePost', 'isConfirmingDelete')}
+      onDeleteConfirmClick={linkTo('ImagePost', 'isDeleting')}
       onEditClick={action('edit-click')}
     />
   ))
@@ -57,9 +58,9 @@ storiesOf('ImagePost')
       profile={profile}
       text={text}
       onApproveClick={action('approve-click')}
-      onCancelConfirmClick={action('cancel-confirm-click')}
-      onDeleteClick={action('delete-click')}
-      onDeleteConfirmClick={action('delete-confirm-click')}
+      onCancelConfirmClick={linkTo('ImagePost', 'isHovering')}
+      onDeleteClick={linkTo('ImagePost', 'isConfirmingDelete')}
+      onDeleteConfirmClick={linkTo('ImagePost', 'isDeleting')}
       onEditClick={action('edit-click')}
       isHovering
     />
@@ -71,9 +72,9 @@ storiesOf('ImagePost')
       profile={profile}
       text={text}
       onApproveClick={action('approve-click')}
-      onCancelConfirmClick={action('cancel-confirm-click')}
-      onDeleteClick={action('delete-click')}
-      onDeleteConfirmClick={action('delete-confirm-click')}
+      onCancelConfirmClick={linkTo('ImagePost', 'isHovering')}
+      onDeleteClick={linkTo('ImagePost', 'isConfirmingDelete')}
+      onDeleteConfirmClick={linkTo('ImagePost', 'isDeleting')}
       onEditClick={action('edit-click')}
       isConfirmingDelete
     />
@@ -85,9 +86,9 @@ storiesOf('ImagePost')
       profile={profile}
       text={text}
       onApproveClick={action('approve-click')}
-      onCancelConfirmClick={action('cancel-confirm-click')}
-      onDeleteClick={action('delete-click')}
-      onDeleteConfirmClick={action('delete-confirm-click')}
+      onCancelConfirmClick={linkTo('ImagePost', 'isHovering')}
+      onDeleteClick={linkTo('ImagePost', 'isConfirmingDelete')}
+      onDeleteConfirmClick={linkTo('ImagePost', 'isDeleting')}
       onEditClick={action('edit-click')}
       isDeleting
     />

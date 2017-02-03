@@ -56,7 +56,7 @@ const ImagePost = ({
       </Card>
     </div>
     <PostButtonPanel
-      disabled={isHovering || isConfirmingDelete}
+      disabled={isHovering || isConfirmingDelete || isDeleting}
       manager={manager}
       onApproveClick={onApproveClick}
     />
