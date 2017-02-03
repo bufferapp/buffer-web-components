@@ -24,7 +24,6 @@
   margin-right: 0.5em;
 }
 
-.post-icon-edit {
-  composes: post-icon;
+.post-button-last {
   margin-left: 2em;
 }

@@ -1,5 +1,8 @@
 import React from 'react';
-import { storiesOf } from '@kadira/storybook';
+import {
+  storiesOf,
+  action,
+} from '@kadira/storybook';
 import PostDetails from './index';
 
 const profile = {
@@ -13,7 +16,13 @@ storiesOf('PostDetails')
     <PostDetails profile={profile} postType={'image'} />
   ))
   .add('isHovered', () => (
-    <PostDetails profile={profile} postType={'image'} isHovered />
+    <PostDetails
+      onDeleteClick={action('delete-click')}
+      onEditClick={action('edit-click')}
+      postType={'image'}
+      profile={profile}
+      isHovered
+    />
   ))
   .add('postType=link', () => (
     <PostDetails profile={profile} postType={'link'} />
