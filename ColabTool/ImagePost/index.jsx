@@ -11,7 +11,7 @@ import PostDetails from '../Shared/PostDetails';
 const ImagePost = ({
   isConfirmingDelete,
   isDeleting,
-  isHovering,
+  hovered,
   imageSrc,
   links,
   manager,
@@ -28,6 +28,7 @@ const ImagePost = ({
   <div className={style['post-container']}>
     <div className={style.post}>
       <Card
+        hovered={hovered}
         onMouseEnter={onMouseEnter}
         onMouseLeave={onMouseLeave}
         noPadding
@@ -51,7 +52,7 @@ const ImagePost = ({
         <PostDetails
           isDeleting={isDeleting}
           isConfirmingDelete={isConfirmingDelete}
-          isHovering={isHovering}
+          hovered={hovered}
           onCancelConfirmClick={onCancelConfirmClick}
           onDeleteClick={onDeleteClick}
           onDeleteConfirmClick={onDeleteConfirmClick}
@@ -62,7 +63,7 @@ const ImagePost = ({
       </Card>
     </div>
     <PostButtonPanel
-      disabled={isHovering || isConfirmingDelete || isDeleting}
+      disabled={hovered || isConfirmingDelete || isDeleting}
       manager={manager}
       onApproveClick={onApproveClick}
     />
@@ -71,7 +72,7 @@ const ImagePost = ({
 ImagePost.propTypes = {
   isConfirmingDelete: PropTypes.bool,
   isDeleting: PropTypes.bool,
-  isHovering: PropTypes.bool,
+  hovered: PropTypes.bool,
   imageSrc: PropTypes.string.isRequired,
   links: PropTypes.arrayOf(
     PropTypes.shape({
@@ -100,7 +101,7 @@ ImagePost.propTypes = {
 ImagePost.defaultProps = {
   isConfirmingDelete: false,
   isDeleting: false,
-  isHovering: false,
+  hovered: false,
   manager: false,
 };
 

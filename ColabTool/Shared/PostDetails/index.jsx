@@ -103,7 +103,7 @@ const renderDefault = postType =>
 
 const PostDetails = ({
   isDeleting,
-  isHovering,
+  hovered,
   isConfirmingDelete,
   onCancelConfirmClick,
   onDeleteClick,
@@ -114,7 +114,7 @@ const PostDetails = ({
 }) =>
   <div className={style['post-details']}>
     <div className={style['post-source']}>
-      {isHovering || isConfirmingDelete || isDeleting ? renderHovered({
+      {hovered || isConfirmingDelete || isDeleting ? renderHovered({
         isDeleting,
         isConfirmingDelete,
         onCancelConfirmClick,
@@ -139,7 +139,7 @@ const PostDetails = ({
 PostDetails.propTypes = {
   isDeleting: PropTypes.bool,
   isConfirmingDelete: PropTypes.bool,
-  isHovering: PropTypes.bool,
+  hovered: PropTypes.bool,
   onCancelConfirmClick: PropTypes.func.isRequired,
   onDeleteClick: PropTypes.func.isRequired,
   onDeleteConfirmClick: PropTypes.func.isRequired,
@@ -155,7 +155,7 @@ PostDetails.propTypes = {
 PostDetails.defaultProps = {
   isDeleting: false,
   isConfirmingDelete: false,
-  isHovering: false,
+  hovered: false,
 };
 
 export default PostDetails;

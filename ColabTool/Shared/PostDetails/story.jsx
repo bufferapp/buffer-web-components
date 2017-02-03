@@ -15,7 +15,7 @@ const profile = {
 storiesOf('PostDetails')
   .add('default', () => (
     <PostDetails
-      onCancelConfirmClick={linkTo('PostDetails', 'isHovering')}
+      onCancelConfirmClick={linkTo('PostDetails', 'hovered')}
       onDeleteClick={linkTo('PostDetails', 'isConfirmingDelete')}
       onDeleteConfirmClick={linkTo('PostDetails', 'isDeleting')}
       onEditClick={action('edit-click')}
@@ -23,20 +23,20 @@ storiesOf('PostDetails')
       postType={'image'}
     />
   ))
-  .add('isHovering', () => (
+  .add('hovered', () => (
     <PostDetails
-      onCancelConfirmClick={linkTo('PostDetails', 'isHovering')}
+      onCancelConfirmClick={linkTo('PostDetails', 'hovered')}
       onDeleteClick={linkTo('PostDetails', 'isConfirmingDelete')}
       onDeleteConfirmClick={linkTo('PostDetails', 'isDeleting')}
       onEditClick={action('edit-click')}
       postType={'image'}
       profile={profile}
-      isHovering
+      hovered
     />
   ))
   .add('postType=link', () => (
     <PostDetails
-      onCancelConfirmClick={linkTo('PostDetails', 'isHovering')}
+      onCancelConfirmClick={linkTo('PostDetails', 'hovered')}
       onDeleteClick={linkTo('PostDetails', 'isConfirmingDelete')}
       onDeleteConfirmClick={linkTo('PostDetails', 'isDeleting')}
       onEditClick={action('edit-click')}
@@ -48,7 +48,7 @@ storiesOf('PostDetails')
     <PostDetails
       onDeleteClick={linkTo('PostDetails', 'isConfirmingDelete')}
       onDeleteConfirmClick={linkTo('PostDetails', 'isDeleting')}
-      onCancelConfirmClick={linkTo('PostDetails', 'isHovering')}
+      onCancelConfirmClick={linkTo('PostDetails', 'hovered')}
       onEditClick={action('edit-click')}
       postType={'image'}
       profile={profile}
@@ -59,7 +59,7 @@ storiesOf('PostDetails')
     <PostDetails
       onDeleteClick={linkTo('PostDetails', 'isConfirmingDelete')}
       onDeleteConfirmClick={linkTo('PostDetails', 'isDeleting')}
-      onCancelConfirmClick={linkTo('PostDetails', 'isHovering')}
+      onCancelConfirmClick={linkTo('PostDetails', 'hovered')}
       onEditClick={action('edit-click')}
       postType={'image'}
       profile={profile}
