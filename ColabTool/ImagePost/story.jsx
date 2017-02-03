@@ -30,6 +30,8 @@ storiesOf('ImagePost')
       links={links}
       profile={profile}
       text={text}
+      onMouseEnter={linkTo('ImagePost', 'isHovering')}
+      onMouseLeave={linkTo('ImagePost', 'default')}
       onApproveClick={action('approve-click')}
       onCancelConfirmClick={linkTo('ImagePost', 'isHovering')}
       onDeleteClick={linkTo('ImagePost', 'isConfirmingDelete')}
@@ -43,6 +45,8 @@ storiesOf('ImagePost')
       links={links}
       profile={profile}
       text={text}
+      onMouseEnter={linkTo('ImagePost', 'isHovering')}
+      onMouseLeave={linkTo('ImagePost', 'default')}
       onApproveClick={action('approve-click')}
       onCancelConfirmClick={action('cancel-confirm-click')}
       onDeleteClick={action('delete-click')}
@@ -57,6 +61,8 @@ storiesOf('ImagePost')
       links={links}
       profile={profile}
       text={text}
+      onMouseEnter={linkTo('ImagePost', 'isHovering')}
+      onMouseLeave={linkTo('ImagePost', 'default')}
       onApproveClick={action('approve-click')}
       onCancelConfirmClick={linkTo('ImagePost', 'isHovering')}
       onDeleteClick={linkTo('ImagePost', 'isConfirmingDelete')}
@@ -71,6 +77,8 @@ storiesOf('ImagePost')
       links={links}
       profile={profile}
       text={text}
+      onMouseEnter={linkTo('ImagePost', 'isHovering')}
+      onMouseLeave={linkTo('ImagePost', 'default')}
       onApproveClick={action('approve-click')}
       onCancelConfirmClick={linkTo('ImagePost', 'isHovering')}
       onDeleteClick={linkTo('ImagePost', 'isConfirmingDelete')}
@@ -85,6 +93,8 @@ storiesOf('ImagePost')
       links={links}
       profile={profile}
       text={text}
+      onMouseEnter={linkTo('ImagePost', 'isHovering')}
+      onMouseLeave={linkTo('ImagePost', 'default')}
       onApproveClick={action('approve-click')}
       onCancelConfirmClick={linkTo('ImagePost', 'isHovering')}
       onDeleteClick={linkTo('ImagePost', 'isConfirmingDelete')}

@@ -20,12 +20,18 @@ const ImagePost = ({
   onDeleteClick,
   onDeleteConfirmClick,
   onEditClick,
+  onMouseEnter,
+  onMouseLeave,
   profile,
   text,
 }) =>
   <div className={style['post-container']}>
     <div className={style.post}>
-      <Card noPadding>
+      <Card
+        onMouseEnter={onMouseEnter}
+        onMouseLeave={onMouseLeave}
+        noPadding
+      >
         <div className={style['post-content']}>
           <span className={style['post-content-text']}>
             <LinkifiedText
@@ -81,6 +87,8 @@ ImagePost.propTypes = {
   onDeleteClick: PropTypes.func.isRequired,
   onDeleteConfirmClick: PropTypes.func.isRequired,
   onEditClick: PropTypes.func.isRequired,
+  onMouseEnter: PropTypes.func.isRequired,
+  onMouseLeave: PropTypes.func.isRequired,
   profile: PropTypes.shape({
     name: PropTypes.string,
     avatarUrl: PropTypes.string,
