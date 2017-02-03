@@ -1,20 +1,36 @@
 import React from 'react';
-import { storiesOf } from '@kadira/storybook';
+import { storiesOf, action } from '@kadira/storybook';
+import { linkTo } from '@kadira/storybook-addon-links';
 import PostButtonPanel from './index';
 
 storiesOf('PostButtonPanel')
   .add('member', () => (
-    <PostButtonPanel />
+    <PostButtonPanel
+      onApproveClick={linkTo('PostButtonPanel', 'member, working')}
+    />
   ))
   .add('member, working', () => (
-    <PostButtonPanel working />
+    <PostButtonPanel
+      onApproveClick={action('approve-click')}
+      working
+    />
   ))
   .add('manager', () => (
-    <PostButtonPanel manager />
+    <PostButtonPanel
+      onApproveClick={linkTo('PostButtonPanel', 'manager, working')}
+      manager
+    />
   ))
   .add('manager, working', () => (
-    <PostButtonPanel manager working />
+    <PostButtonPanel
+      onApproveClick={action('approve-click')}
+      manager
+      working
+    />
   ))
   .add('disabled', () => (
-    <PostButtonPanel disabled />
+    <PostButtonPanel
+      onApproveClick={action('approve-click')}
+      disabled
+    />
   ));

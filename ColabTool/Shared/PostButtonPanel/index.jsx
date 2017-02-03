@@ -15,9 +15,18 @@ const calculateButtonText = ({ manager, working }) => {
   return 'Requesting Approval ...';
 };
 
-const PostButtonPanel = ({ manager, working, disabled }) =>
+const PostButtonPanel = ({
+  disabled,
+  manager,
+  onApproveClick,
+  working,
+}) =>
   <div className={style['button-panel']}>
-    <Button fillContainer disabled={working || disabled}>
+    <Button
+      onClick={() => onApproveClick({ manager })}
+      disabled={working || disabled}
+      fillContainer
+    >
       {calculateButtonText({ manager, working })}
     </Button>
   </div>;
@@ -25,6 +34,7 @@ const PostButtonPanel = ({ manager, working, disabled }) =>
 PostButtonPanel.propTypes = {
   disabled: PropTypes.bool,
   manager: PropTypes.bool,
+  onApproveClick: PropTypes.func.isRequired,
   working: PropTypes.bool,
 };
 
