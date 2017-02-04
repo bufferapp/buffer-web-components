@@ -27,6 +27,8 @@ const text = 'What is a Product Designer? An awesome story by @jgadapee over on 
 
 const imageSrc = 'https://cdn-images-1.medium.com/max/2000/1*1Kua7bNJfvLlTxWqgxVKfw.jpeg';
 
+const postType = 'image';
+
 const children = (
   <div className={style['post-content']}>
     <span className={style['post-content-text']}>
@@ -44,7 +46,7 @@ const children = (
       />
     </div>
   </div>
-	);
+);
 
 storiesOf('PostOutline')
   .add('default', () => (
@@ -58,5 +60,6 @@ storiesOf('PostOutline')
     	onDeleteClick={action('delete-click')}
     	onDeleteConfirmClick={action('delete-confirm-click')}
     	onEditClick={action('edit-click')}
+      postType={postType}
     />
   ));

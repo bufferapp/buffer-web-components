@@ -20,6 +20,7 @@ const PostOutline = ({
   onEditClick,
   onMouseEnter,
   onMouseLeave,
+  postType,
   profile,
 }) =>
   <div className={style['post-container']}>
@@ -40,7 +41,7 @@ const PostOutline = ({
           onDeleteConfirmClick={onDeleteConfirmClick}
           onEditClick={onEditClick}
           profile={profile}
-          postType={'image'}
+          postType={postType}
         />
       </Card>
     </div>
@@ -66,6 +67,7 @@ PostOutline.propTypes = {
   onEditClick: PropTypes.func.isRequired,
   onMouseEnter: PropTypes.func.isRequired,
   onMouseLeave: PropTypes.func.isRequired,
+  postType: PropTypes.oneOf(['image', 'link']).isRequired,
   profile: PropTypes.shape({
     name: PropTypes.string,
     avatarUrl: PropTypes.string,

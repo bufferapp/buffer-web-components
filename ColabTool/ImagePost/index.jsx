@@ -7,6 +7,7 @@ import {
 import style from './style.css';
 import PostButtonPanel from '../Shared/PostButtonPanel';
 import PostDetails from '../Shared/PostDetails';
+import PostOutline from '../Shared/PostOutline';
 
 const ImagePost = ({
   isConfirmingDelete,
@@ -25,51 +26,49 @@ const ImagePost = ({
   onMouseLeave,
   profile,
   text,
-}) =>
-  <div className={style['post-container']}>
-    <div className={style.post}>
-      <Card
-        hovered={hovered}
-        onMouseEnter={onMouseEnter}
-        onMouseLeave={onMouseLeave}
-        noPadding
-      >
-        <div className={style['post-content']}>
-          <span className={style['post-content-text']}>
-            <LinkifiedText
-              links={links}
-            >
-              {text}
-            </LinkifiedText>
-          </span>
-          <div>
-            <Image
-              src={imageSrc}
-              width={'15em'}
-              border={'rounded'}
-            />
-          </div>
-        </div>
-        <PostDetails
-          isDeleting={isDeleting}
-          isConfirmingDelete={isConfirmingDelete}
-          hovered={hovered}
-          onCancelConfirmClick={onCancelConfirmClick}
-          onDeleteClick={onDeleteClick}
-          onDeleteConfirmClick={onDeleteConfirmClick}
-          onEditClick={onEditClick}
-          profile={profile}
-          postType={'image'}
+}) => {
+  const children = (
+    <div className={style['post-content']}>
+      <span className={style['post-content-text']}>
+        <LinkifiedText
+          links={links}
+        >
+          {text}
+        </LinkifiedText>
+      </span>
+      <div>
+        <Image
+          src={imageSrc}
+          width={'15em'}
+          border={'rounded'}
         />
-      </Card>
+      </div>
     </div>
-    <PostButtonPanel
-      disabled={hovered || isConfirmingDelete || isDeleting}
+  );
+
+  return (
+    <PostOutline
+      children={children}
+      isConfirmingDelete={isConfirmingDelete}
+      isDeleting={isDeleting}
+      isWorking={isWorking}
+      hovered={hovered}
+      imageSrc={imageSrc}
+      links={links}
       manager={manager}
       onApproveClick={onApproveClick}
-      isWorking={isWorking}
+      onCancelConfirmClick={onCancelConfirmClick}
+      onDeleteClick={onDeleteClick}
+      onDeleteConfirmClick={onDeleteConfirmClick}
+      onEditClick={onEditClick}
+      onMouseEnter={onMouseEnter}
+      onMouseLeave={onMouseLeave}
+      profile={profile}
+      postType={'image'}
+      text={text}
     />
-  </div>;
+  );
+};
 
 ImagePost.propTypes = {
   isConfirmingDelete: PropTypes.bool,

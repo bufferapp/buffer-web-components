@@ -47,7 +47,7 @@ storiesOf('ImagePost')
       text={text}
       onMouseEnter={action('on-mouse-enter')}
       onMouseLeave={action('on-mouse-leave')}
-      onApproveClick={action('approve-click')}
+      onApproveClick={linkTo('ImagePost', 'isWorkingManager')}
       onCancelConfirmClick={action('cancel-confirm-click')}
       onDeleteClick={action('delete-click')}
       onDeleteConfirmClick={action('delete-confirm-click')}
@@ -117,5 +117,22 @@ storiesOf('ImagePost')
       onDeleteConfirmClick={linkTo('ImagePost', 'isDeleting')}
       onEditClick={action('edit-click')}
       isWorking
+    />
+  ))
+  .add('isWorkingManager', () => (
+    <ImagePost
+      imageSrc={imageSrc}
+      links={links}
+      profile={profile}
+      text={text}
+      onMouseEnter={linkTo('ImagePost', 'hovered')}
+      onMouseLeave={linkTo('ImagePost', 'default')}
+      onApproveClick={linkTo('ImagePost', 'isWorking')}
+      onCancelConfirmClick={linkTo('ImagePost', 'hovered')}
+      onDeleteClick={linkTo('ImagePost', 'isConfirmingDelete')}
+      onDeleteConfirmClick={linkTo('ImagePost', 'isDeleting')}
+      onEditClick={action('edit-click')}
+      isWorking
+      manager
     />
   ));
