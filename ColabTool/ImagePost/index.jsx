@@ -7,7 +7,7 @@ import {
 import style from './style.css';
 import PostButtonPanel from '../Shared/PostButtonPanel';
 import PostDetails from '../Shared/PostDetails';
-import PostOutline from '../Shared/PostOutline';
+import Post from '../Shared/Post';
 
 const ImagePost = ({
   isConfirmingDelete,
@@ -47,7 +47,7 @@ const ImagePost = ({
   );
 
   return (
-    <PostOutline
+    <Post
       children={children}
       isConfirmingDelete={isConfirmingDelete}
       isDeleting={isDeleting}
@@ -71,10 +71,7 @@ const ImagePost = ({
 };
 
 ImagePost.propTypes = {
-  isConfirmingDelete: PropTypes.bool,
-  isDeleting: PropTypes.bool,
-  isWorking: PropTypes.bool,
-  hovered: PropTypes.bool,
+  ...Post.commonPropTypes,
   imageSrc: PropTypes.string.isRequired,
   links: PropTypes.arrayOf(
     PropTypes.shape({
@@ -84,28 +81,9 @@ ImagePost.propTypes = {
       indices: PropTypes.arrayOf(React.PropTypes.number),
     }),
   ).isRequired,
-  manager: PropTypes.bool,
-  onApproveClick: PropTypes.func.isRequired,
-  onCancelConfirmClick: PropTypes.func.isRequired,
-  onDeleteClick: PropTypes.func.isRequired,
-  onDeleteConfirmClick: PropTypes.func.isRequired,
-  onEditClick: PropTypes.func.isRequired,
-  onMouseEnter: PropTypes.func.isRequired,
-  onMouseLeave: PropTypes.func.isRequired,
-  profile: PropTypes.shape({
-    name: PropTypes.string,
-    avatarUrl: PropTypes.string,
-    email: PropTypes.string,
-  }).isRequired,
-  text: PropTypes.string.isRequired,
+   text: PropTypes.string.isRequired,
 };
 
-ImagePost.defaultProps = {
-  isConfirmingDelete: false,
-  isDeleting: false,
-  isWorking: false,
-  hovered: false,
-  manager: false,
-};
+ImagePost.defaultProps = Post.defaultProps;
 
 export default ImagePost;

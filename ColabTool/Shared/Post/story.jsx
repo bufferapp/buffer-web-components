@@ -7,7 +7,7 @@ import {
   Image,
   LinkifiedText,
 } from '@bufferapp/components';
-import PostOutline from './index';
+import Post from './index';
 import style from './style.css';
 
 const profile = {
@@ -48,9 +48,9 @@ const children = (
   </div>
 );
 
-storiesOf('PostOutline')
+storiesOf('Post')
   .add('default', () => (
-    <PostOutline
+    <Post
     	children={children}
     	profile={profile}
     	onMouseEnter={action('mouse-enter')}

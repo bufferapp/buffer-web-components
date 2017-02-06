@@ -6,7 +6,7 @@ import style from './style.css';
 import PostButtonPanel from '../PostButtonPanel';
 import PostDetails from '../PostDetails';
 
-const PostOutline = ({
+const Post = ({
   children,
   isConfirmingDelete,
   isDeleting,
@@ -31,7 +31,9 @@ const PostOutline = ({
         onMouseLeave={onMouseLeave}
         noPadding
       >
-        {children}
+        <div className={style['post-content']}>
+          {children}
+        </div>
         <PostDetails
           isDeleting={isDeleting}
           isConfirmingDelete={isConfirmingDelete}
@@ -53,8 +55,7 @@ const PostOutline = ({
     />
   </div>;
 
-PostOutline.propTypes = {
-  children: PropTypes.node.isRequired,
+Post.commonPropTypes = {
   isConfirmingDelete: PropTypes.bool,
   isDeleting: PropTypes.bool,
   isWorking: PropTypes.bool,
@@ -67,7 +68,6 @@ PostOutline.propTypes = {
   onEditClick: PropTypes.func.isRequired,
   onMouseEnter: PropTypes.func.isRequired,
   onMouseLeave: PropTypes.func.isRequired,
-  postType: PropTypes.oneOf(['image', 'link']).isRequired,
   profile: PropTypes.shape({
     name: PropTypes.string,
     avatarUrl: PropTypes.string,
@@ -75,7 +75,12 @@ PostOutline.propTypes = {
   }).isRequired,
 };
 
-PostOutline.defaultProps = {
+Post.propTypes = {
+  ...Post.commonPropTypes,
+  children: PropTypes.node.isRequired,
+};
+
+Post.defaultProps = {
   isConfirmingDelete: false,
   isDeleting: false,
   isWorking: false,
@@ -83,4 +88,4 @@ PostOutline.defaultProps = {
   manager: false,
 };
 
-export default PostOutline;
+export default Post;
