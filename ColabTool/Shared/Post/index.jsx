@@ -78,6 +78,7 @@ Post.commonPropTypes = {
 Post.propTypes = {
   ...Post.commonPropTypes,
   children: PropTypes.node.isRequired,
+  postType: PropTypes.oneOf(['image', 'link', 'text']).isRequired,
 };
 
 Post.defaultProps = {

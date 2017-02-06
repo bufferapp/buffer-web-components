@@ -4,13 +4,9 @@ import {
   action,
 } from '@kadira/storybook';
 import { linkTo } from '@kadira/storybook-addon-links';
-import {
-  Image,
-  LinkifiedText,
-} from '@bufferapp/components';
+import { Text } from '@bufferapp/components';
 import Post from './index';
 import style from './style.css';
-import imageStyle from '../../ImagePost/style.css';
 
 const profile = {
   name: 'Ash',
@@ -18,35 +14,15 @@ const profile = {
   email: 'ash@buffer.com',
 };
 
-const links = [{
-  rawString: 'http://buff.ly/1LTbUqv',
-  displayString: 'http://buff.ly/1LTbUqv',
-  url: 'https://austinstartups.com/what-is-a-product-designer-who-cares-eb38fc7afa7b#.i3r34a75x',
-  indices: [74, 96],
-}];
+const text = 'I am a text-only test post.';
 
-const text = 'What is a Product Designer? An awesome story by @jgadapee over on Medium! http://buff.ly/1LTbUqv';
-
-const imageSrc = 'https://cdn-images-1.medium.com/max/2000/1*1Kua7bNJfvLlTxWqgxVKfw.jpeg';
-
-const postType = 'image';
+const postType = 'text';
 
 const children = (
-  <div className={imageStyle['post-content']}>
-    <span className={style['post-content-text']}>
-      <LinkifiedText
-        links={links}
-      >
-        {text}
-      </LinkifiedText>
-    </span>
-    <div>
-      <Image
-        src={imageSrc}
-        width={'15em'}
-        border={'rounded'}
-      />
-    </div>
+  <div className={style['post-content']}>
+    <Text>
+      {text}
+    </Text>
   </div>
 );
 
