@@ -1782,9 +1782,33 @@ exports[`Snapshots PostDetails postType=link 1`] = `
 </div>
 `;
 
-exports[`Snapshots RetweetPanel member 1`] = `
-<div>
-  RetweetPanel
+exports[`Snapshots RetweetPanel default 1`] = `
+<div
+  className="retweet-panel-container">
+  <img
+    alt="Image"
+    className="circle"
+    src="https://buffer-uploads.s3.amazonaws.com/503a5c8ffc99f72a7f00002e/f49c2ff693f1c307af5e1b3d84e581ca.png"
+    style={
+      Object {
+        "height": "2em",
+        "maxHeight": undefined,
+        "maxWidth": undefined,
+        "objectFit": undefined,
+        "width": "2em",
+      }
+    } />
+  <div
+    className="retweet-handle-container">
+    <span
+      className="text small">
+      Joel Gascoigne
+    </span>
+    <span
+      className="text extraSmall">
+      @joelgascoigne
+    </span>
+  </div>
 </div>
 `;
 
