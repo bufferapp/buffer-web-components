@@ -1782,6 +1782,12 @@ exports[`Snapshots PostDetails postType=link 1`] = `
 </div>
 `;
 
+exports[`Snapshots RetweetPanel member 1`] = `
+<div>
+  RetweetPanel
+</div>
+`;
+
 exports[`Snapshots ScheduleTag Default 1`] = `
 <span
   className="scheduleTag">
