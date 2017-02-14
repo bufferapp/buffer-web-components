@@ -9,6 +9,7 @@ import style from './style.css';
 import Post from '../Shared/Post';
 
 // TODO: Add color={'gray'} to Text component in buffer-components then use in url below
+// TODO: Padding between inner/outer card 0.5 for left, right, bottom?
 const LinkPost = ({
   isConfirmingDelete,
   isDeleting,
@@ -49,6 +50,7 @@ const LinkPost = ({
               <Image
                 src={imageSrc}
                 width={'15em'}
+                height={'100%'}
                 maxWidth={'15em'}
                 maxHeight={'15em'}
                 border={'rounded'}
