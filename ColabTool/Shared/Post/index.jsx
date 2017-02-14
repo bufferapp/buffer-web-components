@@ -60,7 +60,7 @@ const Post = ({
       </Card>
     </div>
     <PostButtonPanel
-      disabled={hovered || isConfirmingDelete || isDeleting}
+      disabled={isConfirmingDelete || isDeleting}
       manager={manager}
       onApproveClick={onApproveClick}
       isWorking={isWorking}
