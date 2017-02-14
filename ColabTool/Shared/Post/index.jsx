@@ -7,7 +7,6 @@ import PostButtonPanel from '../PostButtonPanel';
 import PostDetails from '../PostDetails';
 import RetweetPanel from '../RetweetPanel';
 
-// TODO: Add dimmed/backgrounded config to Card component - dims out the card and contents
 const renderRetweetPanel = (retweetProfile) => {
   if (retweetProfile) {
     return (
@@ -39,8 +38,7 @@ const Post = ({
   <div className={style['post-container']}>
     <div className={style.post}>
       <Card
-        // TODO: implement this below when Card component updated
-        // dimmed={isDeleting}
+        faded={isDeleting}
         hovered={hovered}
         onMouseEnter={onMouseEnter}
         onMouseLeave={onMouseLeave}
