@@ -605,8 +605,8 @@ exports[`Snapshots LinkPost default 1`] = `
     className="post">
     <div
       className="card no-padding"
-      onMouseEnter={[Function]}
-      onMouseLeave={[Function]}>
+      onMouseEnter={undefined}
+      onMouseLeave={undefined}>
       <div
         className="post-content">
         <div
@@ -682,23 +682,26 @@ exports[`Snapshots LinkPost default 1`] = `
           className="post-controls">
           <div>
             <span>
-              <button
-                className="no-style"
-                disabled={undefined}
-                onClick={[Function]}>
-                <span
-                  className={undefined}>
+              <span
+                className="post-button">
+                <button
+                  className="no-style"
+                  disabled={undefined}
+                  onClick={[Function]}>
                   <span
-                    className="post-icon">
-                    <i
-                      className="icon small undefined bi bi-x" />
+                    className={undefined}>
+                    <span
+                      className="post-icon">
+                      <i
+                        className="icon small undefined bi bi-x" />
+                    </span>
+                    <span
+                      className="text small">
+                      Delete Post
+                    </span>
                   </span>
-                  <span
-                    className="text small">
-                    Delete Post
-                  </span>
-                </span>
-              </button>
+                </button>
+              </span>
             </span>
             <span
               className="post-button-last">
@@ -733,7 +736,7 @@ exports[`Snapshots LinkPost default 1`] = `
                   "maxHeight": undefined,
                   "maxWidth": undefined,
                   "objectFit": undefined,
-                  "width": "1em",
+                  "width": "1.5em",
                 }
               } />
           </span>
