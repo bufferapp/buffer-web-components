@@ -1,0 +1,41 @@
+.post-content {
+  display: flex;
+  flex-direction: column;
+}
+
+.post-content-text {
+  order: 1;
+  padding-bottom: 1em;
+}
+
+.link-attachment-container {
+  order: 2;
+}
+
+.link-attachment-content {
+  display: flex;
+  flex-direction: row;
+  align-items: stretch;
+}
+
+.link-attachment-text {
+  order: 2;
+  padding: 1em;
+}
+
+.link-attachment-image {
+  order: 1;
+}
+
+.link-title {
+  display: block;
+}
+
+.link-url {
+  display: block;
+  padding: 1em 1em 1em 0;
+}
+
+.link-description {
+  display: block;
+}
