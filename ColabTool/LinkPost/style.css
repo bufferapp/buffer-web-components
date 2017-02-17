@@ -10,6 +10,8 @@
 
 .link-attachment-container {
   order: 2;
+  display: flex;
+  flex-direction: row;
 }
 
 .link-attachment-content {
@@ -19,23 +21,19 @@
 }
 
 .link-attachment-text {
-  order: 2;
   padding: 1em;
+  flex-grow: 1;
 }
 
 .link-attachment-image {
-  order: 1;
+  flex-grow: 0;
+  width: 15em;
 }
 
-.link-title {
+.link-attachment-image img {
   display: block;
 }
 
 .link-url {
-  display: block;
   padding: 0.25em 1em 1em 0;
-}
-
-.link-description {
-  display: block;
 }

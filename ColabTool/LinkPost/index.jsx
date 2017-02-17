@@ -9,7 +9,6 @@ import {
 import style from './style.css';
 import Post from '../Shared/Post';
 
-// TODO: Padding between inner/outer card 0.5 for left, right, bottom?
 const LinkPost = ({
   isConfirmingDelete,
   isDeleting,
@@ -53,21 +52,21 @@ const LinkPost = ({
                 />
               </div>
               <div className={style['link-attachment-text']}>
-                <span className={style['link-title']}>
+                <div>
                   <Text>
                     {linkAttachment.title}
                   </Text>
-                </span>
-                <span className={style['link-url']}>
+                </div>
+                <div className={style['link-url']}>
                   <Text size={'small'} color={'gray'}>
                     {linkAttachment.url}
                   </Text>
-                </span>
-                <span className={style['link-description']}>
+                </div>
+                <div>
                   <Text size={'small'}>
                     {linkAttachment.description}
                   </Text>
-                </span>
+                </div>
               </div>
             </div>
           </Card>
