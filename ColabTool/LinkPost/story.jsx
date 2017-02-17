@@ -27,6 +27,9 @@ const profile = {
 };
 
 const imageSrc = 'https://cdn-images-1.medium.com/max/2000/1*1Kua7bNJfvLlTxWqgxVKfw.jpeg';
+const squareImage = 'http://lorempixel.com/400/400/cats/';
+const tallImage = 'http://lorempixel.com/400/900/cats/';
+const wideImage = 'http://lorempixel.com/900/400/cats/';
 
 storiesOf('LinkPost')
   .add('default', () => (
@@ -36,8 +39,48 @@ storiesOf('LinkPost')
       linkAttachment={linkAttachment}
       profile={profile}
       text={text}
-      onMouseEnter={action('on-mouse-enter')}
-      onMouseLeave={action('on-mouse-leave')}
+      onApproveClick={action('approve-click')}
+      onCancelConfirmClick={action('cancel-confirm-click')}
+      onDeleteClick={action('delete-click')}
+      onDeleteConfirmClick={action('delete-confirm-click')}
+      onEditClick={action('edit-click')}
+    />
+  ))
+  .add('square image', () => (
+    <LinkPost
+      imageSrc={squareImage}
+      links={links}
+      linkAttachment={linkAttachment}
+      profile={profile}
+      text={text}
+      onApproveClick={action('approve-click')}
+      onCancelConfirmClick={action('cancel-confirm-click')}
+      onDeleteClick={action('delete-click')}
+      onDeleteConfirmClick={action('delete-confirm-click')}
+      onEditClick={action('edit-click')}
+    />
+  ))
+  .add('tall image', () => (
+    <LinkPost
+      imageSrc={tallImage}
+      links={links}
+      linkAttachment={linkAttachment}
+      profile={profile}
+      text={text}
+      onApproveClick={action('approve-click')}
+      onCancelConfirmClick={action('cancel-confirm-click')}
+      onDeleteClick={action('delete-click')}
+      onDeleteConfirmClick={action('delete-confirm-click')}
+      onEditClick={action('edit-click')}
+    />
+  ))
+  .add('wide image', () => (
+    <LinkPost
+      imageSrc={wideImage}
+      links={links}
+      linkAttachment={linkAttachment}
+      profile={profile}
+      text={text}
       onApproveClick={action('approve-click')}
       onCancelConfirmClick={action('cancel-confirm-click')}
       onDeleteClick={action('delete-click')}

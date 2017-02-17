@@ -2,8 +2,9 @@ import React, { PropTypes } from 'react';
 import {
   Card,
   Image,
+  Link,
   LinkifiedText,
-  Text
+  Text,
 } from '@bufferapp/components';
 import style from './style.css';
 import Post from '../Shared/Post';
@@ -13,7 +14,6 @@ const LinkPost = ({
   isConfirmingDelete,
   isDeleting,
   isWorking,
-  hovered,
   imageSrc,
   links,
   linkAttachment,
@@ -23,8 +23,6 @@ const LinkPost = ({
   onDeleteClick,
   onDeleteConfirmClick,
   onEditClick,
-  onMouseEnter,
-  onMouseLeave,
   profile,
   text,
 }) => {
@@ -38,42 +36,42 @@ const LinkPost = ({
         </LinkifiedText>
       </div>
       <div className={style['link-attachment-container']}>
-        <Card
-          hovered={hovered}
-          onMouseEnter={onMouseEnter}
-          onMouseLeave={onMouseLeave}
-          noPadding
-        >
-          <div className={style['link-attachment-content']}>
-            <div className={style['link-attachment-image']}>
-              <Image
-                src={imageSrc}
-                width={'15em'}
-                height={'100%'}
-                maxWidth={'15em'}
-                maxHeight={'15em'}
-                border={'rounded'}
-              />
+        <Link href={linkAttachment.url}>
+          <Card
+            noPadding
+          >
+            <div className={style['link-attachment-content']}>
+              <div className={style['link-attachment-image']}>
+                <Image
+                  height={'100%'}
+                  src={imageSrc}
+                  width={'15em'}
+                  maxHeight={'20em'}
+                  minHeight={'10em'}
+                  border={'rounded'}
+                  objectFit={'cover'}
+                />
+              </div>
+              <div className={style['link-attachment-text']}>
+                <span className={style['link-title']}>
+                  <Text>
+                    {linkAttachment.title}
+                  </Text>
+                </span>
+                <span className={style['link-url']}>
+                  <Text size={'small'} color={'gray'}>
+                    {linkAttachment.url}
+                  </Text>
+                </span>
+                <span className={style['link-description']}>
+                  <Text size={'small'}>
+                    {linkAttachment.description}
+                  </Text>
+                </span>
+              </div>
             </div>
-            <div className={style['link-attachment-text']}>
-              <span className={style['link-title']}>
-                <Text>
-                  {linkAttachment.title}
-                </Text>
-              </span>
-              <span className={style['link-url']}>
-                <Text size={'small'} color={'gray'}>
-                  {linkAttachment.url}
-                </Text>
-              </span>
-              <span className={style['link-description']}>
-                <Text size={'small'}>
-                  {linkAttachment.description}
-                </Text>
-              </span>
-            </div>
-          </div>
-        </Card> 
+          </Card>
+        </Link>
       </div> 
     </div>
   );
@@ -83,7 +81,6 @@ const LinkPost = ({
       isConfirmingDelete={isConfirmingDelete}
       isDeleting={isDeleting}
       isWorking={isWorking}
-      hovered={hovered}
       imageSrc={imageSrc}
       links={links}
       linkAttachment={linkAttachment}
@@ -93,8 +90,6 @@ const LinkPost = ({
       onDeleteClick={onDeleteClick}
       onDeleteConfirmClick={onDeleteConfirmClick}
       onEditClick={onEditClick}
-      onMouseEnter={onMouseEnter}
-      onMouseLeave={onMouseLeave}
       profile={profile}
       postType={'link'}
       text={text}
