@@ -4,20 +4,12 @@
 }
 
 .post-content-text {
-  order: 1;
   padding-bottom: 1em;
-}
-
-.link-attachment-container {
-  order: 2;
-  display: flex;
-  flex-direction: row;
 }
 
 .link-attachment-content {
   display: flex;
   flex-direction: row;
-  align-items: stretch;
 }
 
 .link-attachment-text {
@@ -25,15 +17,6 @@
   flex-grow: 1;
 }
 
-.link-attachment-image {
-  flex-grow: 0;
-  width: 15em;
-}
-
-.link-attachment-image img {
-  display: block;
-}
-
 .link-url {
-  padding: 0.25em 1em 1em 0;
+  margin: 0.25em 1em 1em 0;
 }

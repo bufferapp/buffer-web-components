@@ -34,23 +34,21 @@ const LinkPost = ({
           {text}
         </LinkifiedText>
       </div>
-      <div className={style['link-attachment-container']}>
+      <div>
         <Link href={linkAttachment.url} unstyled>
           <Card
             noPadding
           >
             <div className={style['link-attachment-content']}>
-              <div className={style['link-attachment-image']}>
-                <Image
-                  height={'100%'}
-                  src={imageSrc}
-                  width={'15em'}
-                  maxHeight={'20em'}
-                  minHeight={'10em'}
-                  border={'rounded'}
-                  objectFit={'cover'}
-                />
-              </div>
+              <Image
+                src={imageSrc}
+                width={'15em'}
+                minWidth={'15em'}
+                maxWidth={'15em'}
+                height={'10em'}
+                border={'rounded'}
+                objectFit={'cover'}
+              />
               <div className={style['link-attachment-text']}>
                 <div>
                   <Text>
