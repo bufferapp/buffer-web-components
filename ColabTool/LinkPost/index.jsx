@@ -35,7 +35,7 @@ const LinkPost = ({
         </LinkifiedText>
       </div>
       <div className={style['link-attachment-container']}>
-        <Link href={linkAttachment.url}>
+        <Link href={linkAttachment.url} unstyled>
           <Card
             noPadding
           >
