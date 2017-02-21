@@ -20,12 +20,5 @@
 }
 
 .link-url {
-  display: flex;
   margin: 0.25em 1em 1em 0;
-}
-
-.link-url > span {
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
 }
