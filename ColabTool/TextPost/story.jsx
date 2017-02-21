@@ -20,6 +20,12 @@ const profile = {
   email: 'ash@buffer.com',
 };
 
+const retweetProfile = {
+  name: 'Joel Gascoigne',
+  handle: '@joelgascoigne',
+  avatarUrl: 'https://buffer-uploads.s3.amazonaws.com/503a5c8ffc99f72a7f00002e/f49c2ff693f1c307af5e1b3d84e581ca.png',
+};
+
 
 storiesOf('TextPost')
   .add('default', () => (
@@ -32,5 +38,18 @@ storiesOf('TextPost')
       onDeleteClick={action('delete-click')}
       onDeleteConfirmClick={action('delete-confirm-click')}
       onEditClick={action('edit-click')}
+    />
+  ))
+  .add('retweet', () => (
+    <TextPost
+      links={links}
+      profile={profile}
+      text={text}
+      onApproveClick={action('approve-click')}
+      onCancelConfirmClick={action('cancel-confirm-click')}
+      onDeleteClick={action('delete-click')}
+      onDeleteConfirmClick={action('delete-confirm-click')}
+      onEditClick={action('edit-click')}
+      retweetProfile={retweetProfile}
     />
   ));
