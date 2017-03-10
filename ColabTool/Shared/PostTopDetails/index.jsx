@@ -5,6 +5,14 @@ import {
 } from '@bufferapp/components';
 import style from './style.css';
 
+const getPostDetailString = (draftDetails) => {
+  if (draftDetails.userName || draftDetails.email) {
+    return `${draftDetails.userName || draftDetails.email} via ${draftDetails.via}, created ${draftDetails.createdAt}`;
+  }
+
+  return `Created via ${draftDetails.via} ${draftDetails.createdAt}`;
+};
+
 const PostTopDetails = ({
   draftDetails,
 }) =>
@@ -18,14 +26,8 @@ const PostTopDetails = ({
           border={'circle'}
         />
       </span>
-      <span className={style['post-details-author-name']}>
-        <Text size={'small'} weight={'thin'}>{draftDetails.userName}</Text>
-      </span>
       <span className={style['post-info']}>
-        <Text size={'small'} weight={'thin'}>via {draftDetails.via},</Text>
-      </span>
-      <span className={style['post-info']}>
-        <Text size={'small'} weight={'thin'}>{draftDetails.createdAt}</Text>
+        <Text size={'small'} weight={'thin'}>{getPostDetailString(draftDetails)}</Text>
       </span>
     </div>
   </div>;
