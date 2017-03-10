@@ -4,6 +4,7 @@ import {
 } from '@bufferapp/components';
 import style from './style.css';
 import PostDetails from '../PostDetails';
+import PostTopDetails from '../PostTopDetails';
 import RetweetPanel from '../RetweetPanel';
 
 const renderRetweetPanel = (retweetProfile) => {
@@ -27,7 +28,7 @@ const Post = ({
   onDeleteClick,
   onDeleteConfirmClick,
   onEditClick,
-  profile,
+  draftDetails,
   retweetProfile,
 }) =>
   <div className={style['post-container']}>
@@ -36,6 +37,9 @@ const Post = ({
         faded={isDeleting}
         noPadding
       >
+        <PostTopDetails
+          draftDetails={draftDetails}
+        />
         <div className={style['post-content']}>
           {renderRetweetPanel(retweetProfile)}
           {children}
@@ -50,7 +54,7 @@ const Post = ({
           onDeleteClick={onDeleteClick}
           onDeleteConfirmClick={onDeleteConfirmClick}
           onEditClick={onEditClick}
-          profile={profile}
+          draftDetails={draftDetails}
         />
       </Card>
     </div>
@@ -61,15 +65,17 @@ Post.commonPropTypes = {
   isDeleting: PropTypes.bool,
   isWorking: PropTypes.bool,
   manager: PropTypes.bool,
-  onApproveClick: PropTypes.func.isRequired,
+  onApproveClick: PropTypes.func,
   onCancelConfirmClick: PropTypes.func.isRequired,
   onDeleteClick: PropTypes.func.isRequired,
   onDeleteConfirmClick: PropTypes.func.isRequired,
   onEditClick: PropTypes.func.isRequired,
-  profile: PropTypes.shape({
-    name: PropTypes.string,
+  draftDetails: PropTypes.shape({
+    userName: PropTypes.string,
     avatarUrl: PropTypes.string,
     email: PropTypes.string,
+    createdAt: PropTypes.string,
+    via: PropTypes.string,
   }).isRequired,
   retweetProfile: PropTypes.shape({
     name: PropTypes.string,
