@@ -37,6 +37,7 @@ PostTopDetails.propTypes = {
     email: PropTypes.string,
     createdAt: PropTypes.string,
     via: PropTypes.string,
+    postAction: PropTypes.string,
   }).isRequired,
 };
 

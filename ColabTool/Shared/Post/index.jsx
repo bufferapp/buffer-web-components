@@ -76,6 +76,7 @@ Post.commonPropTypes = {
     email: PropTypes.string,
     createdAt: PropTypes.string,
     via: PropTypes.string,
+    postAction: PropTypes.string,
   }).isRequired,
   retweetProfile: PropTypes.shape({
     name: PropTypes.string,

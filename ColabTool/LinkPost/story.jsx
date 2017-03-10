@@ -27,6 +27,7 @@ const draftDetails = {
   email: 'ash@buffer.com',
   via: 'web',
   createdAt: 'created March 2nd at 12:45pm (GMT)',
+  postAction: 'This post is scheduled for 9:42pm (GMT)',
 };
 
 const squareImage = 'http://lorempixel.com/400/400/cats/';
@@ -64,7 +65,7 @@ storiesOf('LinkPost')
   .add('square image', () => (
     <LinkPost
       links={links}
-      linkAttachment={{...linkAttachment, thumbnailUrl: squareImage}}
+      linkAttachment={{ ...linkAttachment, thumbnailUrl: squareImage }}
       draftDetails={draftDetails}
       text={text}
       onApproveClick={action('approve-click')}
@@ -77,7 +78,7 @@ storiesOf('LinkPost')
   .add('tall image', () => (
     <LinkPost
       links={links}
-      linkAttachment={{...linkAttachment, thumbnailUrl: tallImage}}
+      linkAttachment={{ ...linkAttachment, thumbnailUrl: tallImage }}
       draftDetails={draftDetails}
       text={text}
       onApproveClick={action('approve-click')}
@@ -90,7 +91,7 @@ storiesOf('LinkPost')
   .add('wide image', () => (
     <LinkPost
       links={links}
-      linkAttachment={{...linkAttachment, thumbnailUrl: wideImage}}
+      linkAttachment={{ ...linkAttachment, thumbnailUrl: wideImage }}
       draftDetails={draftDetails}
       text={text}
       onApproveClick={action('approve-click')}

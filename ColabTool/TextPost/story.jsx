@@ -20,6 +20,7 @@ const draftDetails = {
   email: 'ash@buffer.com',
   via: 'web',
   createdAt: 'created March 2nd at 12:45pm (GMT)',
+  postAction: 'This post is scheduled for 9:42pm (GMT)',
 };
 
 const retweetProfile = {
