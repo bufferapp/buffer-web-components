@@ -21,7 +21,7 @@ const LinkPost = ({
   onDeleteClick,
   onDeleteConfirmClick,
   onEditClick,
-  profile,
+  draftDetails,
   text,
 }) => {
   const children = (
@@ -85,7 +85,7 @@ const LinkPost = ({
       onDeleteClick={onDeleteClick}
       onDeleteConfirmClick={onDeleteConfirmClick}
       onEditClick={onEditClick}
-      profile={profile}
+      draftDetails={draftDetails}
       text={text}
     >
       {children}

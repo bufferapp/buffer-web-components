@@ -21,10 +21,12 @@ const linkAttachment = {
   thumbnailUrl: 'https://cdn-images-1.medium.com/max/2000/1*1Kua7bNJfvLlTxWqgxVKfw.jpeg',
 };
 
-const profile = {
-  name: 'Ash',
+const draftDetails = {
+  userName: 'Ash',
   avatarUrl: 'https://buffer-uploads.s3.amazonaws.com/510521020a19000b6a00001e/a476fed03b1de4e06563d6063d7d3ee0.jpg',
   email: 'ash@buffer.com',
+  via: 'web',
+  createdAt: 'created March 2nd at 12:45pm (GMT)',
 };
 
 const squareImage = 'http://lorempixel.com/400/400/cats/';
@@ -36,7 +38,7 @@ storiesOf('LinkPost')
     <LinkPost
       links={links}
       linkAttachment={linkAttachment}
-      profile={profile}
+      draftDetails={draftDetails}
       text={text}
       onApproveClick={action('approve-click')}
       onCancelConfirmClick={action('cancel-confirm-click')}
@@ -49,7 +51,7 @@ storiesOf('LinkPost')
     <LinkPost
       links={links}
       linkAttachment={linkAttachment}
-      profile={profile}
+      draftDetails={draftDetails}
       text={text}
       manager
       onApproveClick={action('approve-click')}
@@ -63,7 +65,7 @@ storiesOf('LinkPost')
     <LinkPost
       links={links}
       linkAttachment={{...linkAttachment, thumbnailUrl: squareImage}}
-      profile={profile}
+      draftDetails={draftDetails}
       text={text}
       onApproveClick={action('approve-click')}
       onCancelConfirmClick={action('cancel-confirm-click')}
@@ -76,7 +78,7 @@ storiesOf('LinkPost')
     <LinkPost
       links={links}
       linkAttachment={{...linkAttachment, thumbnailUrl: tallImage}}
-      profile={profile}
+      draftDetails={draftDetails}
       text={text}
       onApproveClick={action('approve-click')}
       onCancelConfirmClick={action('cancel-confirm-click')}
@@ -89,7 +91,7 @@ storiesOf('LinkPost')
     <LinkPost
       links={links}
       linkAttachment={{...linkAttachment, thumbnailUrl: wideImage}}
-      profile={profile}
+      draftDetails={draftDetails}
       text={text}
       onApproveClick={action('approve-click')}
       onCancelConfirmClick={action('cancel-confirm-click')}
