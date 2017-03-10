@@ -1,8 +1,8 @@
 import React, { PropTypes } from 'react';
 import {
   Button,
-  Image,
   Text,
+  ClockIcon,
 } from '@bufferapp/components';
 import style from './style.css';
 
@@ -119,23 +119,15 @@ const PostDetails = ({
   onDeleteClick,
   onDeleteConfirmClick,
   onEditClick,
-  profile,
+  draftDetails,
 }) =>
   <div className={style['post-details']}>
-    <div className={style['post-author']}>
-      <span className={style['post-details-author-image']}>
-        <Image
-          alt={profile.name}
-          src={profile.avatarUrl}
-          width={'1.25rem'}
-          border={'circle'}
-        />
+    <div className={style['post-action-details']}>
+      <span className={style['post-icon']}>
+        <ClockIcon />
       </span>
-      <span className={style['post-details-author-email']}>
-        <Text size={'small'}>{profile.email}</Text>
-      </span>
-      <span className={style['post-source']}>
-        <Text size={'small'}>via web</Text>
+      <span className={style['post-action']}>
+        <Text size={'small'}>{draftDetails.postAction}</Text>
       </span>
     </div>
     <div className={style['post-controls']}>
@@ -158,15 +150,18 @@ PostDetails.propTypes = {
   isConfirmingDelete: PropTypes.bool,
   isWorking: PropTypes.bool,
   manager: PropTypes.bool,
-  onApproveClick: PropTypes.func.isRequired,
+  onApproveClick: PropTypes.func,
   onCancelConfirmClick: PropTypes.func.isRequired,
   onDeleteClick: PropTypes.func.isRequired,
   onDeleteConfirmClick: PropTypes.func.isRequired,
   onEditClick: PropTypes.func.isRequired,
-  profile: PropTypes.shape({
-    name: PropTypes.string,
+  draftDetails: PropTypes.shape({
+    userName: PropTypes.string,
     avatarUrl: PropTypes.string,
     email: PropTypes.string,
+    createdAt: PropTypes.string,
+    via: PropTypes.string,
+    postAction: PropTypes.string,
   }).isRequired,
 };
 

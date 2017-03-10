@@ -7,7 +7,7 @@
   border-top: var(--border-width) solid var(--mystic);
 }
 
-.post-author {
+.post-action-details {
   flex-grow: 1;
 }
 
@@ -15,18 +15,15 @@
   display: flex;
 }
 
-.post-details-author-image {
+.post-icon {
+  margin-right: 0.5rem;
   vertical-align: middle;
   align-items: center;
 }
 
-.post-details-author-image,
-.post-source {
+.post-source,
+.post-action {
   margin-right: 0.5rem;
-}
-
-.post-details-author-email {
-  margin-right: 0.3rem;
 }
 
 .post-button {

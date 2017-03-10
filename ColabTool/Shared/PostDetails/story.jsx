@@ -6,10 +6,13 @@ import {
 import { linkTo } from '@kadira/storybook-addon-links';
 import PostDetails from './index';
 
-const profile = {
-  name: 'Ash',
+const draftDetails = {
+  userName: 'Ash',
   avatarUrl: 'https://buffer-uploads.s3.amazonaws.com/510521020a19000b6a00001e/a476fed03b1de4e06563d6063d7d3ee0.jpg',
   email: 'ash@buffer.com',
+  via: 'web',
+  createdAt: 'created March 2nd at 12:45pm (GMT)',
+  postAction: 'This post is scheduled for 9:42pm (GMT)',
 };
 
 storiesOf('PostDetails')
@@ -19,7 +22,7 @@ storiesOf('PostDetails')
       onDeleteClick={linkTo('PostDetails', 'isConfirmingDelete')}
       onDeleteConfirmClick={linkTo('PostDetails', 'isDeleting')}
       onEditClick={action('edit-click')}
-      profile={profile}
+      draftDetails={draftDetails}
     />
   ))
   .add('manager', () => (
@@ -30,7 +33,7 @@ storiesOf('PostDetails')
       onDeleteClick={linkTo('PostDetails', 'managerIsConfirmingDelete')}
       onDeleteConfirmClick={linkTo('PostDetails', 'managerIsDeleting')}
       onEditClick={action('edit-click')}
-      profile={profile}
+      draftDetails={draftDetails}
     />
   ))
   .add('isConfirmingDelete', () => (
@@ -39,7 +42,7 @@ storiesOf('PostDetails')
       onDeleteConfirmClick={linkTo('PostDetails', 'isDeleting')}
       onCancelConfirmClick={linkTo('PostDetails', 'default')}
       onEditClick={action('edit-click')}
-      profile={profile}
+      draftDetails={draftDetails}
       isConfirmingDelete
     />
   ))
@@ -51,7 +54,7 @@ storiesOf('PostDetails')
       onDeleteConfirmClick={linkTo('PostDetails', 'isDeleting')}
       onCancelConfirmClick={linkTo('PostDetails', 'manager')}
       onEditClick={action('edit-click')}
-      profile={profile}
+      draftDetails={draftDetails}
       isConfirmingDelete
     />
   ))
@@ -61,7 +64,7 @@ storiesOf('PostDetails')
       onDeleteConfirmClick={linkTo('PostDetails', 'isDeleting')}
       onCancelConfirmClick={linkTo('PostDetails', 'default')}
       onEditClick={action('edit-click')}
-      profile={profile}
+      draftDetails={draftDetails}
       isDeleting
     />
   ))
@@ -73,7 +76,7 @@ storiesOf('PostDetails')
       onDeleteConfirmClick={linkTo('PostDetails', 'isDeleting')}
       onCancelConfirmClick={linkTo('PostDetails', 'manager')}
       onEditClick={action('edit-click')}
-      profile={profile}
+      draftDetails={draftDetails}
       isDeleting
     />
   ))
@@ -85,7 +88,7 @@ storiesOf('PostDetails')
       onDeleteConfirmClick={linkTo('PostDetails', 'isDeleting')}
       onCancelConfirmClick={linkTo('PostDetails', 'manager')}
       onEditClick={action('edit-click')}
-      profile={profile}
+      draftDetails={draftDetails}
       isWorking
     />
   ));
