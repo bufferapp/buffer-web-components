@@ -1,3 +1,5 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
 exports[`Snapshots ColabTool default 1`] = `
 <div>
   ColabTool
@@ -6,19 +8,25 @@ exports[`Snapshots ColabTool default 1`] = `
 
 exports[`Snapshots ImagePost default 1`] = `
 <div
-  className="post-container">
+  className="post-container"
+>
   <div
-    className="post">
+    className="post"
+  >
     <div
       className="card no-padding"
       onMouseEnter={undefined}
-      onMouseLeave={undefined}>
+      onMouseLeave={undefined}
+    >
       <div
-        className="post-details">
+        className="post-details"
+      >
         <div
-          className="post-author">
+          className="post-author"
+        >
           <span
-            className="post-details-author-image">
+            className="post-details-author-image"
+          >
             <img
               alt="Ash"
               className="circle"
@@ -33,29 +41,37 @@ exports[`Snapshots ImagePost default 1`] = `
                   "objectFit": undefined,
                   "width": "1.25rem",
                 }
-              } />
+              }
+            />
           </span>
           <span
-            className="post-info">
+            className="post-info"
+          >
             <span
-              className="text small thin">
+              className="text small thin"
+            >
               Ash via web, created March 2nd at 12:45pm (GMT)
             </span>
           </span>
         </div>
       </div>
       <div
-        className="post-content">
+        className="post-content"
+      >
         <div
-          className="post-content">
+          className="post-content"
+        >
           <span
-            className="post-content-text">
+            className="post-content-text"
+          >
             <span
-              className="text">
+              className="text"
+            >
               What is a Product Designer? An awesome story by @jgadapee over on Medium! 
               <a
                 className="link"
-                href="https://austinstartups.com/what-is-a-product-designer-who-cares-eb38fc7afa7b#.i3r34a75x">
+                href="https://austinstartups.com/what-is-a-product-designer-who-cares-eb38fc7afa7b#.i3r34a75x"
+              >
                 http://buff.ly/1LTbUqv
               </a>
             </span>
@@ -75,16 +91,20 @@ exports[`Snapshots ImagePost default 1`] = `
                   "objectFit": "cover",
                   "width": "15rem",
                 }
-              } />
+              }
+            />
           </div>
         </div>
       </div>
       <div
-        className="post-details">
+        className="post-details"
+      >
         <div
-          className="post-action-details">
+          className="post-action-details"
+        >
           <span
-            className="post-icon">
+            className="post-icon"
+          >
             <svg
               className="icon shuttleGray"
               height="100%"
@@ -92,60 +112,74 @@ exports[`Snapshots ImagePost default 1`] = `
               viewBox="0 0 16 16"
               width="100%"
               xmlns="http://www.w3.org/2000/svg"
-              xmlnsXlink="http://www.w3.org/1999/xlink">
+              xmlnsXlink="http://www.w3.org/1999/xlink"
+            >
               <g
-                className="shuttleGray">
+                className="shuttleGray"
+              >
                 <path
-                  d="M8,16 C3.581722,16 0,12.418278 0,8 C0,3.581722 3.581722,0 8,0 C12.418278,0 16,3.581722 16,8 C16,12.418278 12.418278,16 8,16 Z M8,14 C11.3137085,14 14,11.3137085 14,8 C14,4.6862915 11.3137085,2 8,2 C4.6862915,2 2,4.6862915 2,8 C2,11.3137085 4.6862915,14 8,14 Z" />
+                  d="M8,16 C3.581722,16 0,12.418278 0,8 C0,3.581722 3.581722,0 8,0 C12.418278,0 16,3.581722 16,8 C16,12.418278 12.418278,16 8,16 Z M8,14 C11.3137085,14 14,11.3137085 14,8 C14,4.6862915 11.3137085,2 8,2 C4.6862915,2 2,4.6862915 2,8 C2,11.3137085 4.6862915,14 8,14 Z"
+                />
                 <rect
                   height="6"
                   rx="1"
                   width="2"
                   x="7"
-                  y="3" />
+                  y="3"
+                />
                 <rect
                   height="6"
                   rx="1"
                   transform="translate(9.418427, 9.578427) rotate(-225.000000) translate(-9.418427, -9.578427) "
                   width="2"
                   x="8.41842728"
-                  y="6.57842712" />
+                  y="6.57842712"
+                />
               </g>
             </svg>
           </span>
           <span
-            className="post-action">
+            className="post-action"
+          >
             <span
-              className="text small">
+              className="text small"
+            >
               This post is scheduled for 9:42pm (GMT)
             </span>
           </span>
         </div>
         <div
-          className="post-controls">
+          className="post-controls"
+        >
           <div>
             <span>
               <span
-                className="post-button">
+                className="post-button"
+              >
                 <button
                   className="no-style"
                   disabled={undefined}
-                  onClick={[Function]}>
+                  onClick={[Function]}
+                >
                   <span
-                    className="text small">
+                    className="text small"
+                  >
                     Delete
                   </span>
                 </button>
               </span>
             </span>
             <span
-              className="post-button-last">
+              className="post-button-last"
+            >
               <button
                 className="no-style"
                 disabled={undefined}
-                onClick={[Function]}>
+                onClick={[Function]}
+              >
                 <span
-                  className="text small">
+                  className="text small"
+                >
                   Edit
                 </span>
               </button>
@@ -160,19 +194,25 @@ exports[`Snapshots ImagePost default 1`] = `
 
 exports[`Snapshots ImagePost manager 1`] = `
 <div
-  className="post-container">
+  className="post-container"
+>
   <div
-    className="post">
+    className="post"
+  >
     <div
       className="card no-padding"
       onMouseEnter={undefined}
-      onMouseLeave={undefined}>
+      onMouseLeave={undefined}
+    >
       <div
-        className="post-details">
+        className="post-details"
+      >
         <div
-          className="post-author">
+          className="post-author"
+        >
           <span
-            className="post-details-author-image">
+            className="post-details-author-image"
+          >
             <img
               alt="Ash"
               className="circle"
@@ -187,29 +227,37 @@ exports[`Snapshots ImagePost manager 1`] = `
                   "objectFit": undefined,
                   "width": "1.25rem",
                 }
-              } />
+              }
+            />
           </span>
           <span
-            className="post-info">
+            className="post-info"
+          >
             <span
-              className="text small thin">
+              className="text small thin"
+            >
               Ash via web, created March 2nd at 12:45pm (GMT)
             </span>
           </span>
         </div>
       </div>
       <div
-        className="post-content">
+        className="post-content"
+      >
         <div
-          className="post-content">
+          className="post-content"
+        >
           <span
-            className="post-content-text">
+            className="post-content-text"
+          >
             <span
-              className="text">
+              className="text"
+            >
               What is a Product Designer? An awesome story by @jgadapee over on Medium! 
               <a
                 className="link"
-                href="https://austinstartups.com/what-is-a-product-designer-who-cares-eb38fc7afa7b#.i3r34a75x">
+                href="https://austinstartups.com/what-is-a-product-designer-who-cares-eb38fc7afa7b#.i3r34a75x"
+              >
                 http://buff.ly/1LTbUqv
               </a>
             </span>
@@ -229,16 +277,20 @@ exports[`Snapshots ImagePost manager 1`] = `
                   "objectFit": "cover",
                   "width": "15rem",
                 }
-              } />
+              }
+            />
           </div>
         </div>
       </div>
       <div
-        className="post-details">
+        className="post-details"
+      >
         <div
-          className="post-action-details">
+          className="post-action-details"
+        >
           <span
-            className="post-icon">
+            className="post-icon"
+          >
             <svg
               className="icon shuttleGray"
               height="100%"
@@ -246,74 +298,92 @@ exports[`Snapshots ImagePost manager 1`] = `
               viewBox="0 0 16 16"
               width="100%"
               xmlns="http://www.w3.org/2000/svg"
-              xmlnsXlink="http://www.w3.org/1999/xlink">
+              xmlnsXlink="http://www.w3.org/1999/xlink"
+            >
               <g
-                className="shuttleGray">
+                className="shuttleGray"
+              >
                 <path
-                  d="M8,16 C3.581722,16 0,12.418278 0,8 C0,3.581722 3.581722,0 8,0 C12.418278,0 16,3.581722 16,8 C16,12.418278 12.418278,16 8,16 Z M8,14 C11.3137085,14 14,11.3137085 14,8 C14,4.6862915 11.3137085,2 8,2 C4.6862915,2 2,4.6862915 2,8 C2,11.3137085 4.6862915,14 8,14 Z" />
+                  d="M8,16 C3.581722,16 0,12.418278 0,8 C0,3.581722 3.581722,0 8,0 C12.418278,0 16,3.581722 16,8 C16,12.418278 12.418278,16 8,16 Z M8,14 C11.3137085,14 14,11.3137085 14,8 C14,4.6862915 11.3137085,2 8,2 C4.6862915,2 2,4.6862915 2,8 C2,11.3137085 4.6862915,14 8,14 Z"
+                />
                 <rect
                   height="6"
                   rx="1"
                   width="2"
                   x="7"
-                  y="3" />
+                  y="3"
+                />
                 <rect
                   height="6"
                   rx="1"
                   transform="translate(9.418427, 9.578427) rotate(-225.000000) translate(-9.418427, -9.578427) "
                   width="2"
                   x="8.41842728"
-                  y="6.57842712" />
+                  y="6.57842712"
+                />
               </g>
             </svg>
           </span>
           <span
-            className="post-action">
+            className="post-action"
+          >
             <span
-              className="text small">
+              className="text small"
+            >
               This post is scheduled for 9:42pm (GMT)
             </span>
           </span>
         </div>
         <div
-          className="post-controls">
+          className="post-controls"
+        >
           <div>
             <span>
               <span
-                className="post-button">
+                className="post-button"
+              >
                 <button
                   className="no-style"
                   disabled={undefined}
-                  onClick={[Function]}>
+                  onClick={[Function]}
+                >
                   <span
-                    className="text small">
+                    className="text small"
+                  >
                     Delete
                   </span>
                 </button>
               </span>
             </span>
             <span
-              className="post-button-last">
+              className="post-button-last"
+            >
               <button
                 className="no-style"
                 disabled={undefined}
-                onClick={[Function]}>
+                onClick={[Function]}
+              >
                 <span
-                  className="text small">
+                  className="text small"
+                >
                   Edit
                 </span>
               </button>
             </span>
             <span
-              className="post-button-last">
+              className="post-button-last"
+            >
               <span
-                className="vertical-line" />
+                className="vertical-line"
+              />
               <button
                 className="no-style"
                 disabled={undefined}
-                onClick={[Function]}>
+                onClick={[Function]}
+              >
                 <span
-                  className="text small blue">
+                  className="text small blue"
+                >
                   Approve
                 </span>
               </button>
@@ -328,19 +398,25 @@ exports[`Snapshots ImagePost manager 1`] = `
 
 exports[`Snapshots ImagePost retweet 1`] = `
 <div
-  className="post-container">
+  className="post-container"
+>
   <div
-    className="post">
+    className="post"
+  >
     <div
       className="card no-padding"
       onMouseEnter={undefined}
-      onMouseLeave={undefined}>
+      onMouseLeave={undefined}
+    >
       <div
-        className="post-details">
+        className="post-details"
+      >
         <div
-          className="post-author">
+          className="post-author"
+        >
           <span
-            className="post-details-author-image">
+            className="post-details-author-image"
+          >
             <img
               alt="Ash"
               className="circle"
@@ -355,23 +431,29 @@ exports[`Snapshots ImagePost retweet 1`] = `
                   "objectFit": undefined,
                   "width": "1.25rem",
                 }
-              } />
+              }
+            />
           </span>
           <span
-            className="post-info">
+            className="post-info"
+          >
             <span
-              className="text small thin">
+              className="text small thin"
+            >
               Ash via web, created March 2nd at 12:45pm (GMT)
             </span>
           </span>
         </div>
       </div>
       <div
-        className="post-content">
+        className="post-content"
+      >
         <div
-          className="retweet-profile-wrapper">
+          className="retweet-profile-wrapper"
+        >
           <div
-            className="retweet-panel-container">
+            className="retweet-panel-container"
+          >
             <img
               alt="Image"
               className="circle"
@@ -386,30 +468,38 @@ exports[`Snapshots ImagePost retweet 1`] = `
                   "objectFit": undefined,
                   "width": "2rem",
                 }
-              } />
+              }
+            />
             <div
-              className="retweet-handle-container">
+              className="retweet-handle-container"
+            >
               <span
-                className="text small">
+                className="text small"
+              >
                 Joel Gascoigne
               </span>
               <span
-                className="text extraSmall">
+                className="text extraSmall"
+              >
                 @joelgascoigne
               </span>
             </div>
           </div>
         </div>
         <div
-          className="post-content">
+          className="post-content"
+        >
           <span
-            className="post-content-text">
+            className="post-content-text"
+          >
             <span
-              className="text">
+              className="text"
+            >
               What is a Product Designer? An awesome story by @jgadapee over on Medium! 
               <a
                 className="link"
-                href="https://austinstartups.com/what-is-a-product-designer-who-cares-eb38fc7afa7b#.i3r34a75x">
+                href="https://austinstartups.com/what-is-a-product-designer-who-cares-eb38fc7afa7b#.i3r34a75x"
+              >
                 http://buff.ly/1LTbUqv
               </a>
             </span>
@@ -429,16 +519,20 @@ exports[`Snapshots ImagePost retweet 1`] = `
                   "objectFit": "cover",
                   "width": "15rem",
                 }
-              } />
+              }
+            />
           </div>
         </div>
       </div>
       <div
-        className="post-details">
+        className="post-details"
+      >
         <div
-          className="post-action-details">
+          className="post-action-details"
+        >
           <span
-            className="post-icon">
+            className="post-icon"
+          >
             <svg
               className="icon shuttleGray"
               height="100%"
@@ -446,60 +540,74 @@ exports[`Snapshots ImagePost retweet 1`] = `
               viewBox="0 0 16 16"
               width="100%"
               xmlns="http://www.w3.org/2000/svg"
-              xmlnsXlink="http://www.w3.org/1999/xlink">
+              xmlnsXlink="http://www.w3.org/1999/xlink"
+            >
               <g
-                className="shuttleGray">
+                className="shuttleGray"
+              >
                 <path
-                  d="M8,16 C3.581722,16 0,12.418278 0,8 C0,3.581722 3.581722,0 8,0 C12.418278,0 16,3.581722 16,8 C16,12.418278 12.418278,16 8,16 Z M8,14 C11.3137085,14 14,11.3137085 14,8 C14,4.6862915 11.3137085,2 8,2 C4.6862915,2 2,4.6862915 2,8 C2,11.3137085 4.6862915,14 8,14 Z" />
+                  d="M8,16 C3.581722,16 0,12.418278 0,8 C0,3.581722 3.581722,0 8,0 C12.418278,0 16,3.581722 16,8 C16,12.418278 12.418278,16 8,16 Z M8,14 C11.3137085,14 14,11.3137085 14,8 C14,4.6862915 11.3137085,2 8,2 C4.6862915,2 2,4.6862915 2,8 C2,11.3137085 4.6862915,14 8,14 Z"
+                />
                 <rect
                   height="6"
                   rx="1"
                   width="2"
                   x="7"
-                  y="3" />
+                  y="3"
+                />
                 <rect
                   height="6"
                   rx="1"
                   transform="translate(9.418427, 9.578427) rotate(-225.000000) translate(-9.418427, -9.578427) "
                   width="2"
                   x="8.41842728"
-                  y="6.57842712" />
+                  y="6.57842712"
+                />
               </g>
             </svg>
           </span>
           <span
-            className="post-action">
+            className="post-action"
+          >
             <span
-              className="text small">
+              className="text small"
+            >
               This post is scheduled for 9:42pm (GMT)
             </span>
           </span>
         </div>
         <div
-          className="post-controls">
+          className="post-controls"
+        >
           <div>
             <span>
               <span
-                className="post-button">
+                className="post-button"
+              >
                 <button
                   className="no-style"
                   disabled={undefined}
-                  onClick={[Function]}>
+                  onClick={[Function]}
+                >
                   <span
-                    className="text small">
+                    className="text small"
+                  >
                     Delete
                   </span>
                 </button>
               </span>
             </span>
             <span
-              className="post-button-last">
+              className="post-button-last"
+            >
               <button
                 className="no-style"
                 disabled={undefined}
-                onClick={[Function]}>
+                onClick={[Function]}
+              >
                 <span
-                  className="text small">
+                  className="text small"
+                >
                   Edit
                 </span>
               </button>
@@ -514,19 +622,25 @@ exports[`Snapshots ImagePost retweet 1`] = `
 
 exports[`Snapshots ImagePost square image 1`] = `
 <div
-  className="post-container">
+  className="post-container"
+>
   <div
-    className="post">
+    className="post"
+  >
     <div
       className="card no-padding"
       onMouseEnter={undefined}
-      onMouseLeave={undefined}>
+      onMouseLeave={undefined}
+    >
       <div
-        className="post-details">
+        className="post-details"
+      >
         <div
-          className="post-author">
+          className="post-author"
+        >
           <span
-            className="post-details-author-image">
+            className="post-details-author-image"
+          >
             <img
               alt="Ash"
               className="circle"
@@ -541,29 +655,37 @@ exports[`Snapshots ImagePost square image 1`] = `
                   "objectFit": undefined,
                   "width": "1.25rem",
                 }
-              } />
+              }
+            />
           </span>
           <span
-            className="post-info">
+            className="post-info"
+          >
             <span
-              className="text small thin">
+              className="text small thin"
+            >
               Ash via web, created March 2nd at 12:45pm (GMT)
             </span>
           </span>
         </div>
       </div>
       <div
-        className="post-content">
+        className="post-content"
+      >
         <div
-          className="post-content">
+          className="post-content"
+        >
           <span
-            className="post-content-text">
+            className="post-content-text"
+          >
             <span
-              className="text">
+              className="text"
+            >
               What is a Product Designer? An awesome story by @jgadapee over on Medium! 
               <a
                 className="link"
-                href="https://austinstartups.com/what-is-a-product-designer-who-cares-eb38fc7afa7b#.i3r34a75x">
+                href="https://austinstartups.com/what-is-a-product-designer-who-cares-eb38fc7afa7b#.i3r34a75x"
+              >
                 http://buff.ly/1LTbUqv
               </a>
             </span>
@@ -583,16 +705,20 @@ exports[`Snapshots ImagePost square image 1`] = `
                   "objectFit": "cover",
                   "width": "15rem",
                 }
-              } />
+              }
+            />
           </div>
         </div>
       </div>
       <div
-        className="post-details">
+        className="post-details"
+      >
         <div
-          className="post-action-details">
+          className="post-action-details"
+        >
           <span
-            className="post-icon">
+            className="post-icon"
+          >
             <svg
               className="icon shuttleGray"
               height="100%"
@@ -600,60 +726,74 @@ exports[`Snapshots ImagePost square image 1`] = `
               viewBox="0 0 16 16"
               width="100%"
               xmlns="http://www.w3.org/2000/svg"
-              xmlnsXlink="http://www.w3.org/1999/xlink">
+              xmlnsXlink="http://www.w3.org/1999/xlink"
+            >
               <g
-                className="shuttleGray">
+                className="shuttleGray"
+              >
                 <path
-                  d="M8,16 C3.581722,16 0,12.418278 0,8 C0,3.581722 3.581722,0 8,0 C12.418278,0 16,3.581722 16,8 C16,12.418278 12.418278,16 8,16 Z M8,14 C11.3137085,14 14,11.3137085 14,8 C14,4.6862915 11.3137085,2 8,2 C4.6862915,2 2,4.6862915 2,8 C2,11.3137085 4.6862915,14 8,14 Z" />
+                  d="M8,16 C3.581722,16 0,12.418278 0,8 C0,3.581722 3.581722,0 8,0 C12.418278,0 16,3.581722 16,8 C16,12.418278 12.418278,16 8,16 Z M8,14 C11.3137085,14 14,11.3137085 14,8 C14,4.6862915 11.3137085,2 8,2 C4.6862915,2 2,4.6862915 2,8 C2,11.3137085 4.6862915,14 8,14 Z"
+                />
                 <rect
                   height="6"
                   rx="1"
                   width="2"
                   x="7"
-                  y="3" />
+                  y="3"
+                />
                 <rect
                   height="6"
                   rx="1"
                   transform="translate(9.418427, 9.578427) rotate(-225.000000) translate(-9.418427, -9.578427) "
                   width="2"
                   x="8.41842728"
-                  y="6.57842712" />
+                  y="6.57842712"
+                />
               </g>
             </svg>
           </span>
           <span
-            className="post-action">
+            className="post-action"
+          >
             <span
-              className="text small">
+              className="text small"
+            >
               This post is scheduled for 9:42pm (GMT)
             </span>
           </span>
         </div>
         <div
-          className="post-controls">
+          className="post-controls"
+        >
           <div>
             <span>
               <span
-                className="post-button">
+                className="post-button"
+              >
                 <button
                   className="no-style"
                   disabled={undefined}
-                  onClick={[Function]}>
+                  onClick={[Function]}
+                >
                   <span
-                    className="text small">
+                    className="text small"
+                  >
                     Delete
                   </span>
                 </button>
               </span>
             </span>
             <span
-              className="post-button-last">
+              className="post-button-last"
+            >
               <button
                 className="no-style"
                 disabled={undefined}
-                onClick={[Function]}>
+                onClick={[Function]}
+              >
                 <span
-                  className="text small">
+                  className="text small"
+                >
                   Edit
                 </span>
               </button>
@@ -668,19 +808,25 @@ exports[`Snapshots ImagePost square image 1`] = `
 
 exports[`Snapshots ImagePost tall image 1`] = `
 <div
-  className="post-container">
+  className="post-container"
+>
   <div
-    className="post">
+    className="post"
+  >
     <div
       className="card no-padding"
       onMouseEnter={undefined}
-      onMouseLeave={undefined}>
+      onMouseLeave={undefined}
+    >
       <div
-        className="post-details">
+        className="post-details"
+      >
         <div
-          className="post-author">
+          className="post-author"
+        >
           <span
-            className="post-details-author-image">
+            className="post-details-author-image"
+          >
             <img
               alt="Ash"
               className="circle"
@@ -695,29 +841,37 @@ exports[`Snapshots ImagePost tall image 1`] = `
                   "objectFit": undefined,
                   "width": "1.25rem",
                 }
-              } />
+              }
+            />
           </span>
           <span
-            className="post-info">
+            className="post-info"
+          >
             <span
-              className="text small thin">
+              className="text small thin"
+            >
               Ash via web, created March 2nd at 12:45pm (GMT)
             </span>
           </span>
         </div>
       </div>
       <div
-        className="post-content">
+        className="post-content"
+      >
         <div
-          className="post-content">
+          className="post-content"
+        >
           <span
-            className="post-content-text">
+            className="post-content-text"
+          >
             <span
-              className="text">
+              className="text"
+            >
               What is a Product Designer? An awesome story by @jgadapee over on Medium! 
               <a
                 className="link"
-                href="https://austinstartups.com/what-is-a-product-designer-who-cares-eb38fc7afa7b#.i3r34a75x">
+                href="https://austinstartups.com/what-is-a-product-designer-who-cares-eb38fc7afa7b#.i3r34a75x"
+              >
                 http://buff.ly/1LTbUqv
               </a>
             </span>
@@ -737,16 +891,20 @@ exports[`Snapshots ImagePost tall image 1`] = `
                   "objectFit": "cover",
                   "width": "15rem",
                 }
-              } />
+              }
+            />
           </div>
         </div>
       </div>
       <div
-        className="post-details">
+        className="post-details"
+      >
         <div
-          className="post-action-details">
+          className="post-action-details"
+        >
           <span
-            className="post-icon">
+            className="post-icon"
+          >
             <svg
               className="icon shuttleGray"
               height="100%"
@@ -754,60 +912,74 @@ exports[`Snapshots ImagePost tall image 1`] = `
               viewBox="0 0 16 16"
               width="100%"
               xmlns="http://www.w3.org/2000/svg"
-              xmlnsXlink="http://www.w3.org/1999/xlink">
+              xmlnsXlink="http://www.w3.org/1999/xlink"
+            >
               <g
-                className="shuttleGray">
+                className="shuttleGray"
+              >
                 <path
-                  d="M8,16 C3.581722,16 0,12.418278 0,8 C0,3.581722 3.581722,0 8,0 C12.418278,0 16,3.581722 16,8 C16,12.418278 12.418278,16 8,16 Z M8,14 C11.3137085,14 14,11.3137085 14,8 C14,4.6862915 11.3137085,2 8,2 C4.6862915,2 2,4.6862915 2,8 C2,11.3137085 4.6862915,14 8,14 Z" />
+                  d="M8,16 C3.581722,16 0,12.418278 0,8 C0,3.581722 3.581722,0 8,0 C12.418278,0 16,3.581722 16,8 C16,12.418278 12.418278,16 8,16 Z M8,14 C11.3137085,14 14,11.3137085 14,8 C14,4.6862915 11.3137085,2 8,2 C4.6862915,2 2,4.6862915 2,8 C2,11.3137085 4.6862915,14 8,14 Z"
+                />
                 <rect
                   height="6"
                   rx="1"
                   width="2"
                   x="7"
-                  y="3" />
+                  y="3"
+                />
                 <rect
                   height="6"
                   rx="1"
                   transform="translate(9.418427, 9.578427) rotate(-225.000000) translate(-9.418427, -9.578427) "
                   width="2"
                   x="8.41842728"
-                  y="6.57842712" />
+                  y="6.57842712"
+                />
               </g>
             </svg>
           </span>
           <span
-            className="post-action">
+            className="post-action"
+          >
             <span
-              className="text small">
+              className="text small"
+            >
               This post is scheduled for 9:42pm (GMT)
             </span>
           </span>
         </div>
         <div
-          className="post-controls">
+          className="post-controls"
+        >
           <div>
             <span>
               <span
-                className="post-button">
+                className="post-button"
+              >
                 <button
                   className="no-style"
                   disabled={undefined}
-                  onClick={[Function]}>
+                  onClick={[Function]}
+                >
                   <span
-                    className="text small">
+                    className="text small"
+                  >
                     Delete
                   </span>
                 </button>
               </span>
             </span>
             <span
-              className="post-button-last">
+              className="post-button-last"
+            >
               <button
                 className="no-style"
                 disabled={undefined}
-                onClick={[Function]}>
+                onClick={[Function]}
+              >
                 <span
-                  className="text small">
+                  className="text small"
+                >
                   Edit
                 </span>
               </button>
@@ -822,19 +994,25 @@ exports[`Snapshots ImagePost tall image 1`] = `
 
 exports[`Snapshots ImagePost wide image 1`] = `
 <div
-  className="post-container">
+  className="post-container"
+>
   <div
-    className="post">
+    className="post"
+  >
     <div
       className="card no-padding"
       onMouseEnter={undefined}
-      onMouseLeave={undefined}>
+      onMouseLeave={undefined}
+    >
       <div
-        className="post-details">
+        className="post-details"
+      >
         <div
-          className="post-author">
+          className="post-author"
+        >
           <span
-            className="post-details-author-image">
+            className="post-details-author-image"
+          >
             <img
               alt="Ash"
               className="circle"
@@ -849,29 +1027,37 @@ exports[`Snapshots ImagePost wide image 1`] = `
                   "objectFit": undefined,
                   "width": "1.25rem",
                 }
-              } />
+              }
+            />
           </span>
           <span
-            className="post-info">
+            className="post-info"
+          >
             <span
-              className="text small thin">
+              className="text small thin"
+            >
               Ash via web, created March 2nd at 12:45pm (GMT)
             </span>
           </span>
         </div>
       </div>
       <div
-        className="post-content">
+        className="post-content"
+      >
         <div
-          className="post-content">
+          className="post-content"
+        >
           <span
-            className="post-content-text">
+            className="post-content-text"
+          >
             <span
-              className="text">
+              className="text"
+            >
               What is a Product Designer? An awesome story by @jgadapee over on Medium! 
               <a
                 className="link"
-                href="https://austinstartups.com/what-is-a-product-designer-who-cares-eb38fc7afa7b#.i3r34a75x">
+                href="https://austinstartups.com/what-is-a-product-designer-who-cares-eb38fc7afa7b#.i3r34a75x"
+              >
                 http://buff.ly/1LTbUqv
               </a>
             </span>
@@ -891,16 +1077,20 @@ exports[`Snapshots ImagePost wide image 1`] = `
                   "objectFit": "cover",
                   "width": "15rem",
                 }
-              } />
+              }
+            />
           </div>
         </div>
       </div>
       <div
-        className="post-details">
+        className="post-details"
+      >
         <div
-          className="post-action-details">
+          className="post-action-details"
+        >
           <span
-            className="post-icon">
+            className="post-icon"
+          >
             <svg
               className="icon shuttleGray"
               height="100%"
@@ -908,60 +1098,74 @@ exports[`Snapshots ImagePost wide image 1`] = `
               viewBox="0 0 16 16"
               width="100%"
               xmlns="http://www.w3.org/2000/svg"
-              xmlnsXlink="http://www.w3.org/1999/xlink">
+              xmlnsXlink="http://www.w3.org/1999/xlink"
+            >
               <g
-                className="shuttleGray">
+                className="shuttleGray"
+              >
                 <path
-                  d="M8,16 C3.581722,16 0,12.418278 0,8 C0,3.581722 3.581722,0 8,0 C12.418278,0 16,3.581722 16,8 C16,12.418278 12.418278,16 8,16 Z M8,14 C11.3137085,14 14,11.3137085 14,8 C14,4.6862915 11.3137085,2 8,2 C4.6862915,2 2,4.6862915 2,8 C2,11.3137085 4.6862915,14 8,14 Z" />
+                  d="M8,16 C3.581722,16 0,12.418278 0,8 C0,3.581722 3.581722,0 8,0 C12.418278,0 16,3.581722 16,8 C16,12.418278 12.418278,16 8,16 Z M8,14 C11.3137085,14 14,11.3137085 14,8 C14,4.6862915 11.3137085,2 8,2 C4.6862915,2 2,4.6862915 2,8 C2,11.3137085 4.6862915,14 8,14 Z"
+                />
                 <rect
                   height="6"
                   rx="1"
                   width="2"
                   x="7"
-                  y="3" />
+                  y="3"
+                />
                 <rect
                   height="6"
                   rx="1"
                   transform="translate(9.418427, 9.578427) rotate(-225.000000) translate(-9.418427, -9.578427) "
                   width="2"
                   x="8.41842728"
-                  y="6.57842712" />
+                  y="6.57842712"
+                />
               </g>
             </svg>
           </span>
           <span
-            className="post-action">
+            className="post-action"
+          >
             <span
-              className="text small">
+              className="text small"
+            >
               This post is scheduled for 9:42pm (GMT)
             </span>
           </span>
         </div>
         <div
-          className="post-controls">
+          className="post-controls"
+        >
           <div>
             <span>
               <span
-                className="post-button">
+                className="post-button"
+              >
                 <button
                   className="no-style"
                   disabled={undefined}
-                  onClick={[Function]}>
+                  onClick={[Function]}
+                >
                   <span
-                    className="text small">
+                    className="text small"
+                  >
                     Delete
                   </span>
                 </button>
               </span>
             </span>
             <span
-              className="post-button-last">
+              className="post-button-last"
+            >
               <button
                 className="no-style"
                 disabled={undefined}
-                onClick={[Function]}>
+                onClick={[Function]}
+              >
                 <span
-                  className="text small">
+                  className="text small"
+                >
                   Edit
                 </span>
               </button>
@@ -976,19 +1180,25 @@ exports[`Snapshots ImagePost wide image 1`] = `
 
 exports[`Snapshots LinkPost default 1`] = `
 <div
-  className="post-container">
+  className="post-container"
+>
   <div
-    className="post">
+    className="post"
+  >
     <div
       className="card no-padding"
       onMouseEnter={undefined}
-      onMouseLeave={undefined}>
+      onMouseLeave={undefined}
+    >
       <div
-        className="post-details">
+        className="post-details"
+      >
         <div
-          className="post-author">
+          className="post-author"
+        >
           <span
-            className="post-details-author-image">
+            className="post-details-author-image"
+          >
             <img
               alt="Ash"
               className="circle"
@@ -1003,29 +1213,37 @@ exports[`Snapshots LinkPost default 1`] = `
                   "objectFit": undefined,
                   "width": "1.25rem",
                 }
-              } />
+              }
+            />
           </span>
           <span
-            className="post-info">
+            className="post-info"
+          >
             <span
-              className="text small thin">
+              className="text small thin"
+            >
               Ash via web, created March 2nd at 12:45pm (GMT)
             </span>
           </span>
         </div>
       </div>
       <div
-        className="post-content">
+        className="post-content"
+      >
         <div
-          className="post-content">
+          className="post-content"
+        >
           <div
-            className="post-content-text">
+            className="post-content-text"
+          >
             <span
-              className="text">
+              className="text"
+            >
               What is a Product Designer? An awesome story by @jgadapee over on Medium! 
               <a
                 className="link"
-                href="https://austinstartups.com/what-is-a-product-designer-who-cares-eb38fc7afa7b#.i3r34a75x">
+                href="https://austinstartups.com/what-is-a-product-designer-who-cares-eb38fc7afa7b#.i3r34a75x"
+              >
                 http://buff.ly/1LTbUqv
               </a>
             </span>
@@ -1033,13 +1251,16 @@ exports[`Snapshots LinkPost default 1`] = `
           <div>
             <a
               className="link unstyled"
-              href="https://austinstartups.com/what-is-a-product-designer-who-cares-eb38fc7afa7b#.i3r34a75x">
+              href="https://austinstartups.com/what-is-a-product-designer-who-cares-eb38fc7afa7b#.i3r34a75x"
+            >
               <div
                 className="card no-padding"
                 onMouseEnter={undefined}
-                onMouseLeave={undefined}>
+                onMouseLeave={undefined}
+              >
                 <div
-                  className="link-attachment-content">
+                  className="link-attachment-content"
+                >
                   <img
                     alt="Image"
                     className="rounded"
@@ -1054,25 +1275,31 @@ exports[`Snapshots LinkPost default 1`] = `
                         "objectFit": "cover",
                         "width": "15rem",
                       }
-                    } />
+                    }
+                  />
                   <div
-                    className="link-attachment-text">
+                    className="link-attachment-text"
+                  >
                     <div>
                       <span
-                        className="text">
+                        className="text"
+                      >
                         What is a Product Designer?
                       </span>
                     </div>
                     <div
-                      className="link-url">
+                      className="link-url"
+                    >
                       <span
-                        className="text small gray">
+                        className="text small gray"
+                      >
                         https://austinstartups.com/what-is-a-product-designer-who-cares-eb38fc7afa7b#.i3r34a75x
                       </span>
                     </div>
                     <div>
                       <span
-                        className="text small">
+                        className="text small"
+                      >
                         A brief history at how history and markets influence design titles
                       </span>
                     </div>
@@ -1084,11 +1311,14 @@ exports[`Snapshots LinkPost default 1`] = `
         </div>
       </div>
       <div
-        className="post-details">
+        className="post-details"
+      >
         <div
-          className="post-action-details">
+          className="post-action-details"
+        >
           <span
-            className="post-icon">
+            className="post-icon"
+          >
             <svg
               className="icon shuttleGray"
               height="100%"
@@ -1096,60 +1326,74 @@ exports[`Snapshots LinkPost default 1`] = `
               viewBox="0 0 16 16"
               width="100%"
               xmlns="http://www.w3.org/2000/svg"
-              xmlnsXlink="http://www.w3.org/1999/xlink">
+              xmlnsXlink="http://www.w3.org/1999/xlink"
+            >
               <g
-                className="shuttleGray">
+                className="shuttleGray"
+              >
                 <path
-                  d="M8,16 C3.581722,16 0,12.418278 0,8 C0,3.581722 3.581722,0 8,0 C12.418278,0 16,3.581722 16,8 C16,12.418278 12.418278,16 8,16 Z M8,14 C11.3137085,14 14,11.3137085 14,8 C14,4.6862915 11.3137085,2 8,2 C4.6862915,2 2,4.6862915 2,8 C2,11.3137085 4.6862915,14 8,14 Z" />
+                  d="M8,16 C3.581722,16 0,12.418278 0,8 C0,3.581722 3.581722,0 8,0 C12.418278,0 16,3.581722 16,8 C16,12.418278 12.418278,16 8,16 Z M8,14 C11.3137085,14 14,11.3137085 14,8 C14,4.6862915 11.3137085,2 8,2 C4.6862915,2 2,4.6862915 2,8 C2,11.3137085 4.6862915,14 8,14 Z"
+                />
                 <rect
                   height="6"
                   rx="1"
                   width="2"
                   x="7"
-                  y="3" />
+                  y="3"
+                />
                 <rect
                   height="6"
                   rx="1"
                   transform="translate(9.418427, 9.578427) rotate(-225.000000) translate(-9.418427, -9.578427) "
                   width="2"
                   x="8.41842728"
-                  y="6.57842712" />
+                  y="6.57842712"
+                />
               </g>
             </svg>
           </span>
           <span
-            className="post-action">
+            className="post-action"
+          >
             <span
-              className="text small">
+              className="text small"
+            >
               This post is scheduled for 9:42pm (GMT)
             </span>
           </span>
         </div>
         <div
-          className="post-controls">
+          className="post-controls"
+        >
           <div>
             <span>
               <span
-                className="post-button">
+                className="post-button"
+              >
                 <button
                   className="no-style"
                   disabled={undefined}
-                  onClick={[Function]}>
+                  onClick={[Function]}
+                >
                   <span
-                    className="text small">
+                    className="text small"
+                  >
                     Delete
                   </span>
                 </button>
               </span>
             </span>
             <span
-              className="post-button-last">
+              className="post-button-last"
+            >
               <button
                 className="no-style"
                 disabled={undefined}
-                onClick={[Function]}>
+                onClick={[Function]}
+              >
                 <span
-                  className="text small">
+                  className="text small"
+                >
                   Edit
                 </span>
               </button>
@@ -1164,19 +1408,25 @@ exports[`Snapshots LinkPost default 1`] = `
 
 exports[`Snapshots LinkPost manager 1`] = `
 <div
-  className="post-container">
+  className="post-container"
+>
   <div
-    className="post">
+    className="post"
+  >
     <div
       className="card no-padding"
       onMouseEnter={undefined}
-      onMouseLeave={undefined}>
+      onMouseLeave={undefined}
+    >
       <div
-        className="post-details">
+        className="post-details"
+      >
         <div
-          className="post-author">
+          className="post-author"
+        >
           <span
-            className="post-details-author-image">
+            className="post-details-author-image"
+          >
             <img
               alt="Ash"
               className="circle"
@@ -1191,29 +1441,37 @@ exports[`Snapshots LinkPost manager 1`] = `
                   "objectFit": undefined,
                   "width": "1.25rem",
                 }
-              } />
+              }
+            />
           </span>
           <span
-            className="post-info">
+            className="post-info"
+          >
             <span
-              className="text small thin">
+              className="text small thin"
+            >
               Ash via web, created March 2nd at 12:45pm (GMT)
             </span>
           </span>
         </div>
       </div>
       <div
-        className="post-content">
+        className="post-content"
+      >
         <div
-          className="post-content">
+          className="post-content"
+        >
           <div
-            className="post-content-text">
+            className="post-content-text"
+          >
             <span
-              className="text">
+              className="text"
+            >
               What is a Product Designer? An awesome story by @jgadapee over on Medium! 
               <a
                 className="link"
-                href="https://austinstartups.com/what-is-a-product-designer-who-cares-eb38fc7afa7b#.i3r34a75x">
+                href="https://austinstartups.com/what-is-a-product-designer-who-cares-eb38fc7afa7b#.i3r34a75x"
+              >
                 http://buff.ly/1LTbUqv
               </a>
             </span>
@@ -1221,13 +1479,16 @@ exports[`Snapshots LinkPost manager 1`] = `
           <div>
             <a
               className="link unstyled"
-              href="https://austinstartups.com/what-is-a-product-designer-who-cares-eb38fc7afa7b#.i3r34a75x">
+              href="https://austinstartups.com/what-is-a-product-designer-who-cares-eb38fc7afa7b#.i3r34a75x"
+            >
               <div
                 className="card no-padding"
                 onMouseEnter={undefined}
-                onMouseLeave={undefined}>
+                onMouseLeave={undefined}
+              >
                 <div
-                  className="link-attachment-content">
+                  className="link-attachment-content"
+                >
                   <img
                     alt="Image"
                     className="rounded"
@@ -1242,25 +1503,31 @@ exports[`Snapshots LinkPost manager 1`] = `
                         "objectFit": "cover",
                         "width": "15rem",
                       }
-                    } />
+                    }
+                  />
                   <div
-                    className="link-attachment-text">
+                    className="link-attachment-text"
+                  >
                     <div>
                       <span
-                        className="text">
+                        className="text"
+                      >
                         What is a Product Designer?
                       </span>
                     </div>
                     <div
-                      className="link-url">
+                      className="link-url"
+                    >
                       <span
-                        className="text small gray">
+                        className="text small gray"
+                      >
                         https://austinstartups.com/what-is-a-product-designer-who-cares-eb38fc7afa7b#.i3r34a75x
                       </span>
                     </div>
                     <div>
                       <span
-                        className="text small">
+                        className="text small"
+                      >
                         A brief history at how history and markets influence design titles
                       </span>
                     </div>
@@ -1272,11 +1539,14 @@ exports[`Snapshots LinkPost manager 1`] = `
         </div>
       </div>
       <div
-        className="post-details">
+        className="post-details"
+      >
         <div
-          className="post-action-details">
+          className="post-action-details"
+        >
           <span
-            className="post-icon">
+            className="post-icon"
+          >
             <svg
               className="icon shuttleGray"
               height="100%"
@@ -1284,74 +1554,92 @@ exports[`Snapshots LinkPost manager 1`] = `
               viewBox="0 0 16 16"
               width="100%"
               xmlns="http://www.w3.org/2000/svg"
-              xmlnsXlink="http://www.w3.org/1999/xlink">
+              xmlnsXlink="http://www.w3.org/1999/xlink"
+            >
               <g
-                className="shuttleGray">
+                className="shuttleGray"
+              >
                 <path
-                  d="M8,16 C3.581722,16 0,12.418278 0,8 C0,3.581722 3.581722,0 8,0 C12.418278,0 16,3.581722 16,8 C16,12.418278 12.418278,16 8,16 Z M8,14 C11.3137085,14 14,11.3137085 14,8 C14,4.6862915 11.3137085,2 8,2 C4.6862915,2 2,4.6862915 2,8 C2,11.3137085 4.6862915,14 8,14 Z" />
+                  d="M8,16 C3.581722,16 0,12.418278 0,8 C0,3.581722 3.581722,0 8,0 C12.418278,0 16,3.581722 16,8 C16,12.418278 12.418278,16 8,16 Z M8,14 C11.3137085,14 14,11.3137085 14,8 C14,4.6862915 11.3137085,2 8,2 C4.6862915,2 2,4.6862915 2,8 C2,11.3137085 4.6862915,14 8,14 Z"
+                />
                 <rect
                   height="6"
                   rx="1"
                   width="2"
                   x="7"
-                  y="3" />
+                  y="3"
+                />
                 <rect
                   height="6"
                   rx="1"
                   transform="translate(9.418427, 9.578427) rotate(-225.000000) translate(-9.418427, -9.578427) "
                   width="2"
                   x="8.41842728"
-                  y="6.57842712" />
+                  y="6.57842712"
+                />
               </g>
             </svg>
           </span>
           <span
-            className="post-action">
+            className="post-action"
+          >
             <span
-              className="text small">
+              className="text small"
+            >
               This post is scheduled for 9:42pm (GMT)
             </span>
           </span>
         </div>
         <div
-          className="post-controls">
+          className="post-controls"
+        >
           <div>
             <span>
               <span
-                className="post-button">
+                className="post-button"
+              >
                 <button
                   className="no-style"
                   disabled={undefined}
-                  onClick={[Function]}>
+                  onClick={[Function]}
+                >
                   <span
-                    className="text small">
+                    className="text small"
+                  >
                     Delete
                   </span>
                 </button>
               </span>
             </span>
             <span
-              className="post-button-last">
+              className="post-button-last"
+            >
               <button
                 className="no-style"
                 disabled={undefined}
-                onClick={[Function]}>
+                onClick={[Function]}
+              >
                 <span
-                  className="text small">
+                  className="text small"
+                >
                   Edit
                 </span>
               </button>
             </span>
             <span
-              className="post-button-last">
+              className="post-button-last"
+            >
               <span
-                className="vertical-line" />
+                className="vertical-line"
+              />
               <button
                 className="no-style"
                 disabled={undefined}
-                onClick={[Function]}>
+                onClick={[Function]}
+              >
                 <span
-                  className="text small blue">
+                  className="text small blue"
+                >
                   Approve
                 </span>
               </button>
@@ -1366,19 +1654,25 @@ exports[`Snapshots LinkPost manager 1`] = `
 
 exports[`Snapshots LinkPost square image 1`] = `
 <div
-  className="post-container">
+  className="post-container"
+>
   <div
-    className="post">
+    className="post"
+  >
     <div
       className="card no-padding"
       onMouseEnter={undefined}
-      onMouseLeave={undefined}>
+      onMouseLeave={undefined}
+    >
       <div
-        className="post-details">
+        className="post-details"
+      >
         <div
-          className="post-author">
+          className="post-author"
+        >
           <span
-            className="post-details-author-image">
+            className="post-details-author-image"
+          >
             <img
               alt="Ash"
               className="circle"
@@ -1393,29 +1687,37 @@ exports[`Snapshots LinkPost square image 1`] = `
                   "objectFit": undefined,
                   "width": "1.25rem",
                 }
-              } />
+              }
+            />
           </span>
           <span
-            className="post-info">
+            className="post-info"
+          >
             <span
-              className="text small thin">
+              className="text small thin"
+            >
               Ash via web, created March 2nd at 12:45pm (GMT)
             </span>
           </span>
         </div>
       </div>
       <div
-        className="post-content">
+        className="post-content"
+      >
         <div
-          className="post-content">
+          className="post-content"
+        >
           <div
-            className="post-content-text">
+            className="post-content-text"
+          >
             <span
-              className="text">
+              className="text"
+            >
               What is a Product Designer? An awesome story by @jgadapee over on Medium! 
               <a
                 className="link"
-                href="https://austinstartups.com/what-is-a-product-designer-who-cares-eb38fc7afa7b#.i3r34a75x">
+                href="https://austinstartups.com/what-is-a-product-designer-who-cares-eb38fc7afa7b#.i3r34a75x"
+              >
                 http://buff.ly/1LTbUqv
               </a>
             </span>
@@ -1423,13 +1725,16 @@ exports[`Snapshots LinkPost square image 1`] = `
           <div>
             <a
               className="link unstyled"
-              href="https://austinstartups.com/what-is-a-product-designer-who-cares-eb38fc7afa7b#.i3r34a75x">
+              href="https://austinstartups.com/what-is-a-product-designer-who-cares-eb38fc7afa7b#.i3r34a75x"
+            >
               <div
                 className="card no-padding"
                 onMouseEnter={undefined}
-                onMouseLeave={undefined}>
+                onMouseLeave={undefined}
+              >
                 <div
-                  className="link-attachment-content">
+                  className="link-attachment-content"
+                >
                   <img
                     alt="Image"
                     className="rounded"
@@ -1444,25 +1749,31 @@ exports[`Snapshots LinkPost square image 1`] = `
                         "objectFit": "cover",
                         "width": "15rem",
                       }
-                    } />
+                    }
+                  />
                   <div
-                    className="link-attachment-text">
+                    className="link-attachment-text"
+                  >
                     <div>
                       <span
-                        className="text">
+                        className="text"
+                      >
                         What is a Product Designer?
                       </span>
                     </div>
                     <div
-                      className="link-url">
+                      className="link-url"
+                    >
                       <span
-                        className="text small gray">
+                        className="text small gray"
+                      >
                         https://austinstartups.com/what-is-a-product-designer-who-cares-eb38fc7afa7b#.i3r34a75x
                       </span>
                     </div>
                     <div>
                       <span
-                        className="text small">
+                        className="text small"
+                      >
                         A brief history at how history and markets influence design titles
                       </span>
                     </div>
@@ -1474,11 +1785,14 @@ exports[`Snapshots LinkPost square image 1`] = `
         </div>
       </div>
       <div
-        className="post-details">
+        className="post-details"
+      >
         <div
-          className="post-action-details">
+          className="post-action-details"
+        >
           <span
-            className="post-icon">
+            className="post-icon"
+          >
             <svg
               className="icon shuttleGray"
               height="100%"
@@ -1486,60 +1800,74 @@ exports[`Snapshots LinkPost square image 1`] = `
               viewBox="0 0 16 16"
               width="100%"
               xmlns="http://www.w3.org/2000/svg"
-              xmlnsXlink="http://www.w3.org/1999/xlink">
+              xmlnsXlink="http://www.w3.org/1999/xlink"
+            >
               <g
-                className="shuttleGray">
+                className="shuttleGray"
+              >
                 <path
-                  d="M8,16 C3.581722,16 0,12.418278 0,8 C0,3.581722 3.581722,0 8,0 C12.418278,0 16,3.581722 16,8 C16,12.418278 12.418278,16 8,16 Z M8,14 C11.3137085,14 14,11.3137085 14,8 C14,4.6862915 11.3137085,2 8,2 C4.6862915,2 2,4.6862915 2,8 C2,11.3137085 4.6862915,14 8,14 Z" />
+                  d="M8,16 C3.581722,16 0,12.418278 0,8 C0,3.581722 3.581722,0 8,0 C12.418278,0 16,3.581722 16,8 C16,12.418278 12.418278,16 8,16 Z M8,14 C11.3137085,14 14,11.3137085 14,8 C14,4.6862915 11.3137085,2 8,2 C4.6862915,2 2,4.6862915 2,8 C2,11.3137085 4.6862915,14 8,14 Z"
+                />
                 <rect
                   height="6"
                   rx="1"
                   width="2"
                   x="7"
-                  y="3" />
+                  y="3"
+                />
                 <rect
                   height="6"
                   rx="1"
                   transform="translate(9.418427, 9.578427) rotate(-225.000000) translate(-9.418427, -9.578427) "
                   width="2"
                   x="8.41842728"
-                  y="6.57842712" />
+                  y="6.57842712"
+                />
               </g>
             </svg>
           </span>
           <span
-            className="post-action">
+            className="post-action"
+          >
             <span
-              className="text small">
+              className="text small"
+            >
               This post is scheduled for 9:42pm (GMT)
             </span>
           </span>
         </div>
         <div
-          className="post-controls">
+          className="post-controls"
+        >
           <div>
             <span>
               <span
-                className="post-button">
+                className="post-button"
+              >
                 <button
                   className="no-style"
                   disabled={undefined}
-                  onClick={[Function]}>
+                  onClick={[Function]}
+                >
                   <span
-                    className="text small">
+                    className="text small"
+                  >
                     Delete
                   </span>
                 </button>
               </span>
             </span>
             <span
-              className="post-button-last">
+              className="post-button-last"
+            >
               <button
                 className="no-style"
                 disabled={undefined}
-                onClick={[Function]}>
+                onClick={[Function]}
+              >
                 <span
-                  className="text small">
+                  className="text small"
+                >
                   Edit
                 </span>
               </button>
@@ -1554,19 +1882,25 @@ exports[`Snapshots LinkPost square image 1`] = `
 
 exports[`Snapshots LinkPost tall image 1`] = `
 <div
-  className="post-container">
+  className="post-container"
+>
   <div
-    className="post">
+    className="post"
+  >
     <div
       className="card no-padding"
       onMouseEnter={undefined}
-      onMouseLeave={undefined}>
+      onMouseLeave={undefined}
+    >
       <div
-        className="post-details">
+        className="post-details"
+      >
         <div
-          className="post-author">
+          className="post-author"
+        >
           <span
-            className="post-details-author-image">
+            className="post-details-author-image"
+          >
             <img
               alt="Ash"
               className="circle"
@@ -1581,29 +1915,37 @@ exports[`Snapshots LinkPost tall image 1`] = `
                   "objectFit": undefined,
                   "width": "1.25rem",
                 }
-              } />
+              }
+            />
           </span>
           <span
-            className="post-info">
+            className="post-info"
+          >
             <span
-              className="text small thin">
+              className="text small thin"
+            >
               Ash via web, created March 2nd at 12:45pm (GMT)
             </span>
           </span>
         </div>
       </div>
       <div
-        className="post-content">
+        className="post-content"
+      >
         <div
-          className="post-content">
+          className="post-content"
+        >
           <div
-            className="post-content-text">
+            className="post-content-text"
+          >
             <span
-              className="text">
+              className="text"
+            >
               What is a Product Designer? An awesome story by @jgadapee over on Medium! 
               <a
                 className="link"
-                href="https://austinstartups.com/what-is-a-product-designer-who-cares-eb38fc7afa7b#.i3r34a75x">
+                href="https://austinstartups.com/what-is-a-product-designer-who-cares-eb38fc7afa7b#.i3r34a75x"
+              >
                 http://buff.ly/1LTbUqv
               </a>
             </span>
@@ -1611,13 +1953,16 @@ exports[`Snapshots LinkPost tall image 1`] = `
           <div>
             <a
               className="link unstyled"
-              href="https://austinstartups.com/what-is-a-product-designer-who-cares-eb38fc7afa7b#.i3r34a75x">
+              href="https://austinstartups.com/what-is-a-product-designer-who-cares-eb38fc7afa7b#.i3r34a75x"
+            >
               <div
                 className="card no-padding"
                 onMouseEnter={undefined}
-                onMouseLeave={undefined}>
+                onMouseLeave={undefined}
+              >
                 <div
-                  className="link-attachment-content">
+                  className="link-attachment-content"
+                >
                   <img
                     alt="Image"
                     className="rounded"
@@ -1632,25 +1977,31 @@ exports[`Snapshots LinkPost tall image 1`] = `
                         "objectFit": "cover",
                         "width": "15rem",
                       }
-                    } />
+                    }
+                  />
                   <div
-                    className="link-attachment-text">
+                    className="link-attachment-text"
+                  >
                     <div>
                       <span
-                        className="text">
+                        className="text"
+                      >
                         What is a Product Designer?
                       </span>
                     </div>
                     <div
-                      className="link-url">
+                      className="link-url"
+                    >
                       <span
-                        className="text small gray">
+                        className="text small gray"
+                      >
                         https://austinstartups.com/what-is-a-product-designer-who-cares-eb38fc7afa7b#.i3r34a75x
                       </span>
                     </div>
                     <div>
                       <span
-                        className="text small">
+                        className="text small"
+                      >
                         A brief history at how history and markets influence design titles
                       </span>
                     </div>
@@ -1662,11 +2013,14 @@ exports[`Snapshots LinkPost tall image 1`] = `
         </div>
       </div>
       <div
-        className="post-details">
+        className="post-details"
+      >
         <div
-          className="post-action-details">
+          className="post-action-details"
+        >
           <span
-            className="post-icon">
+            className="post-icon"
+          >
             <svg
               className="icon shuttleGray"
               height="100%"
@@ -1674,60 +2028,74 @@ exports[`Snapshots LinkPost tall image 1`] = `
               viewBox="0 0 16 16"
               width="100%"
               xmlns="http://www.w3.org/2000/svg"
-              xmlnsXlink="http://www.w3.org/1999/xlink">
+              xmlnsXlink="http://www.w3.org/1999/xlink"
+            >
               <g
-                className="shuttleGray">
+                className="shuttleGray"
+              >
                 <path
-                  d="M8,16 C3.581722,16 0,12.418278 0,8 C0,3.581722 3.581722,0 8,0 C12.418278,0 16,3.581722 16,8 C16,12.418278 12.418278,16 8,16 Z M8,14 C11.3137085,14 14,11.3137085 14,8 C14,4.6862915 11.3137085,2 8,2 C4.6862915,2 2,4.6862915 2,8 C2,11.3137085 4.6862915,14 8,14 Z" />
+                  d="M8,16 C3.581722,16 0,12.418278 0,8 C0,3.581722 3.581722,0 8,0 C12.418278,0 16,3.581722 16,8 C16,12.418278 12.418278,16 8,16 Z M8,14 C11.3137085,14 14,11.3137085 14,8 C14,4.6862915 11.3137085,2 8,2 C4.6862915,2 2,4.6862915 2,8 C2,11.3137085 4.6862915,14 8,14 Z"
+                />
                 <rect
                   height="6"
                   rx="1"
                   width="2"
                   x="7"
-                  y="3" />
+                  y="3"
+                />
                 <rect
                   height="6"
                   rx="1"
                   transform="translate(9.418427, 9.578427) rotate(-225.000000) translate(-9.418427, -9.578427) "
                   width="2"
                   x="8.41842728"
-                  y="6.57842712" />
+                  y="6.57842712"
+                />
               </g>
             </svg>
           </span>
           <span
-            className="post-action">
+            className="post-action"
+          >
             <span
-              className="text small">
+              className="text small"
+            >
               This post is scheduled for 9:42pm (GMT)
             </span>
           </span>
         </div>
         <div
-          className="post-controls">
+          className="post-controls"
+        >
           <div>
             <span>
               <span
-                className="post-button">
+                className="post-button"
+              >
                 <button
                   className="no-style"
                   disabled={undefined}
-                  onClick={[Function]}>
+                  onClick={[Function]}
+                >
                   <span
-                    className="text small">
+                    className="text small"
+                  >
                     Delete
                   </span>
                 </button>
               </span>
             </span>
             <span
-              className="post-button-last">
+              className="post-button-last"
+            >
               <button
                 className="no-style"
                 disabled={undefined}
-                onClick={[Function]}>
+                onClick={[Function]}
+              >
                 <span
-                  className="text small">
+                  className="text small"
+                >
                   Edit
                 </span>
               </button>
@@ -1742,19 +2110,25 @@ exports[`Snapshots LinkPost tall image 1`] = `
 
 exports[`Snapshots LinkPost wide image 1`] = `
 <div
-  className="post-container">
+  className="post-container"
+>
   <div
-    className="post">
+    className="post"
+  >
     <div
       className="card no-padding"
       onMouseEnter={undefined}
-      onMouseLeave={undefined}>
+      onMouseLeave={undefined}
+    >
       <div
-        className="post-details">
+        className="post-details"
+      >
         <div
-          className="post-author">
+          className="post-author"
+        >
           <span
-            className="post-details-author-image">
+            className="post-details-author-image"
+          >
             <img
               alt="Ash"
               className="circle"
@@ -1769,29 +2143,37 @@ exports[`Snapshots LinkPost wide image 1`] = `
                   "objectFit": undefined,
                   "width": "1.25rem",
                 }
-              } />
+              }
+            />
           </span>
           <span
-            className="post-info">
+            className="post-info"
+          >
             <span
-              className="text small thin">
+              className="text small thin"
+            >
               Ash via web, created March 2nd at 12:45pm (GMT)
             </span>
           </span>
         </div>
       </div>
       <div
-        className="post-content">
+        className="post-content"
+      >
         <div
-          className="post-content">
+          className="post-content"
+        >
           <div
-            className="post-content-text">
+            className="post-content-text"
+          >
             <span
-              className="text">
+              className="text"
+            >
               What is a Product Designer? An awesome story by @jgadapee over on Medium! 
               <a
                 className="link"
-                href="https://austinstartups.com/what-is-a-product-designer-who-cares-eb38fc7afa7b#.i3r34a75x">
+                href="https://austinstartups.com/what-is-a-product-designer-who-cares-eb38fc7afa7b#.i3r34a75x"
+              >
                 http://buff.ly/1LTbUqv
               </a>
             </span>
@@ -1799,13 +2181,16 @@ exports[`Snapshots LinkPost wide image 1`] = `
           <div>
             <a
               className="link unstyled"
-              href="https://austinstartups.com/what-is-a-product-designer-who-cares-eb38fc7afa7b#.i3r34a75x">
+              href="https://austinstartups.com/what-is-a-product-designer-who-cares-eb38fc7afa7b#.i3r34a75x"
+            >
               <div
                 className="card no-padding"
                 onMouseEnter={undefined}
-                onMouseLeave={undefined}>
+                onMouseLeave={undefined}
+              >
                 <div
-                  className="link-attachment-content">
+                  className="link-attachment-content"
+                >
                   <img
                     alt="Image"
                     className="rounded"
@@ -1820,25 +2205,31 @@ exports[`Snapshots LinkPost wide image 1`] = `
                         "objectFit": "cover",
                         "width": "15rem",
                       }
-                    } />
+                    }
+                  />
                   <div
-                    className="link-attachment-text">
+                    className="link-attachment-text"
+                  >
                     <div>
                       <span
-                        className="text">
+                        className="text"
+                      >
                         What is a Product Designer?
                       </span>
                     </div>
                     <div
-                      className="link-url">
+                      className="link-url"
+                    >
                       <span
-                        className="text small gray">
+                        className="text small gray"
+                      >
                         https://austinstartups.com/what-is-a-product-designer-who-cares-eb38fc7afa7b#.i3r34a75x
                       </span>
                     </div>
                     <div>
                       <span
-                        className="text small">
+                        className="text small"
+                      >
                         A brief history at how history and markets influence design titles
                       </span>
                     </div>
@@ -1850,11 +2241,14 @@ exports[`Snapshots LinkPost wide image 1`] = `
         </div>
       </div>
       <div
-        className="post-details">
+        className="post-details"
+      >
         <div
-          className="post-action-details">
+          className="post-action-details"
+        >
           <span
-            className="post-icon">
+            className="post-icon"
+          >
             <svg
               className="icon shuttleGray"
               height="100%"
@@ -1862,60 +2256,74 @@ exports[`Snapshots LinkPost wide image 1`] = `
               viewBox="0 0 16 16"
               width="100%"
               xmlns="http://www.w3.org/2000/svg"
-              xmlnsXlink="http://www.w3.org/1999/xlink">
+              xmlnsXlink="http://www.w3.org/1999/xlink"
+            >
               <g
-                className="shuttleGray">
+                className="shuttleGray"
+              >
                 <path
-                  d="M8,16 C3.581722,16 0,12.418278 0,8 C0,3.581722 3.581722,0 8,0 C12.418278,0 16,3.581722 16,8 C16,12.418278 12.418278,16 8,16 Z M8,14 C11.3137085,14 14,11.3137085 14,8 C14,4.6862915 11.3137085,2 8,2 C4.6862915,2 2,4.6862915 2,8 C2,11.3137085 4.6862915,14 8,14 Z" />
+                  d="M8,16 C3.581722,16 0,12.418278 0,8 C0,3.581722 3.581722,0 8,0 C12.418278,0 16,3.581722 16,8 C16,12.418278 12.418278,16 8,16 Z M8,14 C11.3137085,14 14,11.3137085 14,8 C14,4.6862915 11.3137085,2 8,2 C4.6862915,2 2,4.6862915 2,8 C2,11.3137085 4.6862915,14 8,14 Z"
+                />
                 <rect
                   height="6"
                   rx="1"
                   width="2"
                   x="7"
-                  y="3" />
+                  y="3"
+                />
                 <rect
                   height="6"
                   rx="1"
                   transform="translate(9.418427, 9.578427) rotate(-225.000000) translate(-9.418427, -9.578427) "
                   width="2"
                   x="8.41842728"
-                  y="6.57842712" />
+                  y="6.57842712"
+                />
               </g>
             </svg>
           </span>
           <span
-            className="post-action">
+            className="post-action"
+          >
             <span
-              className="text small">
+              className="text small"
+            >
               This post is scheduled for 9:42pm (GMT)
             </span>
           </span>
         </div>
         <div
-          className="post-controls">
+          className="post-controls"
+        >
           <div>
             <span>
               <span
-                className="post-button">
+                className="post-button"
+              >
                 <button
                   className="no-style"
                   disabled={undefined}
-                  onClick={[Function]}>
+                  onClick={[Function]}
+                >
                   <span
-                    className="text small">
+                    className="text small"
+                  >
                     Delete
                   </span>
                 </button>
               </span>
             </span>
             <span
-              className="post-button-last">
+              className="post-button-last"
+            >
               <button
                 className="no-style"
                 disabled={undefined}
-                onClick={[Function]}>
+                onClick={[Function]}
+              >
                 <span
-                  className="text small">
+                  className="text small"
+                >
                   Edit
                 </span>
               </button>
@@ -1930,19 +2338,25 @@ exports[`Snapshots LinkPost wide image 1`] = `
 
 exports[`Snapshots Post default 1`] = `
 <div
-  className="post-container">
+  className="post-container"
+>
   <div
-    className="post">
+    className="post"
+  >
     <div
       className="card no-padding"
       onMouseEnter={undefined}
-      onMouseLeave={undefined}>
+      onMouseLeave={undefined}
+    >
       <div
-        className="post-details">
+        className="post-details"
+      >
         <div
-          className="post-author">
+          className="post-author"
+        >
           <span
-            className="post-details-author-image">
+            className="post-details-author-image"
+          >
             <img
               alt="Ash"
               className="circle"
@@ -1957,30 +2371,38 @@ exports[`Snapshots Post default 1`] = `
                   "objectFit": undefined,
                   "width": "1.25rem",
                 }
-              } />
+              }
+            />
           </span>
           <span
-            className="post-info">
+            className="post-info"
+          >
             <span
-              className="text small thin">
+              className="text small thin"
+            >
               Ash via web, created March 2nd at 12:45pm (GMT)
             </span>
           </span>
         </div>
       </div>
       <div
-        className="post-content">
+        className="post-content"
+      >
         <span
-          className="text">
+          className="text"
+        >
           I am a text-only test post.
         </span>
       </div>
       <div
-        className="post-details">
+        className="post-details"
+      >
         <div
-          className="post-action-details">
+          className="post-action-details"
+        >
           <span
-            className="post-icon">
+            className="post-icon"
+          >
             <svg
               className="icon shuttleGray"
               height="100%"
@@ -1988,60 +2410,74 @@ exports[`Snapshots Post default 1`] = `
               viewBox="0 0 16 16"
               width="100%"
               xmlns="http://www.w3.org/2000/svg"
-              xmlnsXlink="http://www.w3.org/1999/xlink">
+              xmlnsXlink="http://www.w3.org/1999/xlink"
+            >
               <g
-                className="shuttleGray">
+                className="shuttleGray"
+              >
                 <path
-                  d="M8,16 C3.581722,16 0,12.418278 0,8 C0,3.581722 3.581722,0 8,0 C12.418278,0 16,3.581722 16,8 C16,12.418278 12.418278,16 8,16 Z M8,14 C11.3137085,14 14,11.3137085 14,8 C14,4.6862915 11.3137085,2 8,2 C4.6862915,2 2,4.6862915 2,8 C2,11.3137085 4.6862915,14 8,14 Z" />
+                  d="M8,16 C3.581722,16 0,12.418278 0,8 C0,3.581722 3.581722,0 8,0 C12.418278,0 16,3.581722 16,8 C16,12.418278 12.418278,16 8,16 Z M8,14 C11.3137085,14 14,11.3137085 14,8 C14,4.6862915 11.3137085,2 8,2 C4.6862915,2 2,4.6862915 2,8 C2,11.3137085 4.6862915,14 8,14 Z"
+                />
                 <rect
                   height="6"
                   rx="1"
                   width="2"
                   x="7"
-                  y="3" />
+                  y="3"
+                />
                 <rect
                   height="6"
                   rx="1"
                   transform="translate(9.418427, 9.578427) rotate(-225.000000) translate(-9.418427, -9.578427) "
                   width="2"
                   x="8.41842728"
-                  y="6.57842712" />
+                  y="6.57842712"
+                />
               </g>
             </svg>
           </span>
           <span
-            className="post-action">
+            className="post-action"
+          >
             <span
-              className="text small">
+              className="text small"
+            >
               This post is scheduled for 9:42pm (GMT)
             </span>
           </span>
         </div>
         <div
-          className="post-controls">
+          className="post-controls"
+        >
           <div>
             <span>
               <span
-                className="post-button">
+                className="post-button"
+              >
                 <button
                   className="no-style"
                   disabled={undefined}
-                  onClick={[Function]}>
+                  onClick={[Function]}
+                >
                   <span
-                    className="text small">
+                    className="text small"
+                  >
                     Delete
                   </span>
                 </button>
               </span>
             </span>
             <span
-              className="post-button-last">
+              className="post-button-last"
+            >
               <button
                 className="no-style"
                 disabled={undefined}
-                onClick={[Function]}>
+                onClick={[Function]}
+              >
                 <span
-                  className="text small">
+                  className="text small"
+                >
                   Edit
                 </span>
               </button>
@@ -2056,19 +2492,25 @@ exports[`Snapshots Post default 1`] = `
 
 exports[`Snapshots Post isConfirmingDelete 1`] = `
 <div
-  className="post-container">
+  className="post-container"
+>
   <div
-    className="post">
+    className="post"
+  >
     <div
       className="card no-padding"
       onMouseEnter={undefined}
-      onMouseLeave={undefined}>
+      onMouseLeave={undefined}
+    >
       <div
-        className="post-details">
+        className="post-details"
+      >
         <div
-          className="post-author">
+          className="post-author"
+        >
           <span
-            className="post-details-author-image">
+            className="post-details-author-image"
+          >
             <img
               alt="Ash"
               className="circle"
@@ -2083,30 +2525,38 @@ exports[`Snapshots Post isConfirmingDelete 1`] = `
                   "objectFit": undefined,
                   "width": "1.25rem",
                 }
-              } />
+              }
+            />
           </span>
           <span
-            className="post-info">
+            className="post-info"
+          >
             <span
-              className="text small thin">
+              className="text small thin"
+            >
               Ash via web, created March 2nd at 12:45pm (GMT)
             </span>
           </span>
         </div>
       </div>
       <div
-        className="post-content">
+        className="post-content"
+      >
         <span
-          className="text">
+          className="text"
+        >
           I am a text-only test post.
         </span>
       </div>
       <div
-        className="post-details">
+        className="post-details"
+      >
         <div
-          className="post-action-details">
+          className="post-action-details"
+        >
           <span
-            className="post-icon">
+            className="post-icon"
+          >
             <svg
               className="icon shuttleGray"
               height="100%"
@@ -2114,72 +2564,89 @@ exports[`Snapshots Post isConfirmingDelete 1`] = `
               viewBox="0 0 16 16"
               width="100%"
               xmlns="http://www.w3.org/2000/svg"
-              xmlnsXlink="http://www.w3.org/1999/xlink">
+              xmlnsXlink="http://www.w3.org/1999/xlink"
+            >
               <g
-                className="shuttleGray">
+                className="shuttleGray"
+              >
                 <path
-                  d="M8,16 C3.581722,16 0,12.418278 0,8 C0,3.581722 3.581722,0 8,0 C12.418278,0 16,3.581722 16,8 C16,12.418278 12.418278,16 8,16 Z M8,14 C11.3137085,14 14,11.3137085 14,8 C14,4.6862915 11.3137085,2 8,2 C4.6862915,2 2,4.6862915 2,8 C2,11.3137085 4.6862915,14 8,14 Z" />
+                  d="M8,16 C3.581722,16 0,12.418278 0,8 C0,3.581722 3.581722,0 8,0 C12.418278,0 16,3.581722 16,8 C16,12.418278 12.418278,16 8,16 Z M8,14 C11.3137085,14 14,11.3137085 14,8 C14,4.6862915 11.3137085,2 8,2 C4.6862915,2 2,4.6862915 2,8 C2,11.3137085 4.6862915,14 8,14 Z"
+                />
                 <rect
                   height="6"
                   rx="1"
                   width="2"
                   x="7"
-                  y="3" />
+                  y="3"
+                />
                 <rect
                   height="6"
                   rx="1"
                   transform="translate(9.418427, 9.578427) rotate(-225.000000) translate(-9.418427, -9.578427) "
                   width="2"
                   x="8.41842728"
-                  y="6.57842712" />
+                  y="6.57842712"
+                />
               </g>
             </svg>
           </span>
           <span
-            className="post-action">
+            className="post-action"
+          >
             <span
-              className="text small">
+              className="text small"
+            >
               This post is scheduled for 9:42pm (GMT)
             </span>
           </span>
         </div>
         <div
-          className="post-controls">
+          className="post-controls"
+        >
           <div>
             <span>
               <span
-                className="post-cancel-delete">
+                className="post-cancel-delete"
+              >
                 <button
                   className="no-style"
                   disabled={undefined}
-                  onClick={[Function]}>
+                  onClick={[Function]}
+                >
                   <span
-                    className="text small">
+                    className="text small"
+                  >
                     Cancel
                   </span>
                 </button>
               </span>
               <span
-                className="post-button">
+                className="post-button"
+              >
                 <button
                   className="no-style"
                   disabled={undefined}
-                  onClick={[Function]}>
+                  onClick={[Function]}
+                >
                   <span
-                    className="text small torchRed">
+                    className="text small torchRed"
+                  >
                     Confirm
                   </span>
                 </button>
               </span>
             </span>
             <span
-              className="post-button-last">
+              className="post-button-last"
+            >
               <button
                 className="no-style"
                 disabled={undefined}
-                onClick={[Function]}>
+                onClick={[Function]}
+              >
                 <span
-                  className="text small">
+                  className="text small"
+                >
                   Edit
                 </span>
               </button>
@@ -2194,19 +2661,25 @@ exports[`Snapshots Post isConfirmingDelete 1`] = `
 
 exports[`Snapshots Post isDeleting 1`] = `
 <div
-  className="post-container">
+  className="post-container"
+>
   <div
-    className="post">
+    className="post"
+  >
     <div
       className="card faded no-padding"
       onMouseEnter={undefined}
-      onMouseLeave={undefined}>
+      onMouseLeave={undefined}
+    >
       <div
-        className="post-details">
+        className="post-details"
+      >
         <div
-          className="post-author">
+          className="post-author"
+        >
           <span
-            className="post-details-author-image">
+            className="post-details-author-image"
+          >
             <img
               alt="Ash"
               className="circle"
@@ -2221,30 +2694,38 @@ exports[`Snapshots Post isDeleting 1`] = `
                   "objectFit": undefined,
                   "width": "1.25rem",
                 }
-              } />
+              }
+            />
           </span>
           <span
-            className="post-info">
+            className="post-info"
+          >
             <span
-              className="text small thin">
+              className="text small thin"
+            >
               Ash via web, created March 2nd at 12:45pm (GMT)
             </span>
           </span>
         </div>
       </div>
       <div
-        className="post-content">
+        className="post-content"
+      >
         <span
-          className="text">
+          className="text"
+        >
           I am a text-only test post.
         </span>
       </div>
       <div
-        className="post-details">
+        className="post-details"
+      >
         <div
-          className="post-action-details">
+          className="post-action-details"
+        >
           <span
-            className="post-icon">
+            className="post-icon"
+          >
             <svg
               className="icon shuttleGray"
               height="100%"
@@ -2252,39 +2733,48 @@ exports[`Snapshots Post isDeleting 1`] = `
               viewBox="0 0 16 16"
               width="100%"
               xmlns="http://www.w3.org/2000/svg"
-              xmlnsXlink="http://www.w3.org/1999/xlink">
+              xmlnsXlink="http://www.w3.org/1999/xlink"
+            >
               <g
-                className="shuttleGray">
+                className="shuttleGray"
+              >
                 <path
-                  d="M8,16 C3.581722,16 0,12.418278 0,8 C0,3.581722 3.581722,0 8,0 C12.418278,0 16,3.581722 16,8 C16,12.418278 12.418278,16 8,16 Z M8,14 C11.3137085,14 14,11.3137085 14,8 C14,4.6862915 11.3137085,2 8,2 C4.6862915,2 2,4.6862915 2,8 C2,11.3137085 4.6862915,14 8,14 Z" />
+                  d="M8,16 C3.581722,16 0,12.418278 0,8 C0,3.581722 3.581722,0 8,0 C12.418278,0 16,3.581722 16,8 C16,12.418278 12.418278,16 8,16 Z M8,14 C11.3137085,14 14,11.3137085 14,8 C14,4.6862915 11.3137085,2 8,2 C4.6862915,2 2,4.6862915 2,8 C2,11.3137085 4.6862915,14 8,14 Z"
+                />
                 <rect
                   height="6"
                   rx="1"
                   width="2"
                   x="7"
-                  y="3" />
+                  y="3"
+                />
                 <rect
                   height="6"
                   rx="1"
                   transform="translate(9.418427, 9.578427) rotate(-225.000000) translate(-9.418427, -9.578427) "
                   width="2"
                   x="8.41842728"
-                  y="6.57842712" />
+                  y="6.57842712"
+                />
               </g>
             </svg>
           </span>
           <span
-            className="post-action">
+            className="post-action"
+          >
             <span
-              className="text small">
+              className="text small"
+            >
               This post is scheduled for 9:42pm (GMT)
             </span>
           </span>
         </div>
         <div
-          className="post-controls">
+          className="post-controls"
+        >
           <span
-            className="text small">
+            className="text small"
+          >
              Deleting... 
           </span>
         </div>
@@ -2296,19 +2786,25 @@ exports[`Snapshots Post isDeleting 1`] = `
 
 exports[`Snapshots Post isWorking 1`] = `
 <div
-  className="post-container">
+  className="post-container"
+>
   <div
-    className="post">
+    className="post"
+  >
     <div
       className="card no-padding"
       onMouseEnter={undefined}
-      onMouseLeave={undefined}>
+      onMouseLeave={undefined}
+    >
       <div
-        className="post-details">
+        className="post-details"
+      >
         <div
-          className="post-author">
+          className="post-author"
+        >
           <span
-            className="post-details-author-image">
+            className="post-details-author-image"
+          >
             <img
               alt="Ash"
               className="circle"
@@ -2323,30 +2819,38 @@ exports[`Snapshots Post isWorking 1`] = `
                   "objectFit": undefined,
                   "width": "1.25rem",
                 }
-              } />
+              }
+            />
           </span>
           <span
-            className="post-info">
+            className="post-info"
+          >
             <span
-              className="text small thin">
+              className="text small thin"
+            >
               Ash via web, created March 2nd at 12:45pm (GMT)
             </span>
           </span>
         </div>
       </div>
       <div
-        className="post-content">
+        className="post-content"
+      >
         <span
-          className="text">
+          className="text"
+        >
           I am a text-only test post.
         </span>
       </div>
       <div
-        className="post-details">
+        className="post-details"
+      >
         <div
-          className="post-action-details">
+          className="post-action-details"
+        >
           <span
-            className="post-icon">
+            className="post-icon"
+          >
             <svg
               className="icon shuttleGray"
               height="100%"
@@ -2354,60 +2858,74 @@ exports[`Snapshots Post isWorking 1`] = `
               viewBox="0 0 16 16"
               width="100%"
               xmlns="http://www.w3.org/2000/svg"
-              xmlnsXlink="http://www.w3.org/1999/xlink">
+              xmlnsXlink="http://www.w3.org/1999/xlink"
+            >
               <g
-                className="shuttleGray">
+                className="shuttleGray"
+              >
                 <path
-                  d="M8,16 C3.581722,16 0,12.418278 0,8 C0,3.581722 3.581722,0 8,0 C12.418278,0 16,3.581722 16,8 C16,12.418278 12.418278,16 8,16 Z M8,14 C11.3137085,14 14,11.3137085 14,8 C14,4.6862915 11.3137085,2 8,2 C4.6862915,2 2,4.6862915 2,8 C2,11.3137085 4.6862915,14 8,14 Z" />
+                  d="M8,16 C3.581722,16 0,12.418278 0,8 C0,3.581722 3.581722,0 8,0 C12.418278,0 16,3.581722 16,8 C16,12.418278 12.418278,16 8,16 Z M8,14 C11.3137085,14 14,11.3137085 14,8 C14,4.6862915 11.3137085,2 8,2 C4.6862915,2 2,4.6862915 2,8 C2,11.3137085 4.6862915,14 8,14 Z"
+                />
                 <rect
                   height="6"
                   rx="1"
                   width="2"
                   x="7"
-                  y="3" />
+                  y="3"
+                />
                 <rect
                   height="6"
                   rx="1"
                   transform="translate(9.418427, 9.578427) rotate(-225.000000) translate(-9.418427, -9.578427) "
                   width="2"
                   x="8.41842728"
-                  y="6.57842712" />
+                  y="6.57842712"
+                />
               </g>
             </svg>
           </span>
           <span
-            className="post-action">
+            className="post-action"
+          >
             <span
-              className="text small">
+              className="text small"
+            >
               This post is scheduled for 9:42pm (GMT)
             </span>
           </span>
         </div>
         <div
-          className="post-controls">
+          className="post-controls"
+        >
           <div>
             <span>
               <span
-                className="post-button">
+                className="post-button"
+              >
                 <button
                   className="no-style"
                   disabled={undefined}
-                  onClick={[Function]}>
+                  onClick={[Function]}
+                >
                   <span
-                    className="text small">
+                    className="text small"
+                  >
                     Delete
                   </span>
                 </button>
               </span>
             </span>
             <span
-              className="post-button-last">
+              className="post-button-last"
+            >
               <button
                 className="no-style"
                 disabled={undefined}
-                onClick={[Function]}>
+                onClick={[Function]}
+              >
                 <span
-                  className="text small">
+                  className="text small"
+                >
                   Edit
                 </span>
               </button>
@@ -2422,19 +2940,25 @@ exports[`Snapshots Post isWorking 1`] = `
 
 exports[`Snapshots Post isWorkingManager 1`] = `
 <div
-  className="post-container">
+  className="post-container"
+>
   <div
-    className="post">
+    className="post"
+  >
     <div
       className="card no-padding"
       onMouseEnter={undefined}
-      onMouseLeave={undefined}>
+      onMouseLeave={undefined}
+    >
       <div
-        className="post-details">
+        className="post-details"
+      >
         <div
-          className="post-author">
+          className="post-author"
+        >
           <span
-            className="post-details-author-image">
+            className="post-details-author-image"
+          >
             <img
               alt="Ash"
               className="circle"
@@ -2449,30 +2973,38 @@ exports[`Snapshots Post isWorkingManager 1`] = `
                   "objectFit": undefined,
                   "width": "1.25rem",
                 }
-              } />
+              }
+            />
           </span>
           <span
-            className="post-info">
+            className="post-info"
+          >
             <span
-              className="text small thin">
+              className="text small thin"
+            >
               Ash via web, created March 2nd at 12:45pm (GMT)
             </span>
           </span>
         </div>
       </div>
       <div
-        className="post-content">
+        className="post-content"
+      >
         <span
-          className="text">
+          className="text"
+        >
           I am a text-only test post.
         </span>
       </div>
       <div
-        className="post-details">
+        className="post-details"
+      >
         <div
-          className="post-action-details">
+          className="post-action-details"
+        >
           <span
-            className="post-icon">
+            className="post-icon"
+          >
             <svg
               className="icon shuttleGray"
               height="100%"
@@ -2480,39 +3012,48 @@ exports[`Snapshots Post isWorkingManager 1`] = `
               viewBox="0 0 16 16"
               width="100%"
               xmlns="http://www.w3.org/2000/svg"
-              xmlnsXlink="http://www.w3.org/1999/xlink">
+              xmlnsXlink="http://www.w3.org/1999/xlink"
+            >
               <g
-                className="shuttleGray">
+                className="shuttleGray"
+              >
                 <path
-                  d="M8,16 C3.581722,16 0,12.418278 0,8 C0,3.581722 3.581722,0 8,0 C12.418278,0 16,3.581722 16,8 C16,12.418278 12.418278,16 8,16 Z M8,14 C11.3137085,14 14,11.3137085 14,8 C14,4.6862915 11.3137085,2 8,2 C4.6862915,2 2,4.6862915 2,8 C2,11.3137085 4.6862915,14 8,14 Z" />
+                  d="M8,16 C3.581722,16 0,12.418278 0,8 C0,3.581722 3.581722,0 8,0 C12.418278,0 16,3.581722 16,8 C16,12.418278 12.418278,16 8,16 Z M8,14 C11.3137085,14 14,11.3137085 14,8 C14,4.6862915 11.3137085,2 8,2 C4.6862915,2 2,4.6862915 2,8 C2,11.3137085 4.6862915,14 8,14 Z"
+                />
                 <rect
                   height="6"
                   rx="1"
                   width="2"
                   x="7"
-                  y="3" />
+                  y="3"
+                />
                 <rect
                   height="6"
                   rx="1"
                   transform="translate(9.418427, 9.578427) rotate(-225.000000) translate(-9.418427, -9.578427) "
                   width="2"
                   x="8.41842728"
-                  y="6.57842712" />
+                  y="6.57842712"
+                />
               </g>
             </svg>
           </span>
           <span
-            className="post-action">
+            className="post-action"
+          >
             <span
-              className="text small">
+              className="text small"
+            >
               This post is scheduled for 9:42pm (GMT)
             </span>
           </span>
         </div>
         <div
-          className="post-controls">
+          className="post-controls"
+        >
           <span
-            className="text small">
+            className="text small"
+          >
              Approving... 
           </span>
         </div>
@@ -2524,19 +3065,25 @@ exports[`Snapshots Post isWorkingManager 1`] = `
 
 exports[`Snapshots Post manager 1`] = `
 <div
-  className="post-container">
+  className="post-container"
+>
   <div
-    className="post">
+    className="post"
+  >
     <div
       className="card no-padding"
       onMouseEnter={undefined}
-      onMouseLeave={undefined}>
+      onMouseLeave={undefined}
+    >
       <div
-        className="post-details">
+        className="post-details"
+      >
         <div
-          className="post-author">
+          className="post-author"
+        >
           <span
-            className="post-details-author-image">
+            className="post-details-author-image"
+          >
             <img
               alt="Ash"
               className="circle"
@@ -2551,30 +3098,38 @@ exports[`Snapshots Post manager 1`] = `
                   "objectFit": undefined,
                   "width": "1.25rem",
                 }
-              } />
+              }
+            />
           </span>
           <span
-            className="post-info">
+            className="post-info"
+          >
             <span
-              className="text small thin">
+              className="text small thin"
+            >
               Ash via web, created March 2nd at 12:45pm (GMT)
             </span>
           </span>
         </div>
       </div>
       <div
-        className="post-content">
+        className="post-content"
+      >
         <span
-          className="text">
+          className="text"
+        >
           I am a text-only test post.
         </span>
       </div>
       <div
-        className="post-details">
+        className="post-details"
+      >
         <div
-          className="post-action-details">
+          className="post-action-details"
+        >
           <span
-            className="post-icon">
+            className="post-icon"
+          >
             <svg
               className="icon shuttleGray"
               height="100%"
@@ -2582,74 +3137,92 @@ exports[`Snapshots Post manager 1`] = `
               viewBox="0 0 16 16"
               width="100%"
               xmlns="http://www.w3.org/2000/svg"
-              xmlnsXlink="http://www.w3.org/1999/xlink">
+              xmlnsXlink="http://www.w3.org/1999/xlink"
+            >
               <g
-                className="shuttleGray">
+                className="shuttleGray"
+              >
                 <path
-                  d="M8,16 C3.581722,16 0,12.418278 0,8 C0,3.581722 3.581722,0 8,0 C12.418278,0 16,3.581722 16,8 C16,12.418278 12.418278,16 8,16 Z M8,14 C11.3137085,14 14,11.3137085 14,8 C14,4.6862915 11.3137085,2 8,2 C4.6862915,2 2,4.6862915 2,8 C2,11.3137085 4.6862915,14 8,14 Z" />
+                  d="M8,16 C3.581722,16 0,12.418278 0,8 C0,3.581722 3.581722,0 8,0 C12.418278,0 16,3.581722 16,8 C16,12.418278 12.418278,16 8,16 Z M8,14 C11.3137085,14 14,11.3137085 14,8 C14,4.6862915 11.3137085,2 8,2 C4.6862915,2 2,4.6862915 2,8 C2,11.3137085 4.6862915,14 8,14 Z"
+                />
                 <rect
                   height="6"
                   rx="1"
                   width="2"
                   x="7"
-                  y="3" />
+                  y="3"
+                />
                 <rect
                   height="6"
                   rx="1"
                   transform="translate(9.418427, 9.578427) rotate(-225.000000) translate(-9.418427, -9.578427) "
                   width="2"
                   x="8.41842728"
-                  y="6.57842712" />
+                  y="6.57842712"
+                />
               </g>
             </svg>
           </span>
           <span
-            className="post-action">
+            className="post-action"
+          >
             <span
-              className="text small">
+              className="text small"
+            >
               This post is scheduled for 9:42pm (GMT)
             </span>
           </span>
         </div>
         <div
-          className="post-controls">
+          className="post-controls"
+        >
           <div>
             <span>
               <span
-                className="post-button">
+                className="post-button"
+              >
                 <button
                   className="no-style"
                   disabled={undefined}
-                  onClick={[Function]}>
+                  onClick={[Function]}
+                >
                   <span
-                    className="text small">
+                    className="text small"
+                  >
                     Delete
                   </span>
                 </button>
               </span>
             </span>
             <span
-              className="post-button-last">
+              className="post-button-last"
+            >
               <button
                 className="no-style"
                 disabled={undefined}
-                onClick={[Function]}>
+                onClick={[Function]}
+              >
                 <span
-                  className="text small">
+                  className="text small"
+                >
                   Edit
                 </span>
               </button>
             </span>
             <span
-              className="post-button-last">
+              className="post-button-last"
+            >
               <span
-                className="vertical-line" />
+                className="vertical-line"
+              />
               <button
                 className="no-style"
                 disabled={undefined}
-                onClick={[Function]}>
+                onClick={[Function]}
+              >
                 <span
-                  className="text small blue">
+                  className="text small blue"
+                >
                   Approve
                 </span>
               </button>
@@ -2664,19 +3237,25 @@ exports[`Snapshots Post manager 1`] = `
 
 exports[`Snapshots Post retweet 1`] = `
 <div
-  className="post-container">
+  className="post-container"
+>
   <div
-    className="post">
+    className="post"
+  >
     <div
       className="card no-padding"
       onMouseEnter={undefined}
-      onMouseLeave={undefined}>
+      onMouseLeave={undefined}
+    >
       <div
-        className="post-details">
+        className="post-details"
+      >
         <div
-          className="post-author">
+          className="post-author"
+        >
           <span
-            className="post-details-author-image">
+            className="post-details-author-image"
+          >
             <img
               alt="Ash"
               className="circle"
@@ -2691,23 +3270,29 @@ exports[`Snapshots Post retweet 1`] = `
                   "objectFit": undefined,
                   "width": "1.25rem",
                 }
-              } />
+              }
+            />
           </span>
           <span
-            className="post-info">
+            className="post-info"
+          >
             <span
-              className="text small thin">
+              className="text small thin"
+            >
               Ash via web, created March 2nd at 12:45pm (GMT)
             </span>
           </span>
         </div>
       </div>
       <div
-        className="post-content">
+        className="post-content"
+      >
         <div
-          className="retweet-profile-wrapper">
+          className="retweet-profile-wrapper"
+        >
           <div
-            className="retweet-panel-container">
+            className="retweet-panel-container"
+          >
             <img
               alt="Image"
               className="circle"
@@ -2722,31 +3307,39 @@ exports[`Snapshots Post retweet 1`] = `
                   "objectFit": undefined,
                   "width": "2rem",
                 }
-              } />
+              }
+            />
             <div
-              className="retweet-handle-container">
+              className="retweet-handle-container"
+            >
               <span
-                className="text small">
+                className="text small"
+              >
                 Joel Gascoigne
               </span>
               <span
-                className="text extraSmall">
+                className="text extraSmall"
+              >
                 @joelgascoigne
               </span>
             </div>
           </div>
         </div>
         <span
-          className="text">
+          className="text"
+        >
           I am a text-only test post.
         </span>
       </div>
       <div
-        className="post-details">
+        className="post-details"
+      >
         <div
-          className="post-action-details">
+          className="post-action-details"
+        >
           <span
-            className="post-icon">
+            className="post-icon"
+          >
             <svg
               className="icon shuttleGray"
               height="100%"
@@ -2754,60 +3347,74 @@ exports[`Snapshots Post retweet 1`] = `
               viewBox="0 0 16 16"
               width="100%"
               xmlns="http://www.w3.org/2000/svg"
-              xmlnsXlink="http://www.w3.org/1999/xlink">
+              xmlnsXlink="http://www.w3.org/1999/xlink"
+            >
               <g
-                className="shuttleGray">
+                className="shuttleGray"
+              >
                 <path
-                  d="M8,16 C3.581722,16 0,12.418278 0,8 C0,3.581722 3.581722,0 8,0 C12.418278,0 16,3.581722 16,8 C16,12.418278 12.418278,16 8,16 Z M8,14 C11.3137085,14 14,11.3137085 14,8 C14,4.6862915 11.3137085,2 8,2 C4.6862915,2 2,4.6862915 2,8 C2,11.3137085 4.6862915,14 8,14 Z" />
+                  d="M8,16 C3.581722,16 0,12.418278 0,8 C0,3.581722 3.581722,0 8,0 C12.418278,0 16,3.581722 16,8 C16,12.418278 12.418278,16 8,16 Z M8,14 C11.3137085,14 14,11.3137085 14,8 C14,4.6862915 11.3137085,2 8,2 C4.6862915,2 2,4.6862915 2,8 C2,11.3137085 4.6862915,14 8,14 Z"
+                />
                 <rect
                   height="6"
                   rx="1"
                   width="2"
                   x="7"
-                  y="3" />
+                  y="3"
+                />
                 <rect
                   height="6"
                   rx="1"
                   transform="translate(9.418427, 9.578427) rotate(-225.000000) translate(-9.418427, -9.578427) "
                   width="2"
                   x="8.41842728"
-                  y="6.57842712" />
+                  y="6.57842712"
+                />
               </g>
             </svg>
           </span>
           <span
-            className="post-action">
+            className="post-action"
+          >
             <span
-              className="text small">
+              className="text small"
+            >
               This post is scheduled for 9:42pm (GMT)
             </span>
           </span>
         </div>
         <div
-          className="post-controls">
+          className="post-controls"
+        >
           <div>
             <span>
               <span
-                className="post-button">
+                className="post-button"
+              >
                 <button
                   className="no-style"
                   disabled={undefined}
-                  onClick={[Function]}>
+                  onClick={[Function]}
+                >
                   <span
-                    className="text small">
+                    className="text small"
+                  >
                     Delete
                   </span>
                 </button>
               </span>
             </span>
             <span
-              className="post-button-last">
+              className="post-button-last"
+            >
               <button
                 className="no-style"
                 disabled={undefined}
-                onClick={[Function]}>
+                onClick={[Function]}
+              >
                 <span
-                  className="text small">
+                  className="text small"
+                >
                   Edit
                 </span>
               </button>
@@ -2822,11 +3429,13 @@ exports[`Snapshots Post retweet 1`] = `
 
 exports[`Snapshots PostButtonPanel disabled 1`] = `
 <div
-  className="button-panel">
+  className="button-panel"
+>
   <button
     className="button fill-container"
     disabled={true}
-    onClick={[Function]}>
+    onClick={[Function]}
+  >
     Request Approval
   </button>
 </div>
@@ -2834,11 +3443,13 @@ exports[`Snapshots PostButtonPanel disabled 1`] = `
 
 exports[`Snapshots PostButtonPanel manager 1`] = `
 <div
-  className="button-panel">
+  className="button-panel"
+>
   <button
     className="button fill-container"
     disabled={false}
-    onClick={[Function]}>
+    onClick={[Function]}
+  >
     Approve
   </button>
 </div>
@@ -2846,11 +3457,13 @@ exports[`Snapshots PostButtonPanel manager 1`] = `
 
 exports[`Snapshots PostButtonPanel manager, isWorking 1`] = `
 <div
-  className="button-panel">
+  className="button-panel"
+>
   <button
     className="button fill-container"
     disabled={true}
-    onClick={[Function]}>
+    onClick={[Function]}
+  >
     Approving...
   </button>
 </div>
@@ -2858,11 +3471,13 @@ exports[`Snapshots PostButtonPanel manager, isWorking 1`] = `
 
 exports[`Snapshots PostButtonPanel member 1`] = `
 <div
-  className="button-panel">
+  className="button-panel"
+>
   <button
     className="button fill-container"
     disabled={false}
-    onClick={[Function]}>
+    onClick={[Function]}
+  >
     Request Approval
   </button>
 </div>
@@ -2870,11 +3485,13 @@ exports[`Snapshots PostButtonPanel member 1`] = `
 
 exports[`Snapshots PostButtonPanel member, isWorking 1`] = `
 <div
-  className="button-panel">
+  className="button-panel"
+>
   <button
     className="button fill-container"
     disabled={true}
-    onClick={[Function]}>
+    onClick={[Function]}
+  >
     Requesting...
   </button>
 </div>
@@ -2882,11 +3499,14 @@ exports[`Snapshots PostButtonPanel member, isWorking 1`] = `
 
 exports[`Snapshots PostDetails default 1`] = `
 <div
-  className="post-details">
+  className="post-details"
+>
   <div
-    className="post-action-details">
+    className="post-action-details"
+  >
     <span
-      className="post-icon">
+      className="post-icon"
+    >
       <svg
         className="icon shuttleGray"
         height="100%"
@@ -2894,60 +3514,74 @@ exports[`Snapshots PostDetails default 1`] = `
         viewBox="0 0 16 16"
         width="100%"
         xmlns="http://www.w3.org/2000/svg"
-        xmlnsXlink="http://www.w3.org/1999/xlink">
+        xmlnsXlink="http://www.w3.org/1999/xlink"
+      >
         <g
-          className="shuttleGray">
+          className="shuttleGray"
+        >
           <path
-            d="M8,16 C3.581722,16 0,12.418278 0,8 C0,3.581722 3.581722,0 8,0 C12.418278,0 16,3.581722 16,8 C16,12.418278 12.418278,16 8,16 Z M8,14 C11.3137085,14 14,11.3137085 14,8 C14,4.6862915 11.3137085,2 8,2 C4.6862915,2 2,4.6862915 2,8 C2,11.3137085 4.6862915,14 8,14 Z" />
+            d="M8,16 C3.581722,16 0,12.418278 0,8 C0,3.581722 3.581722,0 8,0 C12.418278,0 16,3.581722 16,8 C16,12.418278 12.418278,16 8,16 Z M8,14 C11.3137085,14 14,11.3137085 14,8 C14,4.6862915 11.3137085,2 8,2 C4.6862915,2 2,4.6862915 2,8 C2,11.3137085 4.6862915,14 8,14 Z"
+          />
           <rect
             height="6"
             rx="1"
             width="2"
             x="7"
-            y="3" />
+            y="3"
+          />
           <rect
             height="6"
             rx="1"
             transform="translate(9.418427, 9.578427) rotate(-225.000000) translate(-9.418427, -9.578427) "
             width="2"
             x="8.41842728"
-            y="6.57842712" />
+            y="6.57842712"
+          />
         </g>
       </svg>
     </span>
     <span
-      className="post-action">
+      className="post-action"
+    >
       <span
-        className="text small">
+        className="text small"
+      >
         This post is scheduled for 9:42pm (GMT)
       </span>
     </span>
   </div>
   <div
-    className="post-controls">
+    className="post-controls"
+  >
     <div>
       <span>
         <span
-          className="post-button">
+          className="post-button"
+        >
           <button
             className="no-style"
             disabled={undefined}
-            onClick={[Function]}>
+            onClick={[Function]}
+          >
             <span
-              className="text small">
+              className="text small"
+            >
               Delete
             </span>
           </button>
         </span>
       </span>
       <span
-        className="post-button-last">
+        className="post-button-last"
+      >
         <button
           className="no-style"
           disabled={undefined}
-          onClick={[Function]}>
+          onClick={[Function]}
+        >
           <span
-            className="text small">
+            className="text small"
+          >
             Edit
           </span>
         </button>
@@ -2959,11 +3593,14 @@ exports[`Snapshots PostDetails default 1`] = `
 
 exports[`Snapshots PostDetails isConfirmingDelete 1`] = `
 <div
-  className="post-details">
+  className="post-details"
+>
   <div
-    className="post-action-details">
+    className="post-action-details"
+  >
     <span
-      className="post-icon">
+      className="post-icon"
+    >
       <svg
         className="icon shuttleGray"
         height="100%"
@@ -2971,72 +3608,89 @@ exports[`Snapshots PostDetails isConfirmingDelete 1`] = `
         viewBox="0 0 16 16"
         width="100%"
         xmlns="http://www.w3.org/2000/svg"
-        xmlnsXlink="http://www.w3.org/1999/xlink">
+        xmlnsXlink="http://www.w3.org/1999/xlink"
+      >
         <g
-          className="shuttleGray">
+          className="shuttleGray"
+        >
           <path
-            d="M8,16 C3.581722,16 0,12.418278 0,8 C0,3.581722 3.581722,0 8,0 C12.418278,0 16,3.581722 16,8 C16,12.418278 12.418278,16 8,16 Z M8,14 C11.3137085,14 14,11.3137085 14,8 C14,4.6862915 11.3137085,2 8,2 C4.6862915,2 2,4.6862915 2,8 C2,11.3137085 4.6862915,14 8,14 Z" />
+            d="M8,16 C3.581722,16 0,12.418278 0,8 C0,3.581722 3.581722,0 8,0 C12.418278,0 16,3.581722 16,8 C16,12.418278 12.418278,16 8,16 Z M8,14 C11.3137085,14 14,11.3137085 14,8 C14,4.6862915 11.3137085,2 8,2 C4.6862915,2 2,4.6862915 2,8 C2,11.3137085 4.6862915,14 8,14 Z"
+          />
           <rect
             height="6"
             rx="1"
             width="2"
             x="7"
-            y="3" />
+            y="3"
+          />
           <rect
             height="6"
             rx="1"
             transform="translate(9.418427, 9.578427) rotate(-225.000000) translate(-9.418427, -9.578427) "
             width="2"
             x="8.41842728"
-            y="6.57842712" />
+            y="6.57842712"
+          />
         </g>
       </svg>
     </span>
     <span
-      className="post-action">
+      className="post-action"
+    >
       <span
-        className="text small">
+        className="text small"
+      >
         This post is scheduled for 9:42pm (GMT)
       </span>
     </span>
   </div>
   <div
-    className="post-controls">
+    className="post-controls"
+  >
     <div>
       <span>
         <span
-          className="post-cancel-delete">
+          className="post-cancel-delete"
+        >
           <button
             className="no-style"
             disabled={undefined}
-            onClick={[Function]}>
+            onClick={[Function]}
+          >
             <span
-              className="text small">
+              className="text small"
+            >
               Cancel
             </span>
           </button>
         </span>
         <span
-          className="post-button">
+          className="post-button"
+        >
           <button
             className="no-style"
             disabled={undefined}
-            onClick={[Function]}>
+            onClick={[Function]}
+          >
             <span
-              className="text small torchRed">
+              className="text small torchRed"
+            >
               Confirm
             </span>
           </button>
         </span>
       </span>
       <span
-        className="post-button-last">
+        className="post-button-last"
+      >
         <button
           className="no-style"
           disabled={undefined}
-          onClick={[Function]}>
+          onClick={[Function]}
+        >
           <span
-            className="text small">
+            className="text small"
+          >
             Edit
           </span>
         </button>
@@ -3048,11 +3702,14 @@ exports[`Snapshots PostDetails isConfirmingDelete 1`] = `
 
 exports[`Snapshots PostDetails isDeleting 1`] = `
 <div
-  className="post-details">
+  className="post-details"
+>
   <div
-    className="post-action-details">
+    className="post-action-details"
+  >
     <span
-      className="post-icon">
+      className="post-icon"
+    >
       <svg
         className="icon shuttleGray"
         height="100%"
@@ -3060,39 +3717,48 @@ exports[`Snapshots PostDetails isDeleting 1`] = `
         viewBox="0 0 16 16"
         width="100%"
         xmlns="http://www.w3.org/2000/svg"
-        xmlnsXlink="http://www.w3.org/1999/xlink">
+        xmlnsXlink="http://www.w3.org/1999/xlink"
+      >
         <g
-          className="shuttleGray">
+          className="shuttleGray"
+        >
           <path
-            d="M8,16 C3.581722,16 0,12.418278 0,8 C0,3.581722 3.581722,0 8,0 C12.418278,0 16,3.581722 16,8 C16,12.418278 12.418278,16 8,16 Z M8,14 C11.3137085,14 14,11.3137085 14,8 C14,4.6862915 11.3137085,2 8,2 C4.6862915,2 2,4.6862915 2,8 C2,11.3137085 4.6862915,14 8,14 Z" />
+            d="M8,16 C3.581722,16 0,12.418278 0,8 C0,3.581722 3.581722,0 8,0 C12.418278,0 16,3.581722 16,8 C16,12.418278 12.418278,16 8,16 Z M8,14 C11.3137085,14 14,11.3137085 14,8 C14,4.6862915 11.3137085,2 8,2 C4.6862915,2 2,4.6862915 2,8 C2,11.3137085 4.6862915,14 8,14 Z"
+          />
           <rect
             height="6"
             rx="1"
             width="2"
             x="7"
-            y="3" />
+            y="3"
+          />
           <rect
             height="6"
             rx="1"
             transform="translate(9.418427, 9.578427) rotate(-225.000000) translate(-9.418427, -9.578427) "
             width="2"
             x="8.41842728"
-            y="6.57842712" />
+            y="6.57842712"
+          />
         </g>
       </svg>
     </span>
     <span
-      className="post-action">
+      className="post-action"
+    >
       <span
-        className="text small">
+        className="text small"
+      >
         This post is scheduled for 9:42pm (GMT)
       </span>
     </span>
   </div>
   <div
-    className="post-controls">
+    className="post-controls"
+  >
     <span
-      className="text small">
+      className="text small"
+    >
        Deleting... 
     </span>
   </div>
@@ -3101,11 +3767,14 @@ exports[`Snapshots PostDetails isDeleting 1`] = `
 
 exports[`Snapshots PostDetails manager 1`] = `
 <div
-  className="post-details">
+  className="post-details"
+>
   <div
-    className="post-action-details">
+    className="post-action-details"
+  >
     <span
-      className="post-icon">
+      className="post-icon"
+    >
       <svg
         className="icon shuttleGray"
         height="100%"
@@ -3113,74 +3782,92 @@ exports[`Snapshots PostDetails manager 1`] = `
         viewBox="0 0 16 16"
         width="100%"
         xmlns="http://www.w3.org/2000/svg"
-        xmlnsXlink="http://www.w3.org/1999/xlink">
+        xmlnsXlink="http://www.w3.org/1999/xlink"
+      >
         <g
-          className="shuttleGray">
+          className="shuttleGray"
+        >
           <path
-            d="M8,16 C3.581722,16 0,12.418278 0,8 C0,3.581722 3.581722,0 8,0 C12.418278,0 16,3.581722 16,8 C16,12.418278 12.418278,16 8,16 Z M8,14 C11.3137085,14 14,11.3137085 14,8 C14,4.6862915 11.3137085,2 8,2 C4.6862915,2 2,4.6862915 2,8 C2,11.3137085 4.6862915,14 8,14 Z" />
+            d="M8,16 C3.581722,16 0,12.418278 0,8 C0,3.581722 3.581722,0 8,0 C12.418278,0 16,3.581722 16,8 C16,12.418278 12.418278,16 8,16 Z M8,14 C11.3137085,14 14,11.3137085 14,8 C14,4.6862915 11.3137085,2 8,2 C4.6862915,2 2,4.6862915 2,8 C2,11.3137085 4.6862915,14 8,14 Z"
+          />
           <rect
             height="6"
             rx="1"
             width="2"
             x="7"
-            y="3" />
+            y="3"
+          />
           <rect
             height="6"
             rx="1"
             transform="translate(9.418427, 9.578427) rotate(-225.000000) translate(-9.418427, -9.578427) "
             width="2"
             x="8.41842728"
-            y="6.57842712" />
+            y="6.57842712"
+          />
         </g>
       </svg>
     </span>
     <span
-      className="post-action">
+      className="post-action"
+    >
       <span
-        className="text small">
+        className="text small"
+      >
         This post is scheduled for 9:42pm (GMT)
       </span>
     </span>
   </div>
   <div
-    className="post-controls">
+    className="post-controls"
+  >
     <div>
       <span>
         <span
-          className="post-button">
+          className="post-button"
+        >
           <button
             className="no-style"
             disabled={undefined}
-            onClick={[Function]}>
+            onClick={[Function]}
+          >
             <span
-              className="text small">
+              className="text small"
+            >
               Delete
             </span>
           </button>
         </span>
       </span>
       <span
-        className="post-button-last">
+        className="post-button-last"
+      >
         <button
           className="no-style"
           disabled={undefined}
-          onClick={[Function]}>
+          onClick={[Function]}
+        >
           <span
-            className="text small">
+            className="text small"
+          >
             Edit
           </span>
         </button>
       </span>
       <span
-        className="post-button-last">
+        className="post-button-last"
+      >
         <span
-          className="vertical-line" />
+          className="vertical-line"
+        />
         <button
           className="no-style"
           disabled={undefined}
-          onClick={[Function]}>
+          onClick={[Function]}
+        >
           <span
-            className="text small blue">
+            className="text small blue"
+          >
             Approve
           </span>
         </button>
@@ -3192,11 +3879,14 @@ exports[`Snapshots PostDetails manager 1`] = `
 
 exports[`Snapshots PostDetails managerIsApproving 1`] = `
 <div
-  className="post-details">
+  className="post-details"
+>
   <div
-    className="post-action-details">
+    className="post-action-details"
+  >
     <span
-      className="post-icon">
+      className="post-icon"
+    >
       <svg
         className="icon shuttleGray"
         height="100%"
@@ -3204,39 +3894,48 @@ exports[`Snapshots PostDetails managerIsApproving 1`] = `
         viewBox="0 0 16 16"
         width="100%"
         xmlns="http://www.w3.org/2000/svg"
-        xmlnsXlink="http://www.w3.org/1999/xlink">
+        xmlnsXlink="http://www.w3.org/1999/xlink"
+      >
         <g
-          className="shuttleGray">
+          className="shuttleGray"
+        >
           <path
-            d="M8,16 C3.581722,16 0,12.418278 0,8 C0,3.581722 3.581722,0 8,0 C12.418278,0 16,3.581722 16,8 C16,12.418278 12.418278,16 8,16 Z M8,14 C11.3137085,14 14,11.3137085 14,8 C14,4.6862915 11.3137085,2 8,2 C4.6862915,2 2,4.6862915 2,8 C2,11.3137085 4.6862915,14 8,14 Z" />
+            d="M8,16 C3.581722,16 0,12.418278 0,8 C0,3.581722 3.581722,0 8,0 C12.418278,0 16,3.581722 16,8 C16,12.418278 12.418278,16 8,16 Z M8,14 C11.3137085,14 14,11.3137085 14,8 C14,4.6862915 11.3137085,2 8,2 C4.6862915,2 2,4.6862915 2,8 C2,11.3137085 4.6862915,14 8,14 Z"
+          />
           <rect
             height="6"
             rx="1"
             width="2"
             x="7"
-            y="3" />
+            y="3"
+          />
           <rect
             height="6"
             rx="1"
             transform="translate(9.418427, 9.578427) rotate(-225.000000) translate(-9.418427, -9.578427) "
             width="2"
             x="8.41842728"
-            y="6.57842712" />
+            y="6.57842712"
+          />
         </g>
       </svg>
     </span>
     <span
-      className="post-action">
+      className="post-action"
+    >
       <span
-        className="text small">
+        className="text small"
+      >
         This post is scheduled for 9:42pm (GMT)
       </span>
     </span>
   </div>
   <div
-    className="post-controls">
+    className="post-controls"
+  >
     <span
-      className="text small">
+      className="text small"
+    >
        Approving... 
     </span>
   </div>
@@ -3245,11 +3944,14 @@ exports[`Snapshots PostDetails managerIsApproving 1`] = `
 
 exports[`Snapshots PostDetails managerIsConfirmingDelete 1`] = `
 <div
-  className="post-details">
+  className="post-details"
+>
   <div
-    className="post-action-details">
+    className="post-action-details"
+  >
     <span
-      className="post-icon">
+      className="post-icon"
+    >
       <svg
         className="icon shuttleGray"
         height="100%"
@@ -3257,86 +3959,107 @@ exports[`Snapshots PostDetails managerIsConfirmingDelete 1`] = `
         viewBox="0 0 16 16"
         width="100%"
         xmlns="http://www.w3.org/2000/svg"
-        xmlnsXlink="http://www.w3.org/1999/xlink">
+        xmlnsXlink="http://www.w3.org/1999/xlink"
+      >
         <g
-          className="shuttleGray">
+          className="shuttleGray"
+        >
           <path
-            d="M8,16 C3.581722,16 0,12.418278 0,8 C0,3.581722 3.581722,0 8,0 C12.418278,0 16,3.581722 16,8 C16,12.418278 12.418278,16 8,16 Z M8,14 C11.3137085,14 14,11.3137085 14,8 C14,4.6862915 11.3137085,2 8,2 C4.6862915,2 2,4.6862915 2,8 C2,11.3137085 4.6862915,14 8,14 Z" />
+            d="M8,16 C3.581722,16 0,12.418278 0,8 C0,3.581722 3.581722,0 8,0 C12.418278,0 16,3.581722 16,8 C16,12.418278 12.418278,16 8,16 Z M8,14 C11.3137085,14 14,11.3137085 14,8 C14,4.6862915 11.3137085,2 8,2 C4.6862915,2 2,4.6862915 2,8 C2,11.3137085 4.6862915,14 8,14 Z"
+          />
           <rect
             height="6"
             rx="1"
             width="2"
             x="7"
-            y="3" />
+            y="3"
+          />
           <rect
             height="6"
             rx="1"
             transform="translate(9.418427, 9.578427) rotate(-225.000000) translate(-9.418427, -9.578427) "
             width="2"
             x="8.41842728"
-            y="6.57842712" />
+            y="6.57842712"
+          />
         </g>
       </svg>
     </span>
     <span
-      className="post-action">
+      className="post-action"
+    >
       <span
-        className="text small">
+        className="text small"
+      >
         This post is scheduled for 9:42pm (GMT)
       </span>
     </span>
   </div>
   <div
-    className="post-controls">
+    className="post-controls"
+  >
     <div>
       <span>
         <span
-          className="post-cancel-delete">
+          className="post-cancel-delete"
+        >
           <button
             className="no-style"
             disabled={undefined}
-            onClick={[Function]}>
+            onClick={[Function]}
+          >
             <span
-              className="text small">
+              className="text small"
+            >
               Cancel
             </span>
           </button>
         </span>
         <span
-          className="post-button">
+          className="post-button"
+        >
           <button
             className="no-style"
             disabled={undefined}
-            onClick={[Function]}>
+            onClick={[Function]}
+          >
             <span
-              className="text small torchRed">
+              className="text small torchRed"
+            >
               Confirm
             </span>
           </button>
         </span>
       </span>
       <span
-        className="post-button-last">
+        className="post-button-last"
+      >
         <button
           className="no-style"
           disabled={undefined}
-          onClick={[Function]}>
+          onClick={[Function]}
+        >
           <span
-            className="text small">
+            className="text small"
+          >
             Edit
           </span>
         </button>
       </span>
       <span
-        className="post-button-last">
+        className="post-button-last"
+      >
         <span
-          className="vertical-line" />
+          className="vertical-line"
+        />
         <button
           className="no-style"
           disabled={undefined}
-          onClick={[Function]}>
+          onClick={[Function]}
+        >
           <span
-            className="text small blue">
+            className="text small blue"
+          >
             Approve
           </span>
         </button>
@@ -3348,11 +4071,14 @@ exports[`Snapshots PostDetails managerIsConfirmingDelete 1`] = `
 
 exports[`Snapshots PostDetails managerIsDeleting 1`] = `
 <div
-  className="post-details">
+  className="post-details"
+>
   <div
-    className="post-action-details">
+    className="post-action-details"
+  >
     <span
-      className="post-icon">
+      className="post-icon"
+    >
       <svg
         className="icon shuttleGray"
         height="100%"
@@ -3360,39 +4086,48 @@ exports[`Snapshots PostDetails managerIsDeleting 1`] = `
         viewBox="0 0 16 16"
         width="100%"
         xmlns="http://www.w3.org/2000/svg"
-        xmlnsXlink="http://www.w3.org/1999/xlink">
+        xmlnsXlink="http://www.w3.org/1999/xlink"
+      >
         <g
-          className="shuttleGray">
+          className="shuttleGray"
+        >
           <path
-            d="M8,16 C3.581722,16 0,12.418278 0,8 C0,3.581722 3.581722,0 8,0 C12.418278,0 16,3.581722 16,8 C16,12.418278 12.418278,16 8,16 Z M8,14 C11.3137085,14 14,11.3137085 14,8 C14,4.6862915 11.3137085,2 8,2 C4.6862915,2 2,4.6862915 2,8 C2,11.3137085 4.6862915,14 8,14 Z" />
+            d="M8,16 C3.581722,16 0,12.418278 0,8 C0,3.581722 3.581722,0 8,0 C12.418278,0 16,3.581722 16,8 C16,12.418278 12.418278,16 8,16 Z M8,14 C11.3137085,14 14,11.3137085 14,8 C14,4.6862915 11.3137085,2 8,2 C4.6862915,2 2,4.6862915 2,8 C2,11.3137085 4.6862915,14 8,14 Z"
+          />
           <rect
             height="6"
             rx="1"
             width="2"
             x="7"
-            y="3" />
+            y="3"
+          />
           <rect
             height="6"
             rx="1"
             transform="translate(9.418427, 9.578427) rotate(-225.000000) translate(-9.418427, -9.578427) "
             width="2"
             x="8.41842728"
-            y="6.57842712" />
+            y="6.57842712"
+          />
         </g>
       </svg>
     </span>
     <span
-      className="post-action">
+      className="post-action"
+    >
       <span
-        className="text small">
+        className="text small"
+      >
         This post is scheduled for 9:42pm (GMT)
       </span>
     </span>
   </div>
   <div
-    className="post-controls">
+    className="post-controls"
+  >
     <span
-      className="text small">
+      className="text small"
+    >
        Deleting... 
     </span>
   </div>
@@ -3401,11 +4136,14 @@ exports[`Snapshots PostDetails managerIsDeleting 1`] = `
 
 exports[`Snapshots PostTopDetails default 1`] = `
 <div
-  className="post-details">
+  className="post-details"
+>
   <div
-    className="post-author">
+    className="post-author"
+  >
     <span
-      className="post-details-author-image">
+      className="post-details-author-image"
+    >
       <img
         alt="Ash"
         className="circle"
@@ -3420,12 +4158,15 @@ exports[`Snapshots PostTopDetails default 1`] = `
             "objectFit": undefined,
             "width": "1.25rem",
           }
-        } />
+        }
+      />
     </span>
     <span
-      className="post-info">
+      className="post-info"
+    >
       <span
-        className="text small thin">
+        className="text small thin"
+      >
         Ash via web, created March 2nd at 12:45pm (GMT)
       </span>
     </span>
@@ -3435,11 +4176,14 @@ exports[`Snapshots PostTopDetails default 1`] = `
 
 exports[`Snapshots PostTopDetails just created at time 1`] = `
 <div
-  className="post-details">
+  className="post-details"
+>
   <div
-    className="post-author">
+    className="post-author"
+  >
     <span
-      className="post-details-author-image">
+      className="post-details-author-image"
+    >
       <img
         alt="Ash"
         className="circle"
@@ -3454,12 +4198,15 @@ exports[`Snapshots PostTopDetails just created at time 1`] = `
             "objectFit": undefined,
             "width": "1.25rem",
           }
-        } />
+        }
+      />
     </span>
     <span
-      className="post-info">
+      className="post-info"
+    >
       <span
-        className="text small thin">
+        className="text small thin"
+      >
         Ash via web, created at 12:45pm (GMT)
       </span>
     </span>
@@ -3469,11 +4216,14 @@ exports[`Snapshots PostTopDetails just created at time 1`] = `
 
 exports[`Snapshots PostTopDetails no userName 1`] = `
 <div
-  className="post-details">
+  className="post-details"
+>
   <div
-    className="post-author">
+    className="post-author"
+  >
     <span
-      className="post-details-author-image">
+      className="post-details-author-image"
+    >
       <img
         alt=""
         className="circle"
@@ -3488,12 +4238,15 @@ exports[`Snapshots PostTopDetails no userName 1`] = `
             "objectFit": undefined,
             "width": "1.25rem",
           }
-        } />
+        }
+      />
     </span>
     <span
-      className="post-info">
+      className="post-info"
+    >
       <span
-        className="text small thin">
+        className="text small thin"
+      >
         ash@buffer.com via web, created March 2nd at 12:45pm (GMT)
       </span>
     </span>
@@ -3503,11 +4256,14 @@ exports[`Snapshots PostTopDetails no userName 1`] = `
 
 exports[`Snapshots PostTopDetails no userName and just created at time 1`] = `
 <div
-  className="post-details">
+  className="post-details"
+>
   <div
-    className="post-author">
+    className="post-author"
+  >
     <span
-      className="post-details-author-image">
+      className="post-details-author-image"
+    >
       <img
         alt=""
         className="circle"
@@ -3522,12 +4278,15 @@ exports[`Snapshots PostTopDetails no userName and just created at time 1`] = `
             "objectFit": undefined,
             "width": "1.25rem",
           }
-        } />
+        }
+      />
     </span>
     <span
-      className="post-info">
+      className="post-info"
+    >
       <span
-        className="text small thin">
+        className="text small thin"
+      >
         ash@buffer.com via web, created at 12:45pm (GMT)
       </span>
     </span>
@@ -3537,11 +4296,14 @@ exports[`Snapshots PostTopDetails no userName and just created at time 1`] = `
 
 exports[`Snapshots PostTopDetails no userName or Email 1`] = `
 <div
-  className="post-details">
+  className="post-details"
+>
   <div
-    className="post-author">
+    className="post-author"
+  >
     <span
-      className="post-details-author-image">
+      className="post-details-author-image"
+    >
       <img
         alt=""
         className="circle"
@@ -3556,12 +4318,15 @@ exports[`Snapshots PostTopDetails no userName or Email 1`] = `
             "objectFit": undefined,
             "width": "1.25rem",
           }
-        } />
+        }
+      />
     </span>
     <span
-      className="post-info">
+      className="post-info"
+    >
       <span
-        className="text small thin">
+        className="text small thin"
+      >
         Created via web March 2nd at 12:45pm (GMT)
       </span>
     </span>
@@ -3571,11 +4336,14 @@ exports[`Snapshots PostTopDetails no userName or Email 1`] = `
 
 exports[`Snapshots PostTopDetails no userName or Email and just created at time 1`] = `
 <div
-  className="post-details">
+  className="post-details"
+>
   <div
-    className="post-author">
+    className="post-author"
+  >
     <span
-      className="post-details-author-image">
+      className="post-details-author-image"
+    >
       <img
         alt=""
         className="circle"
@@ -3590,12 +4358,15 @@ exports[`Snapshots PostTopDetails no userName or Email and just created at time 
             "objectFit": undefined,
             "width": "1.25rem",
           }
-        } />
+        }
+      />
     </span>
     <span
-      className="post-info">
+      className="post-info"
+    >
       <span
-        className="text small thin">
+        className="text small thin"
+      >
         Created via web at 12:45pm (GMT)
       </span>
     </span>
@@ -3605,7 +4376,8 @@ exports[`Snapshots PostTopDetails no userName or Email and just created at time 
 
 exports[`Snapshots RetweetPanel default 1`] = `
 <div
-  className="retweet-panel-container">
+  className="retweet-panel-container"
+>
   <img
     alt="Image"
     className="circle"
@@ -3620,15 +4392,19 @@ exports[`Snapshots RetweetPanel default 1`] = `
         "objectFit": undefined,
         "width": "2rem",
       }
-    } />
+    }
+  />
   <div
-    className="retweet-handle-container">
+    className="retweet-handle-container"
+  >
     <span
-      className="text small">
+      className="text small"
+    >
       Joel Gascoigne
     </span>
     <span
-      className="text extraSmall">
+      className="text extraSmall"
+    >
       @joelgascoigne
     </span>
   </div>
@@ -3637,31 +4413,40 @@ exports[`Snapshots RetweetPanel default 1`] = `
 
 exports[`Snapshots ScheduleTag Default 1`] = `
 <span
-  className="scheduleTag">
+  className="scheduleTag"
+>
   <span
-    className="text extraSmall thin white">
+    className="text extraSmall thin white"
+  >
     08:52am (GMC)
   </span>
   <span
-    className="arrow" />
+    className="arrow"
+  />
 </span>
 `;
 
 exports[`Snapshots TextPost default 1`] = `
 <div
-  className="post-container">
+  className="post-container"
+>
   <div
-    className="post">
+    className="post"
+  >
     <div
       className="card no-padding"
       onMouseEnter={undefined}
-      onMouseLeave={undefined}>
+      onMouseLeave={undefined}
+    >
       <div
-        className="post-details">
+        className="post-details"
+      >
         <div
-          className="post-author">
+          className="post-author"
+        >
           <span
-            className="post-details-author-image">
+            className="post-details-author-image"
+          >
             <img
               alt="Ash"
               className="circle"
@@ -3676,29 +4461,37 @@ exports[`Snapshots TextPost default 1`] = `
                   "objectFit": undefined,
                   "width": "1.25rem",
                 }
-              } />
+              }
+            />
           </span>
           <span
-            className="post-info">
+            className="post-info"
+          >
             <span
-              className="text small thin">
+              className="text small thin"
+            >
               Ash via web, created March 2nd at 12:45pm (GMT)
             </span>
           </span>
         </div>
       </div>
       <div
-        className="post-content">
+        className="post-content"
+      >
         <div
-          className="post-content">
+          className="post-content"
+        >
           <span
-            className="post-content-text">
+            className="post-content-text"
+          >
             <span
-              className="text">
+              className="text"
+            >
               What is a Product Designer? An awesome story by @jgadapee over on Medium! 
               <a
                 className="link"
-                href="https://austinstartups.com/what-is-a-product-designer-who-cares-eb38fc7afa7b#.i3r34a75x">
+                href="https://austinstartups.com/what-is-a-product-designer-who-cares-eb38fc7afa7b#.i3r34a75x"
+              >
                 http://buff.ly/1LTbUqv
               </a>
             </span>
@@ -3706,11 +4499,14 @@ exports[`Snapshots TextPost default 1`] = `
         </div>
       </div>
       <div
-        className="post-details">
+        className="post-details"
+      >
         <div
-          className="post-action-details">
+          className="post-action-details"
+        >
           <span
-            className="post-icon">
+            className="post-icon"
+          >
             <svg
               className="icon shuttleGray"
               height="100%"
@@ -3718,60 +4514,74 @@ exports[`Snapshots TextPost default 1`] = `
               viewBox="0 0 16 16"
               width="100%"
               xmlns="http://www.w3.org/2000/svg"
-              xmlnsXlink="http://www.w3.org/1999/xlink">
+              xmlnsXlink="http://www.w3.org/1999/xlink"
+            >
               <g
-                className="shuttleGray">
+                className="shuttleGray"
+              >
                 <path
-                  d="M8,16 C3.581722,16 0,12.418278 0,8 C0,3.581722 3.581722,0 8,0 C12.418278,0 16,3.581722 16,8 C16,12.418278 12.418278,16 8,16 Z M8,14 C11.3137085,14 14,11.3137085 14,8 C14,4.6862915 11.3137085,2 8,2 C4.6862915,2 2,4.6862915 2,8 C2,11.3137085 4.6862915,14 8,14 Z" />
+                  d="M8,16 C3.581722,16 0,12.418278 0,8 C0,3.581722 3.581722,0 8,0 C12.418278,0 16,3.581722 16,8 C16,12.418278 12.418278,16 8,16 Z M8,14 C11.3137085,14 14,11.3137085 14,8 C14,4.6862915 11.3137085,2 8,2 C4.6862915,2 2,4.6862915 2,8 C2,11.3137085 4.6862915,14 8,14 Z"
+                />
                 <rect
                   height="6"
                   rx="1"
                   width="2"
                   x="7"
-                  y="3" />
+                  y="3"
+                />
                 <rect
                   height="6"
                   rx="1"
                   transform="translate(9.418427, 9.578427) rotate(-225.000000) translate(-9.418427, -9.578427) "
                   width="2"
                   x="8.41842728"
-                  y="6.57842712" />
+                  y="6.57842712"
+                />
               </g>
             </svg>
           </span>
           <span
-            className="post-action">
+            className="post-action"
+          >
             <span
-              className="text small">
+              className="text small"
+            >
               This post is scheduled for 9:42pm (GMT)
             </span>
           </span>
         </div>
         <div
-          className="post-controls">
+          className="post-controls"
+        >
           <div>
             <span>
               <span
-                className="post-button">
+                className="post-button"
+              >
                 <button
                   className="no-style"
                   disabled={undefined}
-                  onClick={[Function]}>
+                  onClick={[Function]}
+                >
                   <span
-                    className="text small">
+                    className="text small"
+                  >
                     Delete
                   </span>
                 </button>
               </span>
             </span>
             <span
-              className="post-button-last">
+              className="post-button-last"
+            >
               <button
                 className="no-style"
                 disabled={undefined}
-                onClick={[Function]}>
+                onClick={[Function]}
+              >
                 <span
-                  className="text small">
+                  className="text small"
+                >
                   Edit
                 </span>
               </button>
@@ -3786,19 +4596,25 @@ exports[`Snapshots TextPost default 1`] = `
 
 exports[`Snapshots TextPost manager 1`] = `
 <div
-  className="post-container">
+  className="post-container"
+>
   <div
-    className="post">
+    className="post"
+  >
     <div
       className="card no-padding"
       onMouseEnter={undefined}
-      onMouseLeave={undefined}>
+      onMouseLeave={undefined}
+    >
       <div
-        className="post-details">
+        className="post-details"
+      >
         <div
-          className="post-author">
+          className="post-author"
+        >
           <span
-            className="post-details-author-image">
+            className="post-details-author-image"
+          >
             <img
               alt="Ash"
               className="circle"
@@ -3813,29 +4629,37 @@ exports[`Snapshots TextPost manager 1`] = `
                   "objectFit": undefined,
                   "width": "1.25rem",
                 }
-              } />
+              }
+            />
           </span>
           <span
-            className="post-info">
+            className="post-info"
+          >
             <span
-              className="text small thin">
+              className="text small thin"
+            >
               Ash via web, created March 2nd at 12:45pm (GMT)
             </span>
           </span>
         </div>
       </div>
       <div
-        className="post-content">
+        className="post-content"
+      >
         <div
-          className="post-content">
+          className="post-content"
+        >
           <span
-            className="post-content-text">
+            className="post-content-text"
+          >
             <span
-              className="text">
+              className="text"
+            >
               What is a Product Designer? An awesome story by @jgadapee over on Medium! 
               <a
                 className="link"
-                href="https://austinstartups.com/what-is-a-product-designer-who-cares-eb38fc7afa7b#.i3r34a75x">
+                href="https://austinstartups.com/what-is-a-product-designer-who-cares-eb38fc7afa7b#.i3r34a75x"
+              >
                 http://buff.ly/1LTbUqv
               </a>
             </span>
@@ -3843,11 +4667,14 @@ exports[`Snapshots TextPost manager 1`] = `
         </div>
       </div>
       <div
-        className="post-details">
+        className="post-details"
+      >
         <div
-          className="post-action-details">
+          className="post-action-details"
+        >
           <span
-            className="post-icon">
+            className="post-icon"
+          >
             <svg
               className="icon shuttleGray"
               height="100%"
@@ -3855,74 +4682,92 @@ exports[`Snapshots TextPost manager 1`] = `
               viewBox="0 0 16 16"
               width="100%"
               xmlns="http://www.w3.org/2000/svg"
-              xmlnsXlink="http://www.w3.org/1999/xlink">
+              xmlnsXlink="http://www.w3.org/1999/xlink"
+            >
               <g
-                className="shuttleGray">
+                className="shuttleGray"
+              >
                 <path
-                  d="M8,16 C3.581722,16 0,12.418278 0,8 C0,3.581722 3.581722,0 8,0 C12.418278,0 16,3.581722 16,8 C16,12.418278 12.418278,16 8,16 Z M8,14 C11.3137085,14 14,11.3137085 14,8 C14,4.6862915 11.3137085,2 8,2 C4.6862915,2 2,4.6862915 2,8 C2,11.3137085 4.6862915,14 8,14 Z" />
+                  d="M8,16 C3.581722,16 0,12.418278 0,8 C0,3.581722 3.581722,0 8,0 C12.418278,0 16,3.581722 16,8 C16,12.418278 12.418278,16 8,16 Z M8,14 C11.3137085,14 14,11.3137085 14,8 C14,4.6862915 11.3137085,2 8,2 C4.6862915,2 2,4.6862915 2,8 C2,11.3137085 4.6862915,14 8,14 Z"
+                />
                 <rect
                   height="6"
                   rx="1"
                   width="2"
                   x="7"
-                  y="3" />
+                  y="3"
+                />
                 <rect
                   height="6"
                   rx="1"
                   transform="translate(9.418427, 9.578427) rotate(-225.000000) translate(-9.418427, -9.578427) "
                   width="2"
                   x="8.41842728"
-                  y="6.57842712" />
+                  y="6.57842712"
+                />
               </g>
             </svg>
           </span>
           <span
-            className="post-action">
+            className="post-action"
+          >
             <span
-              className="text small">
+              className="text small"
+            >
               This post is scheduled for 9:42pm (GMT)
             </span>
           </span>
         </div>
         <div
-          className="post-controls">
+          className="post-controls"
+        >
           <div>
             <span>
               <span
-                className="post-button">
+                className="post-button"
+              >
                 <button
                   className="no-style"
                   disabled={undefined}
-                  onClick={[Function]}>
+                  onClick={[Function]}
+                >
                   <span
-                    className="text small">
+                    className="text small"
+                  >
                     Delete
                   </span>
                 </button>
               </span>
             </span>
             <span
-              className="post-button-last">
+              className="post-button-last"
+            >
               <button
                 className="no-style"
                 disabled={undefined}
-                onClick={[Function]}>
+                onClick={[Function]}
+              >
                 <span
-                  className="text small">
+                  className="text small"
+                >
                   Edit
                 </span>
               </button>
             </span>
             <span
-              className="post-button-last">
+              className="post-button-last"
+            >
               <span
-                className="vertical-line" />
+                className="vertical-line"
+              />
               <button
                 className="no-style"
                 disabled={undefined}
-                onClick={[Function]}>
+                onClick={[Function]}
+              >
                 <span
-                  className="text small blue">
+                  className="text small blue"
+                >
                   Approve
                 </span>
               </button>
@@ -3937,19 +4782,25 @@ exports[`Snapshots TextPost manager 1`] = `
 
 exports[`Snapshots TextPost retweet 1`] = `
 <div
-  className="post-container">
+  className="post-container"
+>
   <div
-    className="post">
+    className="post"
+  >
     <div
       className="card no-padding"
       onMouseEnter={undefined}
-      onMouseLeave={undefined}>
+      onMouseLeave={undefined}
+    >
       <div
-        className="post-details">
+        className="post-details"
+      >
         <div
-          className="post-author">
+          className="post-author"
+        >
           <span
-            className="post-details-author-image">
+            className="post-details-author-image"
+          >
             <img
               alt="Ash"
               className="circle"
@@ -3964,23 +4815,29 @@ exports[`Snapshots TextPost retweet 1`] = `
                   "objectFit": undefined,
                   "width": "1.25rem",
                 }
-              } />
+              }
+            />
           </span>
           <span
-            className="post-info">
+            className="post-info"
+          >
             <span
-              className="text small thin">
+              className="text small thin"
+            >
               Ash via web, created March 2nd at 12:45pm (GMT)
             </span>
           </span>
         </div>
       </div>
       <div
-        className="post-content">
+        className="post-content"
+      >
         <div
-          className="retweet-profile-wrapper">
+          className="retweet-profile-wrapper"
+        >
           <div
-            className="retweet-panel-container">
+            className="retweet-panel-container"
+          >
             <img
               alt="Image"
               className="circle"
@@ -3995,30 +4852,38 @@ exports[`Snapshots TextPost retweet 1`] = `
                   "objectFit": undefined,
                   "width": "2rem",
                 }
-              } />
+              }
+            />
             <div
-              className="retweet-handle-container">
+              className="retweet-handle-container"
+            >
               <span
-                className="text small">
+                className="text small"
+              >
                 Joel Gascoigne
               </span>
               <span
-                className="text extraSmall">
+                className="text extraSmall"
+              >
                 @joelgascoigne
               </span>
             </div>
           </div>
         </div>
         <div
-          className="post-content">
+          className="post-content"
+        >
           <span
-            className="post-content-text">
+            className="post-content-text"
+          >
             <span
-              className="text">
+              className="text"
+            >
               What is a Product Designer? An awesome story by @jgadapee over on Medium! 
               <a
                 className="link"
-                href="https://austinstartups.com/what-is-a-product-designer-who-cares-eb38fc7afa7b#.i3r34a75x">
+                href="https://austinstartups.com/what-is-a-product-designer-who-cares-eb38fc7afa7b#.i3r34a75x"
+              >
                 http://buff.ly/1LTbUqv
               </a>
             </span>
@@ -4026,11 +4891,14 @@ exports[`Snapshots TextPost retweet 1`] = `
         </div>
       </div>
       <div
-        className="post-details">
+        className="post-details"
+      >
         <div
-          className="post-action-details">
+          className="post-action-details"
+        >
           <span
-            className="post-icon">
+            className="post-icon"
+          >
             <svg
               className="icon shuttleGray"
               height="100%"
@@ -4038,60 +4906,74 @@ exports[`Snapshots TextPost retweet 1`] = `
               viewBox="0 0 16 16"
               width="100%"
               xmlns="http://www.w3.org/2000/svg"
-              xmlnsXlink="http://www.w3.org/1999/xlink">
+              xmlnsXlink="http://www.w3.org/1999/xlink"
+            >
               <g
-                className="shuttleGray">
+                className="shuttleGray"
+              >
                 <path
-                  d="M8,16 C3.581722,16 0,12.418278 0,8 C0,3.581722 3.581722,0 8,0 C12.418278,0 16,3.581722 16,8 C16,12.418278 12.418278,16 8,16 Z M8,14 C11.3137085,14 14,11.3137085 14,8 C14,4.6862915 11.3137085,2 8,2 C4.6862915,2 2,4.6862915 2,8 C2,11.3137085 4.6862915,14 8,14 Z" />
+                  d="M8,16 C3.581722,16 0,12.418278 0,8 C0,3.581722 3.581722,0 8,0 C12.418278,0 16,3.581722 16,8 C16,12.418278 12.418278,16 8,16 Z M8,14 C11.3137085,14 14,11.3137085 14,8 C14,4.6862915 11.3137085,2 8,2 C4.6862915,2 2,4.6862915 2,8 C2,11.3137085 4.6862915,14 8,14 Z"
+                />
                 <rect
                   height="6"
                   rx="1"
                   width="2"
                   x="7"
-                  y="3" />
+                  y="3"
+                />
                 <rect
                   height="6"
                   rx="1"
                   transform="translate(9.418427, 9.578427) rotate(-225.000000) translate(-9.418427, -9.578427) "
                   width="2"
                   x="8.41842728"
-                  y="6.57842712" />
+                  y="6.57842712"
+                />
               </g>
             </svg>
           </span>
           <span
-            className="post-action">
+            className="post-action"
+          >
             <span
-              className="text small">
+              className="text small"
+            >
               This post is scheduled for 9:42pm (GMT)
             </span>
           </span>
         </div>
         <div
-          className="post-controls">
+          className="post-controls"
+        >
           <div>
             <span>
               <span
-                className="post-button">
+                className="post-button"
+              >
                 <button
                   className="no-style"
                   disabled={undefined}
-                  onClick={[Function]}>
+                  onClick={[Function]}
+                >
                   <span
-                    className="text small">
+                    className="text small"
+                  >
                     Delete
                   </span>
                 </button>
               </span>
             </span>
             <span
-              className="post-button-last">
+              className="post-button-last"
+            >
               <button
                 className="no-style"
                 disabled={undefined}
-                onClick={[Function]}>
+                onClick={[Function]}
+              >
                 <span
-                  className="text small">
+                  className="text small"
+                >
                   Edit
                 </span>
               </button>
