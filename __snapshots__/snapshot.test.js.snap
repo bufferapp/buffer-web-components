@@ -39,7 +39,7 @@ exports[`Snapshots ImagePost default 1`] = `
             className="post-info">
             <span
               className="text small thin">
-              Ash via web, created created March 2nd at 12:45pm (GMT)
+              Ash via web, created March 2nd at 12:45pm (GMT)
             </span>
           </span>
         </div>
@@ -193,7 +193,7 @@ exports[`Snapshots ImagePost manager 1`] = `
             className="post-info">
             <span
               className="text small thin">
-              Ash via web, created created March 2nd at 12:45pm (GMT)
+              Ash via web, created March 2nd at 12:45pm (GMT)
             </span>
           </span>
         </div>
@@ -361,7 +361,7 @@ exports[`Snapshots ImagePost retweet 1`] = `
             className="post-info">
             <span
               className="text small thin">
-              Ash via web, created created March 2nd at 12:45pm (GMT)
+              Ash via web, created March 2nd at 12:45pm (GMT)
             </span>
           </span>
         </div>
@@ -547,7 +547,7 @@ exports[`Snapshots ImagePost square image 1`] = `
             className="post-info">
             <span
               className="text small thin">
-              Ash via web, created created March 2nd at 12:45pm (GMT)
+              Ash via web, created March 2nd at 12:45pm (GMT)
             </span>
           </span>
         </div>
@@ -701,7 +701,7 @@ exports[`Snapshots ImagePost tall image 1`] = `
             className="post-info">
             <span
               className="text small thin">
-              Ash via web, created created March 2nd at 12:45pm (GMT)
+              Ash via web, created March 2nd at 12:45pm (GMT)
             </span>
           </span>
         </div>
@@ -855,7 +855,7 @@ exports[`Snapshots ImagePost wide image 1`] = `
             className="post-info">
             <span
               className="text small thin">
-              Ash via web, created created March 2nd at 12:45pm (GMT)
+              Ash via web, created March 2nd at 12:45pm (GMT)
             </span>
           </span>
         </div>
@@ -1009,7 +1009,7 @@ exports[`Snapshots LinkPost default 1`] = `
             className="post-info">
             <span
               className="text small thin">
-              Ash via web, created created March 2nd at 12:45pm (GMT)
+              Ash via web, created March 2nd at 12:45pm (GMT)
             </span>
           </span>
         </div>
@@ -1197,7 +1197,7 @@ exports[`Snapshots LinkPost manager 1`] = `
             className="post-info">
             <span
               className="text small thin">
-              Ash via web, created created March 2nd at 12:45pm (GMT)
+              Ash via web, created March 2nd at 12:45pm (GMT)
             </span>
           </span>
         </div>
@@ -1399,7 +1399,7 @@ exports[`Snapshots LinkPost square image 1`] = `
             className="post-info">
             <span
               className="text small thin">
-              Ash via web, created created March 2nd at 12:45pm (GMT)
+              Ash via web, created March 2nd at 12:45pm (GMT)
             </span>
           </span>
         </div>
@@ -1587,7 +1587,7 @@ exports[`Snapshots LinkPost tall image 1`] = `
             className="post-info">
             <span
               className="text small thin">
-              Ash via web, created created March 2nd at 12:45pm (GMT)
+              Ash via web, created March 2nd at 12:45pm (GMT)
             </span>
           </span>
         </div>
@@ -1775,7 +1775,7 @@ exports[`Snapshots LinkPost wide image 1`] = `
             className="post-info">
             <span
               className="text small thin">
-              Ash via web, created created March 2nd at 12:45pm (GMT)
+              Ash via web, created March 2nd at 12:45pm (GMT)
             </span>
           </span>
         </div>
@@ -1963,7 +1963,7 @@ exports[`Snapshots Post default 1`] = `
             className="post-info">
             <span
               className="text small thin">
-              Ash via web, created created March 2nd at 12:45pm (GMT)
+              Ash via web, created March 2nd at 12:45pm (GMT)
             </span>
           </span>
         </div>
@@ -2089,7 +2089,7 @@ exports[`Snapshots Post isConfirmingDelete 1`] = `
             className="post-info">
             <span
               className="text small thin">
-              Ash via web, created created March 2nd at 12:45pm (GMT)
+              Ash via web, created March 2nd at 12:45pm (GMT)
             </span>
           </span>
         </div>
@@ -2227,7 +2227,7 @@ exports[`Snapshots Post isDeleting 1`] = `
             className="post-info">
             <span
               className="text small thin">
-              Ash via web, created created March 2nd at 12:45pm (GMT)
+              Ash via web, created March 2nd at 12:45pm (GMT)
             </span>
           </span>
         </div>
@@ -2329,7 +2329,7 @@ exports[`Snapshots Post isWorking 1`] = `
             className="post-info">
             <span
               className="text small thin">
-              Ash via web, created created March 2nd at 12:45pm (GMT)
+              Ash via web, created March 2nd at 12:45pm (GMT)
             </span>
           </span>
         </div>
@@ -2455,7 +2455,7 @@ exports[`Snapshots Post isWorkingManager 1`] = `
             className="post-info">
             <span
               className="text small thin">
-              Ash via web, created created March 2nd at 12:45pm (GMT)
+              Ash via web, created March 2nd at 12:45pm (GMT)
             </span>
           </span>
         </div>
@@ -2557,7 +2557,7 @@ exports[`Snapshots Post manager 1`] = `
             className="post-info">
             <span
               className="text small thin">
-              Ash via web, created created March 2nd at 12:45pm (GMT)
+              Ash via web, created March 2nd at 12:45pm (GMT)
             </span>
           </span>
         </div>
@@ -2697,7 +2697,7 @@ exports[`Snapshots Post retweet 1`] = `
             className="post-info">
             <span
               className="text small thin">
-              Ash via web, created created March 2nd at 12:45pm (GMT)
+              Ash via web, created March 2nd at 12:45pm (GMT)
             </span>
           </span>
         </div>
@@ -3501,6 +3501,40 @@ exports[`Snapshots PostTopDetails no userName 1`] = `
 </div>
 `;
 
+exports[`Snapshots PostTopDetails no userName and just created at time 1`] = `
+<div
+  className="post-details">
+  <div
+    className="post-author">
+    <span
+      className="post-details-author-image">
+      <img
+        alt=""
+        className="circle"
+        src="https://buffer-uploads.s3.amazonaws.com/510521020a19000b6a00001e/a476fed03b1de4e06563d6063d7d3ee0.jpg"
+        style={
+          Object {
+            "height": undefined,
+            "maxHeight": undefined,
+            "maxWidth": undefined,
+            "minHeight": undefined,
+            "minWidth": undefined,
+            "objectFit": undefined,
+            "width": "1.25rem",
+          }
+        } />
+    </span>
+    <span
+      className="post-info">
+      <span
+        className="text small thin">
+        ash@buffer.com via web, created at 12:45pm (GMT)
+      </span>
+    </span>
+  </div>
+</div>
+`;
+
 exports[`Snapshots PostTopDetails no userName or Email 1`] = `
 <div
   className="post-details">
@@ -3529,6 +3563,40 @@ exports[`Snapshots PostTopDetails no userName or Email 1`] = `
       <span
         className="text small thin">
         Created via web March 2nd at 12:45pm (GMT)
+      </span>
+    </span>
+  </div>
+</div>
+`;
+
+exports[`Snapshots PostTopDetails no userName or Email and just created at time 1`] = `
+<div
+  className="post-details">
+  <div
+    className="post-author">
+    <span
+      className="post-details-author-image">
+      <img
+        alt=""
+        className="circle"
+        src="https://buffer-uploads.s3.amazonaws.com/510521020a19000b6a00001e/a476fed03b1de4e06563d6063d7d3ee0.jpg"
+        style={
+          Object {
+            "height": undefined,
+            "maxHeight": undefined,
+            "maxWidth": undefined,
+            "minHeight": undefined,
+            "minWidth": undefined,
+            "objectFit": undefined,
+            "width": "1.25rem",
+          }
+        } />
+    </span>
+    <span
+      className="post-info">
+      <span
+        className="text small thin">
+        Created via web at 12:45pm (GMT)
       </span>
     </span>
   </div>
@@ -3614,7 +3682,7 @@ exports[`Snapshots TextPost default 1`] = `
             className="post-info">
             <span
               className="text small thin">
-              Ash via web, created created March 2nd at 12:45pm (GMT)
+              Ash via web, created March 2nd at 12:45pm (GMT)
             </span>
           </span>
         </div>
@@ -3751,7 +3819,7 @@ exports[`Snapshots TextPost manager 1`] = `
             className="post-info">
             <span
               className="text small thin">
-              Ash via web, created created March 2nd at 12:45pm (GMT)
+              Ash via web, created March 2nd at 12:45pm (GMT)
             </span>
           </span>
         </div>
@@ -3902,7 +3970,7 @@ exports[`Snapshots TextPost retweet 1`] = `
             className="post-info">
             <span
               className="text small thin">
-              Ash via web, created created March 2nd at 12:45pm (GMT)
+              Ash via web, created March 2nd at 12:45pm (GMT)
             </span>
           </span>
         </div>
