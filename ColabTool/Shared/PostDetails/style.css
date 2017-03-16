@@ -3,7 +3,6 @@
 .post-details {
   display: flex;
   padding: 1rem;
-  background: #FCFCFC;
   border-top: var(--border-width) solid var(--mystic);
 }
 
