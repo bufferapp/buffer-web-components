@@ -7,10 +7,11 @@ import style from './style.css';
 import Post from '../Shared/Post';
 
 const MultipleImagesPost = ({
+  draftDetails,
+  imageSrc,
   isConfirmingDelete,
   isDeleting,
   isWorking,
-  imageSrc,
   links,
   manager,
   onApproveClick,
@@ -18,9 +19,8 @@ const MultipleImagesPost = ({
   onDeleteClick,
   onDeleteConfirmClick,
   onEditClick,
-  draftDetails,
-  text,
   retweetProfile,
+  text,
 }) => {
   const children = (
     <div className={style['post-content']}>
@@ -33,12 +33,12 @@ const MultipleImagesPost = ({
       </span>
       <div>
         <Image
-          src={imageSrc}
-          width={'15rem'}
+          border={'rounded'}
           maxHeight={'20rem'}
           minHeight={'10rem'}
-          border={'rounded'}
           objectFit={'cover'}
+          src={imageSrc}
+          width={'15rem'}
         />
       </div>
     </div>
@@ -46,10 +46,11 @@ const MultipleImagesPost = ({
 
   return (
     <Post
+      draftDetails={draftDetails}
+      imageSrc={imageSrc}
       isConfirmingDelete={isConfirmingDelete}
       isDeleting={isDeleting}
       isWorking={isWorking}
-      imageSrc={imageSrc}
       links={links}
       manager={manager}
       onApproveClick={onApproveClick}
@@ -57,9 +58,8 @@ const MultipleImagesPost = ({
       onDeleteClick={onDeleteClick}
       onDeleteConfirmClick={onDeleteConfirmClick}
       onEditClick={onEditClick}
-      draftDetails={draftDetails}
-      text={text}
       retweetProfile={retweetProfile}
+      text={text}
     >
       {children}
     </Post>
@@ -71,10 +71,10 @@ MultipleImagesPost.propTypes = {
   imageSrc: PropTypes.string.isRequired,
   links: PropTypes.arrayOf(
     PropTypes.shape({
-      rawString: PropTypes.string,
       displayString: PropTypes.string,
       expandedUrl: PropTypes.string,
       indices: PropTypes.arrayOf(React.PropTypes.number),
+      rawString: PropTypes.string,
     }),
   ).isRequired,
   text: PropTypes.string.isRequired,
