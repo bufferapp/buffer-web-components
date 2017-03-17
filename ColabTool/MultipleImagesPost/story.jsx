@@ -24,18 +24,20 @@ const draftDetails = {
   via: 'web',
 };
 
+const imageUrls = [
+  'http://lorempixel.com/400/400/cats/',
+  'http://lorempixel.com/400/400/cats/',
+  'http://lorempixel.com/400/400/cats/',
+  'http://lorempixel.com/400/400/cats/',
+];
+
 storiesOf('MultipleImagesPost')
   .addDecorator(checkA11y)
   .add('default', () => (
     <MultipleImagesPost
       draftDetails={draftDetails}
       links={links}
-      multipleImages={[
-        'http://lorempixel.com/400/400/cats/',
-        'http://lorempixel.com/400/400/cats/',
-        'http://lorempixel.com/400/400/cats/',
-        'http://lorempixel.com/400/400/cats/',
-      ]}
+      imageUrls={imageUrls}
       onApproveClick={action('approve-click')}
       onCancelConfirmClick={action('cancel-confirm-click')}
       onDeleteClick={action('delete-click')}
