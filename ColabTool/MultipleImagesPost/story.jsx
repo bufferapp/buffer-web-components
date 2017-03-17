@@ -24,7 +24,7 @@ const draftDetails = {
   via: 'web',
 };
 
-storiesOf('ImagePost')
+storiesOf('MultipleImagesPost')
   .addDecorator(checkA11y)
   .add('default', () => (
     <MultipleImagesPost
