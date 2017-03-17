@@ -1,14 +1,14 @@
 import React, { PropTypes } from 'react';
 import {
-  Image,
   LinkifiedText,
+  MultipleImages,
 } from '@bufferapp/components';
 import style from './style.css';
 import Post from '../Shared/Post';
 
 const MultipleImagesPost = ({
   draftDetails,
-  imageSrc,
+  imageUrls,
   isConfirmingDelete,
   isDeleting,
   isWorking,
@@ -32,13 +32,10 @@ const MultipleImagesPost = ({
         </LinkifiedText>
       </span>
       <div>
-        <Image
-          border={'rounded'}
-          maxHeight={'20rem'}
-          minHeight={'10rem'}
-          objectFit={'cover'}
-          src={imageSrc}
-          width={'15rem'}
+        <MultipleImages
+          height={'20rem'}
+          urls={imageUrls}
+          width={'20rem'}
         />
       </div>
     </div>
@@ -47,7 +44,7 @@ const MultipleImagesPost = ({
   return (
     <Post
       draftDetails={draftDetails}
-      imageSrc={imageSrc}
+      imageUrls={imageUrls}
       isConfirmingDelete={isConfirmingDelete}
       isDeleting={isDeleting}
       isWorking={isWorking}
@@ -68,12 +65,12 @@ const MultipleImagesPost = ({
 
 MultipleImagesPost.propTypes = {
   ...Post.commonPropTypes,
-  imageSrc: PropTypes.string.isRequired,
+  imageUrls: PropTypes.arrayOf(PropTypes.string).isRequired,
   links: PropTypes.arrayOf(
     PropTypes.shape({
       displayString: PropTypes.string,
       expandedUrl: PropTypes.string,
-      indices: PropTypes.arrayOf(React.PropTypes.number),
+      indices: PropTypes.arrayOf(PropTypes.number),
       rawString: PropTypes.string,
     }),
   ).isRequired,
