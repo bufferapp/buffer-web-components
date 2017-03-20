@@ -44,7 +44,6 @@ const MultipleImagesPost = ({
   return (
     <Post
       draftDetails={draftDetails}
-      imageUrls={imageUrls}
       isConfirmingDelete={isConfirmingDelete}
       isDeleting={isDeleting}
       isWorking={isWorking}
