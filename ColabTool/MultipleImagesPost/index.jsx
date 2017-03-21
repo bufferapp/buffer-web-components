@@ -33,7 +33,8 @@ const MultipleImagesPost = ({
       </span>
       <div>
         <MultipleImages
-          height={'20rem'}
+          border={'rounded'}
+          height={'15rem'}
           urls={imageUrls}
           width={'20rem'}
         />
