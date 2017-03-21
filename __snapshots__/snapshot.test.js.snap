@@ -2431,17 +2431,17 @@ exports[`Snapshots MultipleImagesPost default 1`] = `
             </span>
             <div>
               <div
-                className="multipleImages"
+                className="multipleImages rounded"
                 style={
                   Object {
-                    "height": "20rem",
+                    "height": "15rem",
                     "width": "20rem",
                   }
                 }
               >
                 <div
                   className="imageWrapper"
-                  height="20rem"
+                  height="15rem"
                   style={undefined}
                 >
                   <img
@@ -2463,7 +2463,7 @@ exports[`Snapshots MultipleImagesPost default 1`] = `
                 </div>
                 <div
                   className="imageWrapper"
-                  height="20rem"
+                  height="15rem"
                   style={undefined}
                 >
                   <img
@@ -2485,7 +2485,7 @@ exports[`Snapshots MultipleImagesPost default 1`] = `
                 </div>
                 <div
                   className="imageWrapper"
-                  height="20rem"
+                  height="15rem"
                   style={undefined}
                 >
                   <img
@@ -2507,7 +2507,7 @@ exports[`Snapshots MultipleImagesPost default 1`] = `
                 </div>
                 <div
                   className="imageWrapper"
-                  height="20rem"
+                  height="15rem"
                   style={undefined}
                 >
                   <img
@@ -2924,7 +2924,7 @@ exports[`Snapshots Post isConfirmingDelete 1`] = `
                     onClick={[Function]}
                   >
                     <span
-                      className="text small"
+                      className="text small red"
                     >
                       Confirm
                     </span>
@@ -3992,7 +3992,7 @@ exports[`Snapshots PostDetails isConfirmingDelete 1`] = `
               onClick={[Function]}
             >
               <span
-                className="text small"
+                className="text small red"
               >
                 Confirm
               </span>
@@ -4351,7 +4351,7 @@ exports[`Snapshots PostDetails managerIsConfirmingDelete 1`] = `
               onClick={[Function]}
             >
               <span
-                className="text small"
+                className="text small red"
               >
                 Confirm
               </span>
