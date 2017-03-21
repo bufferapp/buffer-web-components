@@ -68,7 +68,7 @@ const renderApproval = ({
       </Button>
     </span>);
   }
-  return '';
+  return null;
 };
 
 const renderControls = ({
