@@ -177,7 +177,6 @@ exports[`Snapshots ImagePost default 1`] = `
                   </span>
                 </button>
               </span>
-              
             </div>
           </div>
         </div>
@@ -594,7 +593,6 @@ exports[`Snapshots ImagePost retweet 1`] = `
                   </span>
                 </button>
               </span>
-              
             </div>
           </div>
         </div>
@@ -775,7 +773,6 @@ exports[`Snapshots ImagePost square image 1`] = `
                   </span>
                 </button>
               </span>
-              
             </div>
           </div>
         </div>
@@ -956,7 +953,6 @@ exports[`Snapshots ImagePost tall image 1`] = `
                   </span>
                 </button>
               </span>
-              
             </div>
           </div>
         </div>
@@ -1137,7 +1133,6 @@ exports[`Snapshots ImagePost wide image 1`] = `
                   </span>
                 </button>
               </span>
-              
             </div>
           </div>
         </div>
@@ -1360,7 +1355,6 @@ exports[`Snapshots LinkPost default 1`] = `
                   </span>
                 </button>
               </span>
-              
             </div>
           </div>
         </div>
@@ -1823,7 +1817,6 @@ exports[`Snapshots LinkPost square image 1`] = `
                   </span>
                 </button>
               </span>
-              
             </div>
           </div>
         </div>
@@ -2046,7 +2039,6 @@ exports[`Snapshots LinkPost tall image 1`] = `
                   </span>
                 </button>
               </span>
-              
             </div>
           </div>
         </div>
@@ -2269,7 +2261,6 @@ exports[`Snapshots LinkPost wide image 1`] = `
                   </span>
                 </button>
               </span>
-              
             </div>
           </div>
         </div>
@@ -2418,7 +2409,6 @@ exports[`Snapshots Post default 1`] = `
                   </span>
                 </button>
               </span>
-              
             </div>
           </div>
         </div>
@@ -2582,7 +2572,6 @@ exports[`Snapshots Post isConfirmingDelete 1`] = `
                   </span>
                 </button>
               </span>
-              
             </div>
           </div>
         </div>
@@ -2850,7 +2839,6 @@ exports[`Snapshots Post isWorking 1`] = `
                   </span>
                 </button>
               </span>
-              
             </div>
           </div>
         </div>
@@ -3322,7 +3310,6 @@ exports[`Snapshots Post retweet 1`] = `
                   </span>
                 </button>
               </span>
-              
             </div>
           </div>
         </div>
@@ -3498,7 +3485,6 @@ exports[`Snapshots PostFooter default 1`] = `
             </span>
           </button>
         </span>
-        
       </div>
     </div>
   </div>
@@ -3606,7 +3592,6 @@ exports[`Snapshots PostFooter isConfirmingDelete 1`] = `
             </span>
           </button>
         </span>
-        
       </div>
     </div>
   </div>
@@ -4474,7 +4459,6 @@ exports[`Snapshots TextPost default 1`] = `
                   </span>
                 </button>
               </span>
-              
             </div>
           </div>
         </div>
@@ -4855,7 +4839,6 @@ exports[`Snapshots TextPost retweet 1`] = `
                   </span>
                 </button>
               </span>
-              
             </div>
           </div>
         </div>
