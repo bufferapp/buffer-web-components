@@ -21,6 +21,7 @@ const Post = ({
   children,
   isConfirmingDelete,
   isDeleting,
+  isPastDue,
   isWorking,
   manager,
   onApproveClick,
@@ -47,6 +48,7 @@ const Post = ({
         <PostFooter
           isDeleting={isDeleting}
           isConfirmingDelete={isConfirmingDelete}
+          isPastDue={isPastDue}
           isWorking={isWorking}
           manager={manager}
           onApproveClick={onApproveClick}
@@ -63,6 +65,7 @@ const Post = ({
 Post.commonPropTypes = {
   isConfirmingDelete: PropTypes.bool,
   isDeleting: PropTypes.bool,
+  isPastDue: PropTypes.bool,
   isWorking: PropTypes.bool,
   manager: PropTypes.bool,
   onApproveClick: PropTypes.func,
@@ -93,6 +96,7 @@ Post.propTypes = {
 Post.defaultProps = {
   isConfirmingDelete: false,
   isDeleting: false,
+  isPastDue: false,
   isWorking: false,
   manager: false,
 };
