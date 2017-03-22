@@ -11,6 +11,7 @@ const MultipleImagesPost = ({
   imageUrls,
   isConfirmingDelete,
   isDeleting,
+  isPastDue,
   isWorking,
   links,
   manager,
@@ -47,6 +48,7 @@ const MultipleImagesPost = ({
       draftDetails={draftDetails}
       isConfirmingDelete={isConfirmingDelete}
       isDeleting={isDeleting}
+      isPastDue={isPastDue}
       isWorking={isWorking}
       links={links}
       manager={manager}
