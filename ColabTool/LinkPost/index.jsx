@@ -12,6 +12,7 @@ import Post from '../Shared/Post';
 const LinkPost = ({
   isConfirmingDelete,
   isDeleting,
+  isPastDue,
   isWorking,
   links,
   linkAttachment,
@@ -76,6 +77,7 @@ const LinkPost = ({
     <Post
       isConfirmingDelete={isConfirmingDelete}
       isDeleting={isDeleting}
+      isPastDue={isPastDue}
       isWorking={isWorking}
       links={links}
       linkAttachment={linkAttachment}
