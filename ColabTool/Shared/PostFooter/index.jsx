@@ -3,6 +3,7 @@ import {
   Button,
   Text,
   ClockIcon,
+  WarningIcon,
 } from '@bufferapp/components';
 import style from './style.css';
 
@@ -57,9 +58,20 @@ const renderEdit = ({ onEditClick }) =>
   </span>;
 
 const renderApproval = ({
+  isPastDue,
   onApproveClick,
+  onEditClick,
   manager,
 }) => {
+  if (isPastDue) {
+    return (<span className={style['post-button-last']}>
+      <span className={style['vertical-line']} />
+      <Button onClick={onEditClick} noStyle>
+        <Text size={'small'} color={'blue'}>Reschedule</Text>
+      </Button>
+    </span>);
+  }
+
   if (manager) {
     return (<span className={style['post-button-last']}>
       <span className={style['vertical-line']} />
@@ -71,9 +83,42 @@ const renderApproval = ({
   return null;
 };
 
+const renderIcon = (isPastDue) => {
+  if (isPastDue) {
+    return (
+      <WarningIcon color={'torchRed'} />
+    );
+  }
+  return (
+    <ClockIcon />
+  );
+};
+
+const renderText = ({
+  draftDetails,
+  isPastDue,
+}) => {
+  let text = (
+    <span className={style['post-action']}>
+      <Text size={'small'}>{draftDetails.postAction}</Text>
+    </span>
+  );
+
+  if (isPastDue) {
+    text = (
+      <span className={style['post-action']}>
+        <Text size={'small'} color={'red'}>{draftDetails.postAction}</Text>
+        <Text size={'small'}> - Please reschedule or delete.</Text>
+      </span>
+    );
+  }
+  return text;
+};
+
 const renderControls = ({
   isDeleting,
   isConfirmingDelete,
+  isPastDue,
   isWorking,
   manager,
   onApproveClick,
@@ -104,7 +149,9 @@ const renderControls = ({
         onEditClick,
       })}
       {renderApproval({
+        isPastDue,
         onApproveClick,
+        onEditClick,
         manager,
       })}
     </div>
@@ -116,6 +163,7 @@ const renderControls = ({
 const PostFooter = ({
   isDeleting,
   isConfirmingDelete,
+  isPastDue,
   isWorking,
   manager,
   onApproveClick,
@@ -127,15 +175,14 @@ const PostFooter = ({
 }) =>
   <div className={style['post-details']}>
     <div className={style['post-action-details']}>
-      <ClockIcon />
-      <span className={style['post-action']}>
-        <Text size={'small'}>{draftDetails.postAction}</Text>
-      </span>
+      {renderIcon(isPastDue)}
+      {renderText({ draftDetails, isPastDue })}
     </div>
     <div className={style['post-controls']}>
       {renderControls({
         isDeleting,
         isConfirmingDelete,
+        isPastDue,
         isWorking,
         manager,
         onApproveClick,
@@ -150,6 +197,7 @@ const PostFooter = ({
 PostFooter.propTypes = {
   isDeleting: PropTypes.bool,
   isConfirmingDelete: PropTypes.bool,
+  isPastDue: PropTypes.bool,
   isWorking: PropTypes.bool,
   manager: PropTypes.bool,
   onApproveClick: PropTypes.func,
@@ -170,6 +218,7 @@ PostFooter.propTypes = {
 PostFooter.defaultProps = {
   isDeleting: false,
   isConfirmingDelete: false,
+  isPastDue: false,
   isWorking: false,
 };
 
