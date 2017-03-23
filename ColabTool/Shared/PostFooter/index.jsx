@@ -83,37 +83,16 @@ const renderApproval = ({
   return null;
 };
 
-const renderIcon = (isPastDue) => {
-  if (isPastDue) {
-    return (
-      <WarningIcon color={'torchRed'} />
-    );
-  }
-  return (
-    <ClockIcon />
-  );
-};
+const renderIcon = isPastDue => (isPastDue ? <WarningIcon color={'torchRed'} /> : <ClockIcon />);
 
 const renderText = ({
   draftDetails,
   isPastDue,
-}) => {
-  let text = (
-    <span className={style['post-action']}>
-      <Text size={'small'}>{draftDetails.postAction}</Text>
-    </span>
-  );
-
-  if (isPastDue) {
-    text = (
-      <span className={style['post-action']}>
-        <Text size={'small'} color={'red'}>{draftDetails.postAction}</Text>
-        <Text size={'small'}> - Please reschedule or delete.</Text>
-      </span>
-    );
-  }
-  return text;
-};
+}) =>
+  <span className={style['post-action']}>
+    <Text size={'small'} color={isPastDue ? 'red' : undefined}>{draftDetails.postAction}</Text>
+    {isPastDue ? <Text size={'small'}> - Please reschedule or delete.</Text> : null}
+  </span>;
 
 const renderControls = ({
   isDeleting,
