@@ -106,6 +106,7 @@ storiesOf('PostFooter')
       onDeleteClick={linkTo('PostFooter', 'isConfirmingDelete')}
       onDeleteConfirmClick={linkTo('PostFooter', 'isDeleting')}
       onEditClick={action('edit-click')}
+      onRescheduleClick={action('reschedule-click')}
       draftDetails={draftDetailsPastDue}
     />
   ))
@@ -118,6 +119,7 @@ storiesOf('PostFooter')
       onDeleteClick={linkTo('PostFooter', 'managerIsConfirmingDelete')}
       onDeleteConfirmClick={linkTo('PostFooter', 'managerIsDeleting')}
       onEditClick={action('edit-click')}
+      onRescheduleClick={action('reschedule-click')}
       draftDetails={draftDetailsPastDue}
     />
   ));

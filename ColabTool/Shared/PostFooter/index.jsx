@@ -60,13 +60,13 @@ const renderEdit = ({ onEditClick }) =>
 const renderApproval = ({
   isPastDue,
   onApproveClick,
-  onEditClick,
+  onRescheduleClick,
   manager,
 }) => {
   if (isPastDue) {
     return (<span className={style['post-button-last']}>
       <span className={style['vertical-line']} />
-      <Button onClick={onEditClick} noStyle>
+      <Button onClick={onRescheduleClick} noStyle>
         <Text size={'small'} color={'blue'}>Reschedule</Text>
       </Button>
     </span>);
@@ -105,6 +105,7 @@ const renderControls = ({
   onDeleteClick,
   onEditClick,
   onDeleteConfirmClick,
+  onRescheduleClick,
 }) => {
   if (isDeleting) {
     return (
@@ -130,7 +131,7 @@ const renderControls = ({
       {renderApproval({
         isPastDue,
         onApproveClick,
-        onEditClick,
+        onRescheduleClick,
         manager,
       })}
     </div>
@@ -150,6 +151,7 @@ const PostFooter = ({
   onDeleteClick,
   onDeleteConfirmClick,
   onEditClick,
+  onRescheduleClick,
   draftDetails,
 }) =>
   <div className={style['post-details']}>
@@ -168,6 +170,7 @@ const PostFooter = ({
         onCancelConfirmClick,
         onDeleteClick,
         onEditClick,
+        onRescheduleClick,
         onDeleteConfirmClick,
       })}
     </div>
@@ -184,6 +187,7 @@ PostFooter.propTypes = {
   onDeleteClick: PropTypes.func.isRequired,
   onDeleteConfirmClick: PropTypes.func.isRequired,
   onEditClick: PropTypes.func.isRequired,
+  onRescheduleClick: PropTypes.func,
   draftDetails: PropTypes.shape({
     userName: PropTypes.string,
     avatarUrl: PropTypes.string,

@@ -135,6 +135,7 @@ storiesOf('Post')
       onDeleteClick={linkTo('Post', 'isConfirmingDelete')}
       onDeleteConfirmClick={linkTo('Post', 'isDeleting')}
       onEditClick={action('edit-click')}
+      onRescheduleClick={action('reschedule-click')}
     >
       {children}
     </Post>

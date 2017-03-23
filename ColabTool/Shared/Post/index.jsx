@@ -29,6 +29,7 @@ const Post = ({
   onDeleteClick,
   onDeleteConfirmClick,
   onEditClick,
+  onRescheduleClick,
   draftDetails,
   retweetProfile,
 }) =>
@@ -56,6 +57,7 @@ const Post = ({
           onDeleteClick={onDeleteClick}
           onDeleteConfirmClick={onDeleteConfirmClick}
           onEditClick={onEditClick}
+          onRescheduleClick={onRescheduleClick}
           draftDetails={draftDetails}
         />
       </Card>
@@ -73,6 +75,7 @@ Post.commonPropTypes = {
   onDeleteClick: PropTypes.func.isRequired,
   onDeleteConfirmClick: PropTypes.func.isRequired,
   onEditClick: PropTypes.func.isRequired,
+  onRescheduleClick: PropTypes.func,
   draftDetails: PropTypes.shape({
     userName: PropTypes.string,
     avatarUrl: PropTypes.string,
