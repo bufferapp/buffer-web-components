@@ -18,6 +18,7 @@ const TextPost = ({
   onDeleteClick,
   onDeleteConfirmClick,
   onEditClick,
+  onRescheduleClick,
   draftDetails,
   text,
   retweetProfile,
@@ -48,6 +49,7 @@ const TextPost = ({
       onDeleteClick={onDeleteClick}
       onDeleteConfirmClick={onDeleteConfirmClick}
       onEditClick={onEditClick}
+      onRescheduleClick={onRescheduleClick}
       draftDetails={draftDetails}
       text={text}
       retweetProfile={retweetProfile}

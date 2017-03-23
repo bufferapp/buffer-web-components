@@ -20,6 +20,7 @@ const MultipleImagesPost = ({
   onDeleteClick,
   onDeleteConfirmClick,
   onEditClick,
+  onRescheduleClick,
   retweetProfile,
   text,
 }) => {
@@ -57,6 +58,7 @@ const MultipleImagesPost = ({
       onDeleteClick={onDeleteClick}
       onDeleteConfirmClick={onDeleteConfirmClick}
       onEditClick={onEditClick}
+      onRescheduleClick={onRescheduleClick}
       retweetProfile={retweetProfile}
       text={text}
     >

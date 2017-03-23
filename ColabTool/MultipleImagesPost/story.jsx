@@ -62,6 +62,7 @@ storiesOf('MultipleImagesPost')
       onDeleteClick={action('delete-click')}
       onDeleteConfirmClick={action('delete-confirm-click')}
       onEditClick={action('edit-click')}
+      onRescheduleClick={action('reschedule-click')}
       text={text}
     />
   ));
