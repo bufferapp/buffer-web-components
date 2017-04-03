@@ -24,6 +24,7 @@ const PostButtonPanel = ({
   <div className={style['button-panel']}>
     <Button
       onClick={() => onApproveClick({ manager })}
+      /* istanbul ignore next */
       disabled={isWorking || disabled}
       fillContainer
     >
