@@ -5556,7 +5556,11 @@ exports[`Snapshots PostHeader no userName or Email and just created at time 1`] 
 </span>
 `;
 
+<<<<<<< HEAD
 exports[`Snapshots PostHeader sent via API 1`] = `
+=======
+exports[`Snapshots PostHeader no userName via api 1`] = `
+>>>>>>> master
 <span>
   <div
     className="post-details"
@@ -5565,7 +5569,11 @@ exports[`Snapshots PostHeader sent via API 1`] = `
       className="post-author"
     >
       <img
+<<<<<<< HEAD
         alt="Ash"
+=======
+        alt=""
+>>>>>>> master
         className="circle"
         src="https://buffer-uploads.s3.amazonaws.com/510521020a19000b6a00001e/a476fed03b1de4e06563d6063d7d3ee0.jpg"
         style={
@@ -5586,7 +5594,11 @@ exports[`Snapshots PostHeader sent via API 1`] = `
         <span
           className="text small"
         >
+<<<<<<< HEAD
           Ash created this on March 2nd at 12:45pm (GMT)
+=======
+          ash@buffer.com via api, created March 2nd at 12:45pm (GMT)
+>>>>>>> master
         </span>
       </span>
     </div>
