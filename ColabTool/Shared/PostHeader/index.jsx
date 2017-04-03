@@ -8,13 +8,13 @@ import style from './style.css';
 const getPostDetailString = (draftDetails) => {
   if (draftDetails.userName || draftDetails.email) {
     if (draftDetails.via === 'api') {
-      return `${draftDetails.userName || draftDetails.email} created this on ${draftDetails.createdAt}`;
+      return `${draftDetails.userName || draftDetails.email} created this ${draftDetails.createdAt}`;
     }
 
     return `${draftDetails.userName || draftDetails.email} created this via ${draftDetails.via} ${draftDetails.createdAt}`;
   }
 
-  return `Created via ${draftDetails.via} on ${draftDetails.createdAt}`;
+  return `Created via ${draftDetails.via} ${draftDetails.createdAt}`;
 };
 
 const PostHeader = ({
