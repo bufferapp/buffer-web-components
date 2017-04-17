@@ -6,6 +6,14 @@ exports[`Snapshots ColabTool default 1`] = `
 </div>
 `;
 
+exports[`Snapshots DateTimeForm default 1`] = `
+<span>
+  <div>
+    DateTimeForm
+  </div>
+</span>
+`;
+
 exports[`Snapshots ImagePost Video Tag 1`] = `
 <span>
   <div
