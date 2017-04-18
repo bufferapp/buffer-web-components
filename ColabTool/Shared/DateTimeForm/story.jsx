@@ -22,4 +22,10 @@ storiesOf('DateTimeForm')
     <DateTimeForm
       onSubmit={action('on-submit')}
     />
+  ))
+  .add('DateTimeForm timezone label', () => (
+    <DateTimeForm
+      onSubmit={action('on-submit')}
+      timezoneLabel={'Europe: London'}
+    />
   ));

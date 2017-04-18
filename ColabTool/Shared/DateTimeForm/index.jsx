@@ -2,10 +2,18 @@ import React, { PropTypes } from 'react';
 import { Field, reduxForm } from 'redux-form';
 import InputDate from '@bufferapp/components/InputDate';
 import InputTime from '@bufferapp/components/InputTime';
-import { Button } from '@bufferapp/components';
+import {
+  Button,
+  Text,
+} from '@bufferapp/components';
 import styles from './style.css';
 
-const DateTimeForm = ({ handleSubmit, submitting }) =>
+const renderTimezoneLabel = timezoneLabel =>
+  <div className={styles.timezoneLabel}>
+    <Text>{timezoneLabel}</Text>
+  </div>;
+
+const DateTimeForm = ({ handleSubmit, submitting, timezoneLabel }) =>
   <form>
     <div>
       <Field name={'date'} component={InputDate} />
@@ -21,11 +29,13 @@ const DateTimeForm = ({ handleSubmit, submitting }) =>
           Schedule
       </Button>
     </div>
+    { timezoneLabel ? renderTimezoneLabel(timezoneLabel) : null }
   </form>;
 
 DateTimeForm.propTypes = {
   handleSubmit: PropTypes.func.isRequired,
   submitting: PropTypes.bool.isRequired,
+  timezoneLabel: PropTypes.string,
 };
 
 // TODO: setting default to NOW will make it likely time set will expire
