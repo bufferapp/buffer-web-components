@@ -1,12 +1,11 @@
-import React from 'react';
+import React, { PropTypes } from 'react';
 import { Field, reduxForm } from 'redux-form';
 import InputDate from '@bufferapp/components/InputDate';
 import InputTime from '@bufferapp/components/InputTime';
 import { Button } from '@bufferapp/components';
 import styles from './style.css';
 
-
-const DateTimeForm = () =>
+const DateTimeForm = ({ handleSubmit, submitting }) =>
   <form>
     <div>
       <Field name={'date'} component={InputDate} />
@@ -15,9 +14,19 @@ const DateTimeForm = () =>
       <Field name={'time'} component={InputTime} />
     </div>
     <div className={styles.submitButton}>
-      <Button>Schedule</Button>
+      <Button
+        onClick={handleSubmit}
+        disabled={submitting}
+      >
+          Schedule
+      </Button>
     </div>
   </form>;
+
+DateTimeForm.propTypes = {
+  handleSubmit: PropTypes.func.isRequired,
+  submitting: PropTypes.bool.isRequired,
+};
 
 // TODO: setting default to NOW will make it likely time set will expire
 export default reduxForm({

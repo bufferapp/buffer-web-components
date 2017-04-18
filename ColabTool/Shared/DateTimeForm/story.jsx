@@ -1,5 +1,6 @@
 import React from 'react';
 import {
+  action,
   storiesOf,
 } from '@kadira/storybook';
 import { createStore, combineReducers } from 'redux';
@@ -17,6 +18,8 @@ storiesOf('DateTimeForm')
       {getStory()}
     </Provider>,
   )
-  .add('default', () => (
-    <DateTimeForm />
+  .add('DateTimeForm', () => ( // names with DateTimeForm are ignored for now
+    <DateTimeForm
+      onSubmit={action('on-submit')}
+    />
   ));
