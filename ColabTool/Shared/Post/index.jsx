@@ -7,14 +7,24 @@ import PostFooter from '../PostFooter';
 import PostHeader from '../PostHeader';
 import RetweetPanel from '../RetweetPanel';
 
-const renderRetweetPanel = (retweetProfile) => {
+const renderRetweet = (children, retweetProfile) => {
   if (retweetProfile) {
     return (
-      <div className={style['retweet-profile-wrapper']}>
-        <RetweetPanel {...retweetProfile} />
+      <div className={style['post-content']}>
+        <Card>
+          <div className={style['retweet-profile-wrapper']}>
+            <RetweetPanel {...retweetProfile} />
+          </div>
+          { children }
+        </Card>
       </div>
     );
   }
+  return (
+    <div className={style['post-content']}>
+      { children }
+    </div>
+  );
 };
 
 const Post = ({
@@ -42,10 +52,7 @@ const Post = ({
         <PostHeader
           draftDetails={draftDetails}
         />
-        <div className={style['post-content']}>
-          {renderRetweetPanel(retweetProfile)}
-          {children}
-        </div>
+        {renderRetweet(children, retweetProfile)}
         <PostFooter
           isDeleting={isDeleting}
           isConfirmingDelete={isConfirmingDelete}
@@ -77,17 +84,18 @@ Post.commonPropTypes = {
   onEditClick: PropTypes.func.isRequired,
   onRescheduleClick: PropTypes.func,
   draftDetails: PropTypes.shape({
-    userName: PropTypes.string,
     avatarUrl: PropTypes.string,
-    email: PropTypes.string,
     createdAt: PropTypes.string,
-    via: PropTypes.string,
+    email: PropTypes.string,
+    isRetweet: PropTypes.bool,
     postAction: PropTypes.string,
+    userName: PropTypes.string,
+    via: PropTypes.string,
   }).isRequired,
   retweetProfile: PropTypes.shape({
-    name: PropTypes.string,
-    handle: PropTypes.string,
     avatarUrl: PropTypes.string,
+    handle: PropTypes.string,
+    name: PropTypes.string,
   }),
 };
 
