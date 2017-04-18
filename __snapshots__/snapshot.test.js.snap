@@ -466,8 +466,8 @@ exports[`Snapshots DateTimeForm default 1`] = `
                 <div
                   aria-disabled="false"
                   aria-label="Tue Apr 18 2017"
-                  aria-selected="false"
-                  className="DayPicker-Day DayPicker-Day--today"
+                  aria-selected="true"
+                  className="DayPicker-Day DayPicker-Day--selected DayPicker-Day--today"
                   onClick={[Function]}
                   onFocus={undefined}
                   onKeyDown={[Function]}
@@ -737,7 +737,7 @@ exports[`Snapshots DateTimeForm default 1`] = `
         <select
           className="select-with-margin"
           onChange={[Function]}
-          value={0}
+          value={14}
         >
           <option
             value={1}
@@ -803,7 +803,7 @@ exports[`Snapshots DateTimeForm default 1`] = `
         <select
           className="select-with-margin"
           onChange={[Function]}
-          value={0}
+          value={12}
         >
           <option
             value={0}
@@ -1108,7 +1108,7 @@ exports[`Snapshots DateTimeForm default 1`] = `
         </select>
         <select
           onChange={[Function]}
-          value="am"
+          value="pm"
         >
           <option
             value="am"

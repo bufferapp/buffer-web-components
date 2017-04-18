@@ -68,6 +68,7 @@
     "react-dom": "15.5.4",
     "react-redux": "5.0.4",
     "react-test-renderer": "15.4.2",
+    "redux": "3.6.0",
     "storybook-addon-a11y": "0.0.4",
     "storyshots": "3.2.2",
     "style-loader": "0.16.1"

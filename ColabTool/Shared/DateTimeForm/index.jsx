@@ -19,6 +19,14 @@ const DateTimeForm = () =>
     </div>
   </form>;
 
+// TODO: setting default to NOW will make it likely time set will expire
 export default reduxForm({
   form: 'date-time',
+  initialValues: {
+    date: new Date(),
+    time: {
+      hours: (new Date()).getHours(),
+      minutes: (new Date()).getMinutes(),
+    },
+  },
 })(DateTimeForm);
