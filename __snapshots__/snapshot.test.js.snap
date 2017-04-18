@@ -1123,6 +1123,17 @@ exports[`Snapshots DateTimeForm default 1`] = `
         </select>
       </div>
     </div>
+    <div
+      className="submitButton"
+    >
+      <button
+        className="button"
+        disabled={undefined}
+        onClick={undefined}
+      >
+        Schedule
+      </button>
+    </div>
   </form>
 </span>
 `;
