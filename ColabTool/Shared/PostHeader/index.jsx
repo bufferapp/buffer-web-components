@@ -6,12 +6,20 @@ import {
 import style from './style.css';
 
 const getPostDetailString = (draftDetails) => {
-  if (draftDetails.userName || draftDetails.email) {
-    if (draftDetails.via === 'api') {
-      return `${draftDetails.userName || draftDetails.email} created this ${draftDetails.createdAt}`;
+  const hasIdInfo = draftDetails.userName || draftDetails.email;
+
+  if (hasIdInfo) {
+    if (draftDetails.isRetweet) {
+      return `${hasIdInfo} created this retweet ${draftDetails.createdAt}`;
+    } else if (draftDetails.via === 'api' || draftDetails.via === 'web') {
+      return `${hasIdInfo} created this ${draftDetails.createdAt}`;
     }
 
-    return `${draftDetails.userName || draftDetails.email} created this via ${draftDetails.via} ${draftDetails.createdAt}`;
+    return `${hasIdInfo} created this via ${draftDetails.via} ${draftDetails.createdAt}`;
+  } else if (draftDetails.isRetweet) {
+    return `Created this retweet ${draftDetails.createdAt}`;
+  } else if (draftDetails.via === 'api' || draftDetails.via === 'web') {
+    return `Created this ${draftDetails.createdAt}`;
   }
 
   return `Created via ${draftDetails.via} ${draftDetails.createdAt}`;
@@ -36,12 +44,13 @@ const PostHeader = ({
 
 PostHeader.propTypes = {
   draftDetails: PropTypes.shape({
-    userName: PropTypes.string,
     avatarUrl: PropTypes.string,
-    email: PropTypes.string,
     createdAt: PropTypes.string,
-    via: PropTypes.string,
+    email: PropTypes.string,
+    isRetweet: PropTypes.bool,
     postAction: PropTypes.string,
+    userName: PropTypes.string,
+    via: PropTypes.string,
   }).isRequired,
 };
 

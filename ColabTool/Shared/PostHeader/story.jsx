@@ -37,7 +37,7 @@ const noUserNameViaApiDraftDetails = {
   avatarUrl: 'https://buffer-uploads.s3.amazonaws.com/510521020a19000b6a00001e/a476fed03b1de4e06563d6063d7d3ee0.jpg',
   email: 'ash@buffer.com',
   via: 'api',
-  createdAt: 'March 2nd at 12:45pm (GMT)',
+  createdAt: 'on March 2nd at 12:45pm (GMT)',
   postAction: 'This post is scheduled for 9:42pm (GMT)',
 };
 
@@ -75,6 +75,27 @@ const viaApiDraftDetails = {
   via: 'api',
   createdAt: 'on March 2nd at 12:45pm (GMT)',
   postAction: 'This post is scheduled for 9:42pm (GMT)',
+};
+
+const isRetweetDraftDetails = {
+  userName: 'Ash',
+  avatarUrl: 'https://buffer-uploads.s3.amazonaws.com/510521020a19000b6a00001e/a476fed03b1de4e06563d6063d7d3ee0.jpg',
+  email: 'ash@buffer.com',
+  via: 'web',
+  createdAt: 'on March 2nd at 12:45pm (GMT)',
+  postAction: 'This post is scheduled for 9:42pm (GMT)',
+  isRetweet: true,
+};
+
+const isRetweetViaApiDraftDetails = {
+  ...isRetweetDraftDetails,
+  via: 'api',
+};
+
+const noUsernameOrEmailIsRetweetDraftDetails = {
+  ...isRetweetDraftDetails,
+  userName: '',
+  email: '',
 };
 
 storiesOf('PostHeader')
@@ -117,5 +138,20 @@ storiesOf('PostHeader')
   .add('sent via API', () => (
     <PostHeader
       draftDetails={viaApiDraftDetails}
+    />
+  ))
+  .add('is a retweet', () => (
+    <PostHeader
+      draftDetails={isRetweetDraftDetails}
+    />
+  ))
+  .add('is sent via API and a retweet', () => (
+    <PostHeader
+      draftDetails={isRetweetViaApiDraftDetails}
+    />
+  ))
+  .add('no userName or Email and a retweet', () => (
+    <PostHeader
+      draftDetails={noUsernameOrEmailIsRetweetDraftDetails}
     />
   ));
