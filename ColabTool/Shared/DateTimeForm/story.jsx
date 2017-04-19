@@ -16,7 +16,7 @@ const initialValues = {
     year: 2015,
   },
   time: {
-    hours: 9,
+    hours: 10,
     minutes: 20,
   },
 };
