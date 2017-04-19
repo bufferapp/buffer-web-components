@@ -57,7 +57,6 @@ DateTimeForm.propTypes = {
   }),
 };
 
-// TODO: setting default to NOW will make it likely time set will expire
 export default reduxForm({
   form: 'date-time',
 })(DateTimeForm);
