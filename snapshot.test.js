@@ -3,5 +3,4 @@ import initStoryshots from 'storyshots';
 
 initStoryshots({
   suit: 'Snapshots',
-  storyRegex: /^((?!DateTimeForm).)*$/,
 });
