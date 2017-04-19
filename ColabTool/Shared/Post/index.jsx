@@ -1,25 +1,41 @@
 import React, { PropTypes } from 'react';
 import {
   Card,
+  LinkifiedText,
 } from '@bufferapp/components';
 import style from './style.css';
 import PostFooter from '../PostFooter';
 import PostHeader from '../PostHeader';
 import RetweetPanel from '../RetweetPanel';
 
-const renderRetweet = (children, retweetProfile) => {
+const renderRetweetComment = (comment, links) => (
+  <LinkifiedText
+    links={links}
+    newTab
+    size={'mini'}
+    unstyled
+  >
+    { comment }
+  </LinkifiedText>
+);
+
+const renderRetweet = (children, retweetComment, retweetProfile) => {
   if (retweetProfile) {
-    return (
-      <div className={style['post-content']}>
-        <Card>
-          <div className={style['retweet-profile-wrapper']}>
-            <RetweetPanel {...retweetProfile} />
-          </div>
-          { children }
-        </Card>
-      </div>
-    );
+    if (retweetComment) {
+      return (
+        <div className={style['post-content']}>
+          { retweetComment ? renderRetweetComment(retweetComment) : '' }
+          <Card>
+            <div className={style['retweet-profile-wrapper']}>
+              <RetweetPanel {...retweetProfile} />
+            </div>
+            { children }
+          </Card>
+        </div>
+      );
+    }
   }
+
   return (
     <div className={style['post-content']}>
       { children }
