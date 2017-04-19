@@ -6,7 +6,7 @@ exports[`Snapshots ColabTool default 1`] = `
 </div>
 `;
 
-exports[`Snapshots DateTimeForm DateTimeForm 1`] = `
+exports[`Snapshots DateTimeForm default 1`] = `
 <span>
   <form>
     <div>
@@ -1156,7 +1156,7 @@ exports[`Snapshots DateTimeForm DateTimeForm 1`] = `
 </span>
 `;
 
-exports[`Snapshots DateTimeForm DateTimeForm dates disabled 1`] = `
+exports[`Snapshots DateTimeForm with some dates disabled 1`] = `
 <span>
   <form>
     <div>
@@ -2306,7 +2306,7 @@ exports[`Snapshots DateTimeForm DateTimeForm dates disabled 1`] = `
 </span>
 `;
 
-exports[`Snapshots DateTimeForm DateTimeForm timezone label 1`] = `
+exports[`Snapshots DateTimeForm with timezone label 1`] = `
 <span>
   <form>
     <div>

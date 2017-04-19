@@ -41,14 +41,14 @@ storiesOf('DateTimeForm')
       {getStory()}
     </Provider>,
   )
-  .add('DateTimeForm', () => ( // names with DateTimeForm are ignored for now
+  .add('default', () => (
     <DateTimeForm
       onSubmit={action('on-submit')}
       initialMonthYear={initialMonthYear}
       initialValues={initialValues}
     />
   ))
-  .add('DateTimeForm timezone label', () => (
+  .add('with timezone label', () => (
     <DateTimeForm
       initialMonthYear={initialMonthYear}
       initialValues={initialValues}
@@ -56,7 +56,7 @@ storiesOf('DateTimeForm')
       timezoneLabel={'Europe: London'}
     />
   ))
-  .add('DateTimeForm dates disabled', () => (
+  .add('with some dates disabled', () => (
     <DateTimeForm
       onSubmit={action('on-submit')}
       initialMonthYear={initialMonthYear}
