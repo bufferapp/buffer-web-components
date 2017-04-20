@@ -29,7 +29,14 @@ const retweetProfile = {
   name: 'Joel Gascoigne',
 };
 
-const retweetComment = 'This is a comment';
+const links = [{
+  rawString: 'http://buff.ly/1LTbUqv',
+  displayString: 'http://buff.ly/1LTbUqv',
+  url: 'https://austinstartups.com/what-is-a-product-designer-who-cares-eb38fc7afa7b#.i3r34a75x',
+  indices: [74, 96],
+}];
+
+const retweetComment = 'What is a Product Designer? An awesome story by @jgadapee over on Medium! http://buff.ly/1LTbUqv';
 
 const children = (
   <Text size={'mini'}>
@@ -145,6 +152,7 @@ storiesOf('Post')
     <Post
       hasPermission
       draftDetails={isARetweetDraftDetails}
+      links={links}
       onMouseEnter={action('mouse-enter')}
       onMouseLeave={action('mous-leave')}
       onApproveClick={action('approve-click')}

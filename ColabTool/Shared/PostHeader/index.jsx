@@ -6,16 +6,16 @@ import {
 import style from './style.css';
 
 const getPostDetailString = (draftDetails) => {
-  const hasIdInfo = draftDetails.userName || draftDetails.email;
+  const idInfo = draftDetails.userName || draftDetails.email;
 
-  if (hasIdInfo) {
+  if (idInfo) {
     if (draftDetails.isRetweet) {
-      return `${hasIdInfo} created this retweet ${draftDetails.createdAt}`;
+      return `${idInfo} created this retweet ${draftDetails.createdAt}`;
     } else if (draftDetails.via === 'api' || draftDetails.via === 'web') {
-      return `${hasIdInfo} created this ${draftDetails.createdAt}`;
+      return `${idInfo} created this ${draftDetails.createdAt}`;
     }
 
-    return `${hasIdInfo} created this via ${draftDetails.via} ${draftDetails.createdAt}`;
+    return `${idInfo} created this via ${draftDetails.via} ${draftDetails.createdAt}`;
   } else if (draftDetails.isRetweet) {
     return `Created this retweet ${draftDetails.createdAt}`;
   } else if (draftDetails.via === 'api' || draftDetails.via === 'web') {
