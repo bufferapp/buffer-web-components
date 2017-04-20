@@ -8,7 +8,7 @@ import PostFooter from '../PostFooter';
 import PostHeader from '../PostHeader';
 import RetweetPanel from '../RetweetPanel';
 
-const renderRetweetComment = (comment, links) => (
+const renderRetweetComment = ({comment, links}) => (
   <LinkifiedText
     links={links}
     newTab
@@ -52,6 +52,7 @@ const Post = ({
   isDeleting,
   isPastDue,
   isWorking,
+  links,
   manager,
   onApproveClick,
   onCancelConfirmClick,
@@ -71,7 +72,7 @@ const Post = ({
         <PostHeader
           draftDetails={draftDetails}
         />
-        {renderRetweet(children, retweetProfile)}
+        {renderContent({children, links, retweetProfile, retweetProfile})}
         <PostFooter
           isDeleting={isDeleting}
           isConfirmingDelete={isConfirmingDelete}
@@ -95,6 +96,14 @@ Post.commonPropTypes = {
   isDeleting: PropTypes.bool,
   isPastDue: PropTypes.bool,
   isWorking: PropTypes.bool,
+  links: PropTypes.arrayOf(
+    PropTypes.shape({
+      rawString: PropTypes.string,
+      displayString: PropTypes.string,
+      expandedUrl: PropTypes.string,
+      indices: PropTypes.arrayOf(React.PropTypes.number),
+    }),
+  ),
   manager: PropTypes.bool,
   onApproveClick: PropTypes.func,
   onCancelConfirmClick: PropTypes.func.isRequired,
