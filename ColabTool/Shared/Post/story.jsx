@@ -29,6 +29,8 @@ const retweetProfile = {
   name: 'Joel Gascoigne',
 };
 
+const retweetComment = 'This is a comment';
+
 const children = (
   <Text size={'mini'}>
     {'I am a text-only test post.'}
@@ -135,6 +137,23 @@ storiesOf('Post')
       onDeleteConfirmClick={action('delete-confirm-click')}
       onEditClick={action('edit-click')}
       retweetProfile={retweetProfile}
+    >
+      {children}
+    </Post>
+  ))
+  .add('retweet with comment', () => (
+    <Post
+      hasPermission
+      draftDetails={isARetweetDraftDetails}
+      onMouseEnter={action('mouse-enter')}
+      onMouseLeave={action('mous-leave')}
+      onApproveClick={action('approve-click')}
+      onCancelConfirmClick={action('cancel-confirm-click')}
+      onDeleteClick={action('delete-click')}
+      onDeleteConfirmClick={action('delete-confirm-click')}
+      onEditClick={action('edit-click')}
+      retweetProfile={retweetProfile}
+      retweetComment={retweetComment}
     >
       {children}
     </Post>

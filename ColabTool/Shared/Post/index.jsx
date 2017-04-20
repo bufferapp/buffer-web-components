@@ -8,14 +8,14 @@ import PostFooter from '../PostFooter';
 import PostHeader from '../PostHeader';
 import RetweetPanel from '../RetweetPanel';
 
-const renderRetweetComment = ({comment, links}) => (
+const renderRetweetComment = ({retweetComment, links}) => (
   <LinkifiedText
     links={links}
     newTab
     size={'mini'}
     unstyled
   >
-    { comment }
+    { retweetComment }
   </LinkifiedText>
 );
 
@@ -62,6 +62,7 @@ const Post = ({
   onEditClick,
   onRescheduleClick,
   draftDetails,
+  retweetComment,
   retweetProfile,
 }) =>
   <div className={style['post-container']}>
@@ -73,7 +74,7 @@ const Post = ({
         <PostHeader
           draftDetails={draftDetails}
         />
-        {renderContent({children, links, retweetProfile, retweetProfile})}
+        {renderContent({children, links, retweetProfile, retweetComment})}
         <PostFooter
           hasPermission={hasPermission}
           isDeleting={isDeleting}
@@ -128,6 +129,7 @@ Post.commonPropTypes = {
     handle: PropTypes.string,
     name: PropTypes.string,
   }),
+  retweetComment: PropTypes.string,
 };
 
 Post.propTypes = {
