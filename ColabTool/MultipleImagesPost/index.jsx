@@ -8,6 +8,7 @@ import Post from '../Shared/Post';
 
 const MultipleImagesPost = ({
   draftDetails,
+  hasPermission,
   imageUrls,
   isConfirmingDelete,
   isDeleting,
@@ -30,6 +31,8 @@ const MultipleImagesPost = ({
         <LinkifiedText
           links={links}
           size={'mini'}
+          newTab
+          unstyled
         >
           {text}
         </LinkifiedText>
@@ -48,6 +51,7 @@ const MultipleImagesPost = ({
   return (
     <Post
       draftDetails={draftDetails}
+      hasPermission={hasPermission}
       isConfirmingDelete={isConfirmingDelete}
       isDeleting={isDeleting}
       isPastDue={isPastDue}

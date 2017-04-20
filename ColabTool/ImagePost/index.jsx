@@ -13,6 +13,7 @@ const renderTag = (type) => {
 };
 
 const ImagePost = ({
+  hasPermission,
   isConfirmingDelete,
   isDeleting,
   isPastDue,
@@ -37,6 +38,8 @@ const ImagePost = ({
         <LinkifiedText
           links={links}
           size={'mini'}
+          newTab
+          unstyled
         >
           {text}
         </LinkifiedText>
@@ -58,6 +61,7 @@ const ImagePost = ({
 
   return (
     <Post
+      hasPermission={hasPermission}
       isConfirmingDelete={isConfirmingDelete}
       isDeleting={isDeleting}
       isPastDue={isPastDue}

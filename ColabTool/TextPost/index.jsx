@@ -6,6 +6,7 @@ import style from './style.css';
 import Post from '../Shared/Post';
 
 const TextPost = ({
+  hasPermission,
   isConfirmingDelete,
   isDeleting,
   isPastDue,
@@ -29,6 +30,8 @@ const TextPost = ({
         <LinkifiedText
           links={links}
           size={'mini'}
+          newTab
+          unstyled
         >
           {text}
         </LinkifiedText>
@@ -38,6 +41,7 @@ const TextPost = ({
 
   return (
     <Post
+      hasPermission={hasPermission}
       isConfirmingDelete={isConfirmingDelete}
       isDeleting={isDeleting}
       isPastDue={isPastDue}

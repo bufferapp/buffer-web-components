@@ -48,6 +48,7 @@ const renderContent = ({
 
 const Post = ({
   children,
+  hasPermission,
   isConfirmingDelete,
   isDeleting,
   isPastDue,
@@ -74,6 +75,7 @@ const Post = ({
         />
         {renderContent({children, links, retweetProfile, retweetProfile})}
         <PostFooter
+          hasPermission={hasPermission}
           isDeleting={isDeleting}
           isConfirmingDelete={isConfirmingDelete}
           isPastDue={isPastDue}
@@ -92,6 +94,7 @@ const Post = ({
   </div>;
 
 Post.commonPropTypes = {
+  hasPermission: PropTypes.bool.isRequired,
   isConfirmingDelete: PropTypes.bool,
   isDeleting: PropTypes.bool,
   isPastDue: PropTypes.bool,
