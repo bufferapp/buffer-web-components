@@ -7,22 +7,15 @@ import style from './style.css';
 
 const getPostDetailString = (draftDetails) => {
   const idInfo = draftDetails.userName || draftDetails.email;
+  const retweetString = draftDetails.isRetweet ? ' retweet' : '';
+  const isViaApi = draftDetails.via === 'api' || draftDetails.via === 'web';
+  const viaString = isViaApi ? ' ' : ` via ${draftDetails.via}`;
 
   if (idInfo) {
-    if (draftDetails.isRetweet) {
-      return `${idInfo} created this retweet ${draftDetails.createdAt}`;
-    } else if (draftDetails.via === 'api' || draftDetails.via === 'web') {
-      return `${idInfo} created this ${draftDetails.createdAt}`;
-    }
-
-    return `${idInfo} created this via ${draftDetails.via} ${draftDetails.createdAt}`;
-  } else if (draftDetails.isRetweet) {
-    return `Created this retweet ${draftDetails.createdAt}`;
-  } else if (draftDetails.via === 'api' || draftDetails.via === 'web') {
-    return `Created this ${draftDetails.createdAt}`;
+    return `${idInfo} created this${retweetString} ${viaString} ${draftDetails.createdAt}`;
   }
 
-  return `Created via ${draftDetails.via} ${draftDetails.createdAt}`;
+  return `Created this${retweetString}${viaString} ${draftDetails.createdAt}`;
 };
 
 const PostHeader = ({
