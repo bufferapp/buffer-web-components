@@ -19,21 +19,24 @@ const renderRetweetComment = (comment, links) => (
   </LinkifiedText>
 );
 
-const renderRetweet = (children, retweetComment, retweetProfile) => {
+const renderContent = ({
+  children,
+  links,
+  retweetComment,
+  retweetProfile,
+}) => {
   if (retweetProfile) {
-    if (retweetComment) {
-      return (
-        <div className={style['post-content']}>
-          { retweetComment ? renderRetweetComment(retweetComment) : '' }
-          <Card>
-            <div className={style['retweet-profile-wrapper']}>
-              <RetweetPanel {...retweetProfile} />
-            </div>
-            { children }
-          </Card>
-        </div>
-      );
-    }
+    return (
+      <div className={style['post-content']}>
+        { retweetComment ? renderRetweetComment({retweetComment, links}) : '' }
+        <Card>
+          <div className={style['retweet-profile-wrapper']}>
+            <RetweetPanel {...retweetProfile} />
+          </div>
+          { children }
+        </Card>
+      </div>
+    );
   }
 
   return (
