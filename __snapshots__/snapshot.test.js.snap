@@ -9506,18 +9506,22 @@ exports[`Snapshots Post retweet with comment 1`] = `
         <div
           className="post-content"
         >
-          <span
-            className="text mini"
+          <div
+            className="comment"
           >
-            What is a Product Designer? An awesome story by @jgadapee over on Medium! 
-            <a
-              className="link unstyled"
-              href="https://austinstartups.com/what-is-a-product-designer-who-cares-eb38fc7afa7b#.i3r34a75x"
-              target="_blank"
+            <span
+              className="text mini"
             >
-              http://buff.ly/1LTbUqv
-            </a>
-          </span>
+              What is a Product Designer? An awesome story by @jgadapee over on Medium! 
+              <a
+                className="link unstyled"
+                href="https://austinstartups.com/what-is-a-product-designer-who-cares-eb38fc7afa7b#.i3r34a75x"
+                target="_blank"
+              >
+                http://buff.ly/1LTbUqv
+              </a>
+            </span>
+          </div>
           <div
             className="card"
             onMouseEnter={undefined}
