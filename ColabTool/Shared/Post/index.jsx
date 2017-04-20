@@ -9,14 +9,16 @@ import PostHeader from '../PostHeader';
 import RetweetPanel from '../RetweetPanel';
 
 const renderRetweetComment = ({retweetComment, links}) => (
-  <LinkifiedText
-    links={links}
-    newTab
-    size={'mini'}
-    unstyled
-  >
-    { retweetComment }
-  </LinkifiedText>
+  <div className={style.comment}>
+    <LinkifiedText
+      links={links}
+      newTab
+      size={'mini'}
+      unstyled
+    >
+      { retweetComment }
+    </LinkifiedText>
+  </div>
 );
 
 const renderContent = ({
