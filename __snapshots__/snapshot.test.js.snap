@@ -4573,7 +4573,7 @@ exports[`Snapshots ImagePost retweet 1`] = `
         >
           
           <div
-            className="card"
+            className="card reduced-padding offWhite"
             onMouseEnter={undefined}
             onMouseLeave={undefined}
           >
@@ -9315,7 +9315,7 @@ exports[`Snapshots Post retweet 1`] = `
         >
           
           <div
-            className="card"
+            className="card reduced-padding offWhite"
             onMouseEnter={undefined}
             onMouseLeave={undefined}
           >
@@ -9523,7 +9523,7 @@ exports[`Snapshots Post retweet with comment 1`] = `
             </span>
           </div>
           <div
-            className="card"
+            className="card reduced-padding offWhite"
             onMouseEnter={undefined}
             onMouseLeave={undefined}
           >
@@ -12042,7 +12042,7 @@ exports[`Snapshots TextPost retweet 1`] = `
         >
           
           <div
-            className="card"
+            className="card reduced-padding offWhite"
             onMouseEnter={undefined}
             onMouseLeave={undefined}
           >
@@ -12265,7 +12265,7 @@ exports[`Snapshots TextPost retweet with comment 1`] = `
             </span>
           </div>
           <div
-            className="card"
+            className="card reduced-padding offWhite"
             onMouseEnter={undefined}
             onMouseLeave={undefined}
           >
