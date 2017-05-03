@@ -13485,6 +13485,14 @@ exports[`Snapshots PostHeader sent via API 1`] = `
 </span>
 `;
 
+exports[`Snapshots PostList default 1`] = `
+<span>
+  <div>
+    PostList
+  </div>
+</span>
+`;
+
 exports[`Snapshots RetweetPanel default 1`] = `
 <span>
   <div
