@@ -13487,9 +13487,316 @@ exports[`Snapshots PostHeader sent via API 1`] = `
 
 exports[`Snapshots PostList default 1`] = `
 <span>
-  <div>
-    [{"_id":"590a365d749c2018007b23c6","clicks_caveat":false,"client_id":"502132573733aae506000001","created_at":1493841501,"draft":true,"id":"590a365d749c2018007b23c6","is_video_processing":false,"library_update_id":"","perm_approvable":false,"perm_editable":true,"pinned":false,"profile_id":"59077f1a58e97301008b4585","profile_service":"twitter","retweeted_tweet_id":"","scheduled_at":1493855880,"shared_now":false,"status":"draft","text":"New thing","text_formatted":"New thing","text_md5":"24016a0a937a32db236f63c0e165a6a1","type":"text","updated_at":1493841501,"user":{"email":"herminiakirlinphd@gmail.com","name":"Herminia Kirlin PhD","gravatar":"http: //secure.gravatar.com\`/avatar/cde7e88ad2321f54ef63a5b5132443b0?s=40&d=mm","avatar":"http: //secure.gravatar.com/avatar/cde7e88ad2321f54ef63a5b5132443b0?s=80&d=mm"},"user_id":"59077f1a58e97301008b4583","via":"api","client":false},{"_id":"590a3693749c200e007b23c7","clicks_caveat":false,"client_id":"502132573733aae506000001","created_at":1493841555,"draft":true,"id":"590a3693749c200e007b23c7","is_video_processing":false,"library_update_id":"","perm_approvable":false,"perm_editable":true,"pinned":false,"profile_id":"59077f1a58e97301008b4585","profile_service":"twitter","retweeted_tweet_id":"","scheduled_at":1493855940,"shared_now":false,"status":"draft","text":"Another thing, that is also new","text_formatted":"Another thing, that is also new","text_md5":"1fb60fd0d751f99d64b47b5ed336d229","type":"text","updated_at":1493841555,"user":{"email":"herminiakirlinphd@gmail.com","name":"Herminia Kirlin PhD","gravatar":"http: //secure.gravatar.com/avatar/cde7e88ad2321f54ef63a5b5132443b0?s=40&d=mm","avatar":"http: //secure.gravatar.com/avatar/cde7e88ad2321f54ef63a5b5132443b0?s=80&d=mm"},"user_id":"59077f1a58e97301008b4583","via":"api","client":false}]
-  </div>
+  <ul
+    className="ul"
+  >
+    <li
+      className="li"
+    >
+      <div
+        className="post-container"
+      >
+        <div
+          className="post"
+        >
+          <div
+            className="card no-padding"
+            onMouseEnter={undefined}
+            onMouseLeave={undefined}
+          >
+            <div
+              className="post-details"
+            >
+              <div
+                className="post-author"
+              >
+                <img
+                  alt="Herminia Kirlin PhD"
+                  className="circle"
+                  src="http://secure.gravatar.com/avatar/cde7e88ad2321f54ef63a5b5132443b0?s=80&d=mm"
+                  style={
+                    Object {
+                      "height": undefined,
+                      "maxHeight": undefined,
+                      "maxWidth": undefined,
+                      "minHeight": undefined,
+                      "minWidth": undefined,
+                      "objectFit": undefined,
+                      "width": "1.25rem",
+                    }
+                  }
+                />
+                <span
+                  className="post-info"
+                >
+                  <span
+                    className="text small"
+                  >
+                    Herminia Kirlin PhD created this undefined
+                  </span>
+                </span>
+              </div>
+            </div>
+            <div
+              className="post-content"
+            >
+              <div
+                className="post-content"
+              >
+                <span
+                  className="post-content-text"
+                >
+                  <span
+                    className="text mini"
+                  >
+                    New thing
+                  </span>
+                </span>
+              </div>
+            </div>
+            <div
+              className="post-details"
+            >
+              <div
+                className="post-action-details"
+              >
+                <svg
+                  className="icon shuttleGray"
+                  height="100%"
+                  version="1.1"
+                  viewBox="0 0 16 16"
+                  width="100%"
+                  xmlns="http://www.w3.org/2000/svg"
+                  xmlnsXlink="http://www.w3.org/1999/xlink"
+                >
+                  <g
+                    className="shuttleGray"
+                  >
+                    <path
+                      d="M8,16 C3.581722,16 0,12.418278 0,8 C0,3.581722 3.581722,0 8,0 C12.418278,0 16,3.581722 16,8 C16,12.418278 12.418278,16 8,16 Z M8,14 C11.3137085,14 14,11.3137085 14,8 C14,4.6862915 11.3137085,2 8,2 C4.6862915,2 2,4.6862915 2,8 C2,11.3137085 4.6862915,14 8,14 Z"
+                    />
+                    <rect
+                      height="6"
+                      rx="1"
+                      width="2"
+                      x="7"
+                      y="3"
+                    />
+                    <rect
+                      height="6"
+                      rx="1"
+                      transform="translate(9.418427, 9.578427) rotate(-225.000000) translate(-9.418427, -9.578427) "
+                      width="2"
+                      x="8.41842728"
+                      y="6.57842712"
+                    />
+                  </g>
+                </svg>
+                <span
+                  className="post-action"
+                >
+                  <span
+                    className="text small"
+                  />
+                </span>
+              </div>
+              <div
+                className="post-controls"
+              >
+                <div>
+                  <span>
+                    <span
+                      className="post-button"
+                    >
+                      <button
+                        className="no-style"
+                        disabled={undefined}
+                        onClick={undefined}
+                      >
+                        <span
+                          className="text small"
+                        >
+                          Delete
+                        </span>
+                      </button>
+                    </span>
+                  </span>
+                  <span
+                    className="post-button-last"
+                  >
+                    <button
+                      className="no-style"
+                      disabled={undefined}
+                      onClick={undefined}
+                    >
+                      <span
+                        className="text small"
+                      >
+                        Edit
+                      </span>
+                    </button>
+                  </span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </li>
+    <li
+      className="li"
+    >
+      <div
+        className="post-container"
+      >
+        <div
+          className="post"
+        >
+          <div
+            className="card no-padding"
+            onMouseEnter={undefined}
+            onMouseLeave={undefined}
+          >
+            <div
+              className="post-details"
+            >
+              <div
+                className="post-author"
+              >
+                <img
+                  alt="Herminia Kirlin PhD"
+                  className="circle"
+                  src="http://secure.gravatar.com/avatar/cde7e88ad2321f54ef63a5b5132443b0?s=80&d=mm"
+                  style={
+                    Object {
+                      "height": undefined,
+                      "maxHeight": undefined,
+                      "maxWidth": undefined,
+                      "minHeight": undefined,
+                      "minWidth": undefined,
+                      "objectFit": undefined,
+                      "width": "1.25rem",
+                    }
+                  }
+                />
+                <span
+                  className="post-info"
+                >
+                  <span
+                    className="text small"
+                  >
+                    Herminia Kirlin PhD created this undefined
+                  </span>
+                </span>
+              </div>
+            </div>
+            <div
+              className="post-content"
+            >
+              <div
+                className="post-content"
+              >
+                <span
+                  className="post-content-text"
+                >
+                  <span
+                    className="text mini"
+                  >
+                    Another thing, that is also new
+                  </span>
+                </span>
+              </div>
+            </div>
+            <div
+              className="post-details"
+            >
+              <div
+                className="post-action-details"
+              >
+                <svg
+                  className="icon shuttleGray"
+                  height="100%"
+                  version="1.1"
+                  viewBox="0 0 16 16"
+                  width="100%"
+                  xmlns="http://www.w3.org/2000/svg"
+                  xmlnsXlink="http://www.w3.org/1999/xlink"
+                >
+                  <g
+                    className="shuttleGray"
+                  >
+                    <path
+                      d="M8,16 C3.581722,16 0,12.418278 0,8 C0,3.581722 3.581722,0 8,0 C12.418278,0 16,3.581722 16,8 C16,12.418278 12.418278,16 8,16 Z M8,14 C11.3137085,14 14,11.3137085 14,8 C14,4.6862915 11.3137085,2 8,2 C4.6862915,2 2,4.6862915 2,8 C2,11.3137085 4.6862915,14 8,14 Z"
+                    />
+                    <rect
+                      height="6"
+                      rx="1"
+                      width="2"
+                      x="7"
+                      y="3"
+                    />
+                    <rect
+                      height="6"
+                      rx="1"
+                      transform="translate(9.418427, 9.578427) rotate(-225.000000) translate(-9.418427, -9.578427) "
+                      width="2"
+                      x="8.41842728"
+                      y="6.57842712"
+                    />
+                  </g>
+                </svg>
+                <span
+                  className="post-action"
+                >
+                  <span
+                    className="text small"
+                  />
+                </span>
+              </div>
+              <div
+                className="post-controls"
+              >
+                <div>
+                  <span>
+                    <span
+                      className="post-button"
+                    >
+                      <button
+                        className="no-style"
+                        disabled={undefined}
+                        onClick={undefined}
+                      >
+                        <span
+                          className="text small"
+                        >
+                          Delete
+                        </span>
+                      </button>
+                    </span>
+                  </span>
+                  <span
+                    className="post-button-last"
+                  >
+                    <button
+                      className="no-style"
+                      disabled={undefined}
+                      onClick={undefined}
+                    >
+                      <span
+                        className="text small"
+                      >
+                        Edit
+                      </span>
+                    </button>
+                  </span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </li>
+  </ul>
 </span>
 `;
 

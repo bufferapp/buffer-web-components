@@ -1,4 +1,4 @@
-const data = [
+const draftData = [
   {
     _id: '590a365d749c2018007b23c6',
     clicks_caveat: false,
@@ -25,8 +25,8 @@ const data = [
     user: {
       email: 'herminiakirlinphd@gmail.com',
       name: 'Herminia Kirlin PhD',
-      gravatar: 'http: //secure.gravatar.com`/avatar/cde7e88ad2321f54ef63a5b5132443b0?s=40&d=mm',
-      avatar: 'http: //secure.gravatar.com/avatar/cde7e88ad2321f54ef63a5b5132443b0?s=80&d=mm',
+      gravatar: 'http://secure.gravatar.com/avatar/cde7e88ad2321f54ef63a5b5132443b0?s=40&d=mm',
+      avatar: 'http://secure.gravatar.com/avatar/cde7e88ad2321f54ef63a5b5132443b0?s=80&d=mm',
     },
     user_id: '59077f1a58e97301008b4583',
     via: 'api',
@@ -58,8 +58,8 @@ const data = [
     user: {
       email: 'herminiakirlinphd@gmail.com',
       name: 'Herminia Kirlin PhD',
-      gravatar: 'http: //secure.gravatar.com/avatar/cde7e88ad2321f54ef63a5b5132443b0?s=40&d=mm',
-      avatar: 'http: //secure.gravatar.com/avatar/cde7e88ad2321f54ef63a5b5132443b0?s=80&d=mm',
+      gravatar: 'http://secure.gravatar.com/avatar/cde7e88ad2321f54ef63a5b5132443b0?s=40&d=mm',
+      avatar: 'http://secure.gravatar.com/avatar/cde7e88ad2321f54ef63a5b5132443b0?s=80&d=mm',
     },
     user_id: '59077f1a58e97301008b4583',
     via: 'api',
@@ -67,4 +67,4 @@ const data = [
   },
 ];
 
-export default data;
+export default draftData;
