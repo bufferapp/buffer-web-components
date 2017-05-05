@@ -102,3 +102,18 @@ export const videoPosts = posts.map(post => ({
   imageSrc: 'https://cdn-images-1.medium.com/max/2000/1*1Kua7bNJfvLlTxWqgxVKfw.jpeg',
   type: 'video',
 }));
+
+export const managerPosts = posts.map(post => ({
+  ...post,
+  manager: true,
+}));
+
+export const confirmDeletePosts = posts.map(post => ({
+  ...post,
+  isConfirmingDelete: true,
+}));
+
+export const pastDuePosts = posts.map(post => ({
+  ...post,
+  isPastDue: true,
+}));

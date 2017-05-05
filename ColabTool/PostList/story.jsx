@@ -19,66 +19,66 @@ storiesOf('PostList')
   .add('default', () => (
     <PostList
       posts={posts}
-      handleClickApprove={action('handleClickApprove')}
-      handleDeleteCancel={action('handleDeleteCancel')}
-      handleClickDelete={action('handleClickDelete')}
-      handleConfirmDelete={action('handleConfirmDelete')}
+      onApproveClick={action('onApproveClick')}
+      onCancelConfirmClick={action('onCancelConfirmClick')}
+      onDeleteClick={action('onDeleteClick')}
+      onDeleteConfirmClick={action('onDeleteConfirmClick')}
       onEditClick={action('onEditClick')}
-      handleRescheduleClick={action('handleRescheduleClick')}
+      onRescheduleClick={action('onRescheduleClick')}
     />
   ))
   .add('missing type', () => (
     <PostList
       posts={missingTypePosts}
-      handleClickApprove={action('handleClickApprove')}
-      handleDeleteCancel={action('handleDeleteCancel')}
-      handleClickDelete={action('handleClickDelete')}
-      handleConfirmDelete={action('handleConfirmDelete')}
+      onApproveClick={action('onApproveClick')}
+      onCancelConfirmClick={action('onCancelConfirmClick')}
+      onDeleteClick={action('onDeleteClick')}
+      onDeleteConfirmClick={action('onDeleteConfirmClick')}
       onEditClick={action('onEditClick')}
-      handleRescheduleClick={action('handleRescheduleClick')}
+      onRescheduleClick={action('onRescheduleClick')}
     />
   ))
   .add('link posts', () => (
     <PostList
       posts={linkPosts}
-      handleClickApprove={action('handleClickApprove')}
-      handleDeleteCancel={action('handleDeleteCancel')}
-      handleClickDelete={action('handleClickDelete')}
-      handleConfirmDelete={action('handleConfirmDelete')}
+      onApproveClick={action('onApproveClick')}
+      onCancelConfirmClick={action('onCancelConfirmClick')}
+      onDeleteClick={action('onDeleteClick')}
+      onDeleteConfirmClick={action('onDeleteConfirmClick')}
       onEditClick={action('onEditClick')}
-      handleRescheduleClick={action('handleRescheduleClick')}
+      onRescheduleClick={action('onRescheduleClick')}
     />
   ))
   .add('image posts', () => (
     <PostList
       posts={imagePosts}
-      handleClickApprove={action('handleClickApprove')}
-      handleDeleteCancel={action('handleDeleteCancel')}
-      handleClickDelete={action('handleClickDelete')}
-      handleConfirmDelete={action('handleConfirmDelete')}
+      onApproveClick={action('onApproveClick')}
+      onCancelConfirmClick={action('onCancelConfirmClick')}
+      onDeleteClick={action('onDeleteClick')}
+      onDeleteConfirmClick={action('onDeleteConfirmClick')}
       onEditClick={action('onEditClick')}
-      handleRescheduleClick={action('handleRescheduleClick')}
+      onRescheduleClick={action('onRescheduleClick')}
     />
   ))
   .add('multiple image posts', () => (
     <PostList
       posts={multipleImagePosts}
-      handleClickApprove={action('handleClickApprove')}
-      handleDeleteCancel={action('handleDeleteCancel')}
-      handleClickDelete={action('handleClickDelete')}
-      handleConfirmDelete={action('handleConfirmDelete')}
+      onApproveClick={action('onApproveClick')}
+      onCancelConfirmClick={action('onCancelConfirmClick')}
+      onDeleteClick={action('onDeleteClick')}
+      onDeleteConfirmClick={action('onDeleteConfirmClick')}
       onEditClick={action('onEditClick')}
-      handleRescheduleClick={action('handleRescheduleClick')}
+      onRescheduleClick={action('onRescheduleClick')}
     />
   ))
   .add('video posts', () => (
     <PostList
       posts={videoPosts}
-      handleClickApprove={action('handleClickApprove')}
-      handleDeleteCancel={action('handleDeleteCancel')}
-      handleClickDelete={action('handleClickDelete')}
-      handleConfirmDelete={action('handleConfirmDelete')}
+      onApproveClick={action('onApproveClick')}
+      onCancelConfirmClick={action('onCancelConfirmClick')}
+      onDeleteClick={action('onDeleteClick')}
+      onDeleteConfirmClick={action('onDeleteConfirmClick')}
       onEditClick={action('onEditClick')}
-      handleRescheduleClick={action('handleRescheduleClick')}
+      onRescheduleClick={action('onRescheduleClick')}
     />
   ));

@@ -13,21 +13,21 @@ import styles from './style.css';
 
 const renderPost = ({
   post,
-  handleClickApprove,
-  handleDeleteCancel,
-  handleClickDelete,
-  handleConfirmDelete,
+  onApproveClick,
+  onCancelConfirmClick,
+  onDeleteClick,
+  onDeleteConfirmClick,
   onEditClick,
-  handleRescheduleClick,
+  onRescheduleClick,
 }) => {
   const postWithEventHandlers = {
     ...post,
-    onApproveClick: () => handleClickApprove({ post }),
-    onCancelConfirmClick: () => handleDeleteCancel({ post }),
-    onDeleteClick: () => handleClickDelete({ post }),
-    onDeleteConfirmClick: () => handleConfirmDelete({ post }),
+    onApproveClick: () => onApproveClick({ post }),
+    onCancelConfirmClick: () => onCancelConfirmClick({ post }),
+    onDeleteClick: () => onDeleteClick({ post }),
+    onDeleteConfirmClick: () => onDeleteConfirmClick({ post }),
     onEditClick: () => onEditClick({ post }),
-    onRescheduleClick: e => handleRescheduleClick({ post, target: e.target }),
+    onRescheduleClick: e => onRescheduleClick({ post, target: e.target }),
   };
   switch (post.type) {
     case 'text':
@@ -49,12 +49,12 @@ const renderPost = ({
 
 const PostList = ({
   posts,
-  handleClickApprove,
-  handleDeleteCancel,
-  handleClickDelete,
-  handleConfirmDelete,
+  onApproveClick,
+  onCancelConfirmClick,
+  onDeleteClick,
+  onDeleteConfirmClick,
   onEditClick,
-  handleRescheduleClick,
+  onRescheduleClick,
 }) =>
   <List
     items={posts.map(post =>
@@ -62,12 +62,12 @@ const PostList = ({
         {
           renderPost({
             post,
-            handleClickApprove,
-            handleDeleteCancel,
-            handleClickDelete,
-            handleConfirmDelete,
+            onApproveClick,
+            onCancelConfirmClick,
+            onDeleteClick,
+            onDeleteConfirmClick,
             onEditClick,
-            handleRescheduleClick,
+            onRescheduleClick,
           })
         }
       </div>,
@@ -80,12 +80,12 @@ PostList.propTypes = {
       text: PropTypes.string,
     }),
   ),
-  handleClickApprove: PropTypes.func,
-  handleDeleteCancel: PropTypes.func,
-  handleClickDelete: PropTypes.func,
-  handleConfirmDelete: PropTypes.func,
+  onApproveClick: PropTypes.func,
+  onCancelConfirmClick: PropTypes.func,
+  onDeleteClick: PropTypes.func,
+  onDeleteConfirmClick: PropTypes.func,
   onEditClick: PropTypes.func,
-  handleRescheduleClick: PropTypes.func,
+  onRescheduleClick: PropTypes.func,
 };
 
 PostList.defaultProps = {
