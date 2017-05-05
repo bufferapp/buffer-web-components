@@ -4,18 +4,84 @@ import {
 } from '@bufferapp/components';
 import TextPost from '../TextPost';
 
-
-const isInThePast = () => false;
-
 const parseTwitterLinks = () => undefined;
 
-const getImageUrls = () => undefined;
+export const getOrdinalSuffix = (dayNumber) => {
+  const possibleSuffix = [0, 'st', 'nd', 'rd'];
 
-const getRetweetProfileInfo = () => undefined;
+  return `${possibleSuffix[((dayNumber = Math.abs(dayNumber % 100)) - 20) % 10] || possibleSuffix[dayNumber] || 'th'}`;
+};
 
-const getDateString = () => undefined;
+export const isToday = (inputDate) => {
+  const today = new Date();
+  return today.toDateString() === inputDate.toDateString();
+};
 
-const getPostActionString = () => undefined;
+export const daysSinceDate = (inputDate) => {
+  const today = new Date();
+  const elapsedTimeInMs = today - inputDate;
+  const days = (elapsedTimeInMs / (1000 * 60 * 60 * 24));
+
+  return days;
+};
+
+const getDateString = (unconvertedDate, profileTimezone, options) => {
+  options = options || {};
+  const date = new Date(unconvertedDate * 1000);
+  const time = date.toLocaleTimeString('en-US', { hour: '2-digit', minute: '2-digit', hour12: true });
+  const day = date.toLocaleDateString('en-US', { month: 'long', day: 'numeric' });
+  const ordinalSuffix = getOrdinalSuffix(date.getDate());
+  const zone = date.toLocaleTimeString('en-us', { timeZoneName: 'short' }).split(' ')[2];
+  const timeString = ` at ${time} (${zone})`;
+
+  if (isToday(date)) {
+    return `${options.createdAt ? 'at' : ''} ${time} (${zone})`;
+  } else if (options.createdAt && daysSinceDate(date) >= 3) {
+    return `on ${day}${ordinalSuffix}`;
+  }
+  return `${day}${ordinalSuffix} ${options.isPastDue ? '' : timeString}`;
+};
+
+const isInThePast = (unconvertedDate) => {
+  if (!unconvertedDate) return false;
+  const date = new Date(unconvertedDate * 1000);
+  const now = new Date();
+  return date < now;
+};
+
+const getImageUrls = ({ draft }) => {
+  if (!(draft.media && draft.media.picture && draft.extra_media)) return [];
+  const imageUrls = draft.extra_media.map(media =>
+    media.photo,
+  );
+
+  imageUrls.unshift(draft.media.picture);
+  return imageUrls;
+};
+
+const getRetweetProfileInfo = ({ draft }) => {
+  const retweet = draft.retweet;
+  if (!retweet) {
+    return undefined;
+  }
+
+  return {
+    name: retweet.profile_name,
+    handle: `@${retweet.username}`,
+    avatarUrl: retweet.avatars.https,
+  };
+};
+
+const getPostActionString = ({ draft, profileTimezone, isPastDue }) => {
+  if (draft.scheduled_at) {
+    const dateString = getDateString(draft.scheduled_at, profileTimezone, { isPastDue });
+    return `This post ${isPastDue ? 'was' : 'is'} scheduled for ${dateString}`;
+  } else if (draft.shared_now) {
+    return 'This post will be shared on approval.';
+  }
+
+  return 'This post will be added to the queue.';
+};
 
 const getDraftDetails = ({ draft, profileTimezone, isPastDue }) => {
   const createdAt = draft.created_at;
@@ -38,7 +104,6 @@ const parseProps = ({ draft, user, profile }) => {
   const isVideo = media.video;
   const role = profile.organization_role;
   const profileTimezone = profile.timezone;
-  // const isPastDue = isInThePast(draft.scheduled_at);
   const isPastDue = isInThePast(draft.scheduled_at);
   const hasPermission = user.id === draft.user_id || role === 1;
   let retweetComment;
