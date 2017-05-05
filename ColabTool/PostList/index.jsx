@@ -6,6 +6,7 @@ import TextPost from '../TextPost';
 import ImagePost from '../ImagePost';
 import MultipleImagesPost from '../MultipleImagesPost';
 import LinkPost from '../LinkPost';
+import styles from './style.css';
 
 /* eslint-disable react/prop-types */
 
@@ -55,15 +56,21 @@ const PostList = ({
   handleRescheduleClick,
 }) =>
   <List
-    items={posts.map(post => renderPost({
-      post,
-      handleClickApprove,
-      handleDeleteCancel,
-      handleClickDelete,
-      handleConfirmDelete,
-      onEditClick,
-      handleRescheduleClick,
-    }))}
+    items={posts.map(post =>
+      <div className={styles.post}>
+        {
+          renderPost({
+            post,
+            handleClickApprove,
+            handleDeleteCancel,
+            handleClickDelete,
+            handleConfirmDelete,
+            onEditClick,
+            handleRescheduleClick,
+          })
+        }
+      </div>,
+    )}
   />;
 
 PostList.propTypes = {
