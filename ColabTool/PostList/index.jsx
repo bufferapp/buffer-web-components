@@ -6,6 +6,7 @@ import TextPost from '../TextPost';
 import ImagePost from '../ImagePost';
 import MultipleImagesPost from '../MultipleImagesPost';
 import LinkPost from '../LinkPost';
+import VideoPost from '../VideoPost';
 import styles from './style.css';
 
 /* eslint-disable react/prop-types */
@@ -37,8 +38,8 @@ const renderPost = ({
       return (<MultipleImagesPost {...postWithEventHandlers} />);
     case 'link':
       return (<LinkPost {...postWithEventHandlers} />);
-    // case 'video':
-    //   return (<VideoPost {...postWithEventHandlers} />);
+    case 'video':
+      return (<VideoPost {...postWithEventHandlers} />);
     default:
       return (<TextPost {...postWithEventHandlers} />);
   }
