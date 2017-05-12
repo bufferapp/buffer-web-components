@@ -77,7 +77,10 @@ const renderApproval = ({
   onApproveClick,
   onRescheduleClick,
   manager,
+  view,
 }) => {
+  const managerCopy = view === 'drafts' ? 'Add to Queue' : 'Approve';
+
   if (isPastDue && hasPermission) {
     return (<span className={style['post-button-last']}>
       <span className={style['vertical-line']} />
@@ -91,7 +94,7 @@ const renderApproval = ({
     return (<span className={style['post-button-last']}>
       <span className={style['vertical-line']} />
       <Button onClick={onApproveClick} noStyle>
-        <Text size={'small'} color={'blue'}>Approve</Text>
+        <Text size={'small'} color={'blue'}>{managerCopy}</Text>
       </Button>
     </span>);
   }
@@ -122,14 +125,17 @@ const renderControls = ({
   onEditClick,
   onDeleteConfirmClick,
   onRescheduleClick,
+  view,
 }) => {
+  const workingCopy = view === 'drafts' ? 'Adding...' : 'Approving...';
+
   if (isDeleting) {
     return (
       <Text size={'small'}> Deleting... </Text>
     );
   } else if (manager && isWorking) {
     return (
-      <Text size={'small'}> Approving... </Text>
+      <Text size={'small'}>{workingCopy}</Text>
     );
   }
 
@@ -152,6 +158,7 @@ const renderControls = ({
         onApproveClick,
         onRescheduleClick,
         manager,
+        view,
       })}
     </div>
   );
@@ -173,6 +180,7 @@ const PostFooter = ({
   onEditClick,
   onRescheduleClick,
   draftDetails,
+  view,
 }) =>
   <div className={style['post-details']}>
     <div className={style['post-action-details']}>
@@ -193,6 +201,7 @@ const PostFooter = ({
         onEditClick,
         onRescheduleClick,
         onDeleteConfirmClick,
+        view,
       })}
     </div>
   </div>;
@@ -218,6 +227,7 @@ PostFooter.propTypes = {
     via: PropTypes.string,
     postAction: PropTypes.string,
   }).isRequired,
+  view: PropTypes.string.isRequired,
 };
 
 PostFooter.defaultProps = {

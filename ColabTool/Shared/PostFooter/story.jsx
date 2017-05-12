@@ -21,6 +21,9 @@ const draftDetailsPastDue = {
   postAction: 'This post was scheduled for March 12 at 9:42pm (GMT)',
 };
 
+const draftsView = 'drafts';
+const approvalView = 'approval';
+
 storiesOf('PostFooter')
   .addDecorator(checkA11y)
   .add('default', () => (
@@ -33,16 +36,30 @@ storiesOf('PostFooter')
       draftDetails={draftDetails}
     />
   ))
-  .add('manager', () => (
+  .add('manager in approval view', () => (
     <PostFooter
       hasPermission
       manager
-      onApproveClick={linkTo('PostFooter', 'managerIsApproving')}
+      onApproveClick={linkTo('PostFooter', 'approval view: managerIsApproving')}
       onCancelConfirmClick={linkTo('PostFooter', 'manager')}
       onDeleteClick={linkTo('PostFooter', 'managerIsConfirmingDelete')}
       onDeleteConfirmClick={linkTo('PostFooter', 'managerIsDeleting')}
       onEditClick={action('edit-click')}
       draftDetails={draftDetails}
+      view={approvalView}
+    />
+  ))
+  .add('manager in drafts view', () => (
+    <PostFooter
+      hasPermission
+      manager
+      onApproveClick={linkTo('PostFooter', 'drafts view: managerIsApproving')}
+      onCancelConfirmClick={linkTo('PostFooter', 'manager')}
+      onDeleteClick={linkTo('PostFooter', 'managerIsConfirmingDelete')}
+      onDeleteConfirmClick={linkTo('PostFooter', 'managerIsDeleting')}
+      onEditClick={action('edit-click')}
+      draftDetails={draftDetails}
+      view={draftsView}
     />
   ))
   .add('isConfirmingDelete', () => (
@@ -93,7 +110,7 @@ storiesOf('PostFooter')
       isDeleting
     />
   ))
-  .add('managerIsApproving', () => (
+  .add('drafts view: managerIsApproving', () => (
     <PostFooter
       hasPermission
       manager
@@ -104,6 +121,21 @@ storiesOf('PostFooter')
       onEditClick={action('edit-click')}
       draftDetails={draftDetails}
       isWorking
+      view={draftsView}
+    />
+  ))
+  .add('approval view: managerIsApproving', () => (
+    <PostFooter
+      hasPermission
+      manager
+      onApproveClick={action('approve-click')}
+      onDeleteClick={linkTo('PostFooter', 'managerIsConfirmingDelete')}
+      onDeleteConfirmClick={linkTo('PostFooter', 'isDeleting')}
+      onCancelConfirmClick={linkTo('PostFooter', 'manager')}
+      onEditClick={action('edit-click')}
+      draftDetails={draftDetails}
+      isWorking
+      view={approvalView}
     />
   ))
   .add('past due with permission', () => (
