@@ -84,7 +84,6 @@ const renderApproval = ({
   view,
 }) => {
   const managerCopy = view === 'drafts' ? 'Add to Queue' : 'Approve';
-  const contributorCopy = view === 'drafts' ? 'Request Approval' : '';
 
   if (isPastDue && hasPermission) {
     return (<span className={style['post-button-last']}>
@@ -104,11 +103,11 @@ const renderApproval = ({
     </span>);
   }
 
-  if (!isPastDue && !manager) {
+  if (!isPastDue && !manager && view === 'drafts') {
     return (<span className={style['post-button-last']}>
       <span className={style['vertical-line']} />
       <Button onClick={onRequestApprovalClick} noStyle>
-        <Text size={'small'} color={'blue'}>{contributorCopy}</Text>
+        <Text size={'small'} color={'blue'}> Request Approval </Text>
       </Button>
     </span>);
   }
