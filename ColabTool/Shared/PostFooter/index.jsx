@@ -58,9 +58,12 @@ const renderDelete = ({
 
 const renderEdit = ({
   hasPermission,
+  manager,
   onEditClick,
+  view,
 }) => {
   if (!hasPermission) return;
+  if (!manager && view === 'approval') return;
 
   return (
     <span className={style['post-button-last']}>
@@ -114,6 +117,21 @@ const renderApproval = ({
 
 const renderIcon = isPastDue => (isPastDue ? <WarningIcon color={'torchRed'} /> : <ClockIcon />);
 
+const renderMoveToDrafts = ({
+  manager,
+  onMoveToDraftsClick,
+  view,
+}) => {
+  if (view !== 'approval') return;
+
+  return (<span className={style[`post-button${ !manager ? '-last' : '' }`]}>
+    <span className={style['vertical-line']} />
+    <Button onClick={onMoveToDraftsClick} noStyle>
+      <Text size={'small'} color={'blue'}> Move to Drafts </Text>
+    </Button>
+  </span>);
+};
+
 const renderText = ({
   draftDetails,
   isPastDue,
@@ -135,6 +153,7 @@ const renderControls = ({
   onDeleteClick,
   onEditClick,
   onDeleteConfirmClick,
+  onMoveToDraftsClick,
   onRescheduleClick,
   onRequestApprovalClick,
   view,
@@ -166,7 +185,14 @@ const renderControls = ({
       })}
       {renderEdit({
         hasPermission,
+        manager,
         onEditClick,
+        view,
+      })}
+      {renderMoveToDrafts({
+        manager,
+        onMoveToDraftsClick,
+        view,
       })}
       {renderApproval({
         hasPermission,
@@ -195,6 +221,7 @@ const PostFooter = ({
   onDeleteClick,
   onDeleteConfirmClick,
   onEditClick,
+  onMoveToDraftsClick,
   onRequestApprovalClick,
   onRescheduleClick,
   draftDetails,
@@ -217,6 +244,7 @@ const PostFooter = ({
         onCancelConfirmClick,
         onDeleteClick,
         onEditClick,
+        onMoveToDraftsClick,
         onRequestApprovalClick,
         onRescheduleClick,
         onDeleteConfirmClick,
@@ -237,6 +265,7 @@ PostFooter.propTypes = {
   onDeleteClick: PropTypes.func.isRequired,
   onDeleteConfirmClick: PropTypes.func.isRequired,
   onEditClick: PropTypes.func.isRequired,
+  onMoveToDraftsClick: PropTypes.func.isRequired,
   onRequestApprovalClick: PropTypes.func.isRequired,
   onRescheduleClick: PropTypes.func,
   draftDetails: PropTypes.shape({
