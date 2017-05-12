@@ -79,6 +79,31 @@ storiesOf('PostFooter')
       view={draftsView}
     />
   ))
+  .add('drafts view: not manager, no permission', () => (
+    <PostFooter
+      hasPermission={false}
+      onCancelConfirmClick={linkTo('PostFooter', 'default')}
+      onDeleteClick={linkTo('PostFooter', 'isConfirmingDelete')}
+      onDeleteConfirmClick={linkTo('PostFooter', 'isDeleting')}
+      onEditClick={action('edit-click')}
+      onRequestApprovalClick={linkTo('PostFooter', 'drafts view: isWorking')}
+      draftDetails={draftDetails}
+      view={draftsView}
+    />
+  ))
+  .add('drafts view: not manager past due, no permission', () => (
+    <PostFooter
+      hasPermission={false}
+      isPastDue
+      onCancelConfirmClick={linkTo('PostFooter', 'default')}
+      onDeleteClick={linkTo('PostFooter', 'isConfirmingDelete')}
+      onDeleteConfirmClick={linkTo('PostFooter', 'isDeleting')}
+      onEditClick={action('edit-click')}
+      onRequestApprovalClick={linkTo('PostFooter', 'drafts view: isWorking')}
+      draftDetails={draftDetails}
+      view={draftsView}
+    />
+  ))
   .add('approval view: manager', () => (
     <PostFooter
       hasPermission

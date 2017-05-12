@@ -103,7 +103,7 @@ const renderApproval = ({
     </span>);
   }
 
-  if (!isPastDue && !manager && view === 'drafts') {
+  if (!isPastDue && !manager && view === 'drafts' && hasPermission) {
     return (<span className={style['post-button-last']}>
       <span className={style['vertical-line']} />
       <Button onClick={onRequestApprovalClick} noStyle>
