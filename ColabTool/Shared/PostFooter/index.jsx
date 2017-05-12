@@ -75,11 +75,13 @@ const renderApproval = ({
   hasPermission,
   isPastDue,
   onApproveClick,
+  onRequestApprovalClick,
   onRescheduleClick,
   manager,
   view,
 }) => {
   const managerCopy = view === 'drafts' ? 'Add to Queue' : 'Approve';
+  const contributorCopy = view === 'drafts' ? 'Request Approval' : '';
 
   if (isPastDue && hasPermission) {
     return (<span className={style['post-button-last']}>
@@ -95,6 +97,15 @@ const renderApproval = ({
       <span className={style['vertical-line']} />
       <Button onClick={onApproveClick} noStyle>
         <Text size={'small'} color={'blue'}>{managerCopy}</Text>
+      </Button>
+    </span>);
+  }
+
+  if (!isPastDue && !manager) {
+    return (<span className={style['post-button-last']}>
+      <span className={style['vertical-line']} />
+      <Button onClick={onRequestApprovalClick} noStyle>
+        <Text size={'small'} color={'blue'}>{contributorCopy}</Text>
       </Button>
     </span>);
   }
@@ -125,6 +136,7 @@ const renderControls = ({
   onEditClick,
   onDeleteConfirmClick,
   onRescheduleClick,
+  onRequestApprovalClick,
   view,
 }) => {
   const workingCopy = view === 'drafts' ? 'Adding...' : 'Approving...';
@@ -136,6 +148,10 @@ const renderControls = ({
   } else if (manager && isWorking) {
     return (
       <Text size={'small'}>{workingCopy}</Text>
+    );
+  } else if (isWorking) {
+    return (
+      <Text size={'small'}> Requesting... </Text>
     );
   }
 
@@ -156,6 +172,7 @@ const renderControls = ({
         hasPermission,
         isPastDue,
         onApproveClick,
+        onRequestApprovalClick,
         onRescheduleClick,
         manager,
         view,
@@ -178,6 +195,7 @@ const PostFooter = ({
   onDeleteClick,
   onDeleteConfirmClick,
   onEditClick,
+  onRequestApprovalClick,
   onRescheduleClick,
   draftDetails,
   view,
@@ -199,6 +217,7 @@ const PostFooter = ({
         onCancelConfirmClick,
         onDeleteClick,
         onEditClick,
+        onRequestApprovalClick,
         onRescheduleClick,
         onDeleteConfirmClick,
         view,
@@ -218,6 +237,7 @@ PostFooter.propTypes = {
   onDeleteClick: PropTypes.func.isRequired,
   onDeleteConfirmClick: PropTypes.func.isRequired,
   onEditClick: PropTypes.func.isRequired,
+  onRequestApprovalClick: PropTypes.func.isRequired,
   onRescheduleClick: PropTypes.func,
   draftDetails: PropTypes.shape({
     userName: PropTypes.string,
