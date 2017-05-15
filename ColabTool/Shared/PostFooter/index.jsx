@@ -5,56 +5,10 @@ import {
   ClockIcon,
   WarningIcon,
 } from '@bufferapp/components';
+import PostFooterDelete from '../PostFooterDelete';
 import style from './style.css';
 
 /* eslint-disable react/prop-types */
-
-const renderConfirmDelete = ({
-  onCancelConfirmClick,
-}) =>
-  <span className={style['post-cancel-delete']}>
-    <Button onClick={onCancelConfirmClick} noStyle>
-      <Text size={'small'}>Cancel</Text>
-    </Button>
-  </span>;
-
-
-const renderDeleteButton = ({
-  isConfirmingDelete,
-  onDeleteConfirmClick,
-  onDeleteClick,
-}) =>
-  <span className={style['post-button']}>
-    <Button onClick={isConfirmingDelete ? onDeleteConfirmClick : onDeleteClick} noStyle>
-      <Text size={'small'} color={isConfirmingDelete ? 'red' : undefined}>
-        {isConfirmingDelete ? 'Confirm' : 'Delete'}
-      </Text>
-    </Button>
-  </span>;
-
-const renderDelete = ({
-  hasPermission,
-  isConfirmingDelete,
-  onCancelConfirmClick,
-  onDeleteConfirmClick,
-  onDeleteClick,
-}) => {
-  if (!hasPermission) return;
-
-  return (
-    <span>
-      {isConfirmingDelete ?
-        renderConfirmDelete({ onCancelConfirmClick }) :
-        undefined
-      }
-      {renderDeleteButton({
-        isConfirmingDelete,
-        onDeleteConfirmClick,
-        onDeleteClick,
-      })}
-    </span>
-  );
-};
 
 const renderEdit = ({
   hasPermission,
@@ -175,13 +129,14 @@ const renderControls = ({
 
   return (
     <div>
-      {renderDelete({
-        hasPermission,
-        isConfirmingDelete,
-        onCancelConfirmClick,
-        onDeleteConfirmClick,
-        onDeleteClick,
-      })}
+      { hasPermission &&
+        <PostFooterDelete
+          isConfirmingDelete={isConfirmingDelete}
+          onCancelConfirmClick={onCancelConfirmClick}
+          onDeleteConfirmClick={onDeleteConfirmClick}
+          onDeleteClick={onDeleteClick}
+        />
+      }
       {renderEdit({
         hasPermission,
         manager,
