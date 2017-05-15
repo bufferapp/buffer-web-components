@@ -136,7 +136,6 @@ storiesOf('PostFooter')
   .add('approval view: not a manager', () => (
     <PostFooter
       hasPermission
-      onApproveClick={linkTo('PostFooter', 'approval view: managerIsApproving')}
       onCancelConfirmClick={linkTo('PostFooter', 'manager')}
       onDeleteClick={linkTo('PostFooter', 'managerIsConfirmingDelete')}
       onDeleteConfirmClick={linkTo('PostFooter', 'managerIsDeleting')}
@@ -150,11 +149,11 @@ storiesOf('PostFooter')
     <PostFooter
       hasPermission
       isPastDue
-      onApproveClick={linkTo('PostFooter', 'approval view: managerIsApproving')}
       onCancelConfirmClick={linkTo('PostFooter', 'manager')}
       onDeleteClick={linkTo('PostFooter', 'managerIsConfirmingDelete')}
       onDeleteConfirmClick={linkTo('PostFooter', 'managerIsDeleting')}
       onEditClick={action('edit-click')}
+      onRescheduleClick={action('reschedule-click')}
       onMoveToDraftsClick={action('move-to-drafts-click')}
       draftDetails={draftDetails}
       view={approvalView}

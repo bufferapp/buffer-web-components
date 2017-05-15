@@ -264,8 +264,8 @@ PostFooter.propTypes = {
   onDeleteClick: PropTypes.func.isRequired,
   onDeleteConfirmClick: PropTypes.func.isRequired,
   onEditClick: PropTypes.func.isRequired,
-  onMoveToDraftsClick: PropTypes.func.isRequired,
-  onRequestApprovalClick: PropTypes.func.isRequired,
+  onMoveToDraftsClick: PropTypes.func,
+  onRequestApprovalClick: PropTypes.func,
   onRescheduleClick: PropTypes.func,
   draftDetails: PropTypes.shape({
     userName: PropTypes.string,
