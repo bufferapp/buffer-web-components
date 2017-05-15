@@ -1,0 +1,10 @@
+@import '@bufferapp/components/variables.css';
+
+.post-button-last {
+  margin-left: 1rem;
+}
+
+.vertical-line {
+  margin-right: 1rem;
+  border-left: var(--border-width) solid var(--mystic);
+}
