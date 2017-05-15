@@ -6,6 +6,7 @@ import {
   WarningIcon,
 } from '@bufferapp/components';
 import PostFooterDelete from '../PostFooterDelete';
+import PostFooterApproval from '../PostFooterApproval';
 import style from './style.css';
 
 /* eslint-disable react/prop-types */
@@ -26,46 +27,6 @@ const renderEdit = ({
       </Button>
     </span>
   );
-};
-
-const renderApproval = ({
-  hasPermission,
-  isPastDue,
-  onApproveClick,
-  onRequestApprovalClick,
-  onRescheduleClick,
-  manager,
-  view,
-}) => {
-  const managerCopy = view === 'drafts' ? 'Add to Queue' : 'Approve';
-
-  if (isPastDue && hasPermission) {
-    return (<span className={style['post-button-last']}>
-      <span className={style['vertical-line']} />
-      <Button onClick={onRescheduleClick} noStyle>
-        <Text size={'small'} color={'blue'}>Reschedule</Text>
-      </Button>
-    </span>);
-  }
-
-  if (!isPastDue && manager) {
-    return (<span className={style['post-button-last']}>
-      <span className={style['vertical-line']} />
-      <Button onClick={onApproveClick} noStyle>
-        <Text size={'small'} color={'blue'}>{managerCopy}</Text>
-      </Button>
-    </span>);
-  }
-
-  if (!isPastDue && !manager && view === 'drafts' && hasPermission) {
-    return (<span className={style['post-button-last']}>
-      <span className={style['vertical-line']} />
-      <Button onClick={onRequestApprovalClick} noStyle>
-        <Text size={'small'} color={'blue'}> Request Approval </Text>
-      </Button>
-    </span>);
-  }
-  return null;
 };
 
 const renderIcon = isPastDue => (isPastDue ? <WarningIcon color={'torchRed'} /> : <ClockIcon />);
@@ -148,15 +109,15 @@ const renderControls = ({
         onMoveToDraftsClick,
         view,
       })}
-      {renderApproval({
-        hasPermission,
-        isPastDue,
-        onApproveClick,
-        onRequestApprovalClick,
-        onRescheduleClick,
-        manager,
-        view,
-      })}
+      <PostFooterApproval
+        hasPermission={hasPermission}
+        isPastDue={isPastDue}
+        onApproveClick={onApproveClick}
+        onRequestApprovalClick={onRequestApprovalClick}
+        onRescheduleClick={onRescheduleClick}
+        manager={manager}
+        view={view}
+      />
     </div>
   );
 };
