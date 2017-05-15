@@ -1,0 +1,13 @@
+@import '@bufferapp/components/variables.css';
+
+.post-controls {
+  display: flex;
+}
+
+.post-button {
+  margin-left: 0.5rem;
+}
+
+.post-cancel-delete:hover span {
+  color: var(--black);
+}
