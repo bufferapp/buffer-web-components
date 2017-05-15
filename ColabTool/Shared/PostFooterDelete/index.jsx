@@ -20,7 +20,7 @@ const renderDeleteButton = ({
   onDeleteConfirmClick,
   onDeleteClick,
 }) =>
-  <span className={style['post-button']}>
+  <span className={style['post-button-delete']}>
     <Button onClick={isConfirmingDelete ? onDeleteConfirmClick : onDeleteClick} noStyle>
       <Text size={'small'} color={isConfirmingDelete ? 'red' : undefined}>
         {isConfirmingDelete ? 'Confirm' : 'Delete'}

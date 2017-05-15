@@ -21,7 +21,7 @@ const renderEdit = ({
   if (!manager && view === 'approval') return;
 
   return (
-    <span className={style['post-button-last']}>
+    <span className={style['post-button-edit']}>
       <Button onClick={onEditClick} noStyle>
         <Text size={'small'}>Edit</Text>
       </Button>
@@ -38,7 +38,7 @@ const renderMoveToDrafts = ({
 }) => {
   if (view !== 'approval') return;
 
-  return (<span className={style[`post-button${ !manager ? '-last' : '' }`]}>
+  return (<span>
     <span className={style['vertical-line']} />
     <Button onClick={onMoveToDraftsClick} noStyle>
       <Text size={'small'} color={'blue'}> Move to Drafts </Text>

@@ -18,7 +18,7 @@ const PostFooterApproval = ({
   const managerCopy = isDraftsView ? 'Add to Queue' : 'Approve';
 
   if (isPastDue && hasPermission) {
-    return (<span className={style['post-button-last']}>
+    return (<span>
       <span className={style['vertical-line']} />
       <Button onClick={onRescheduleClick} noStyle>
         <Text size={'small'} color={'blue'}>Reschedule</Text>
@@ -27,7 +27,7 @@ const PostFooterApproval = ({
   }
 
   if (manager) {
-    return (<span className={style['post-button-last']}>
+    return (<span>
       <span className={style['vertical-line']} />
       <Button onClick={onApproveClick} noStyle>
         <Text size={'small'} color={'blue'}>{managerCopy}</Text>
@@ -36,7 +36,7 @@ const PostFooterApproval = ({
   }
 
   if (isDraftsView && hasPermission) {
-    return (<span className={style['post-button-last']}>
+    return (<span>
       <span className={style['vertical-line']} />
       <Button onClick={onRequestApprovalClick} noStyle>
         <Text size={'small'} color={'blue'}> Request Approval </Text>
