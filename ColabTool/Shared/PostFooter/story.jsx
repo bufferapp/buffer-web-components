@@ -246,5 +246,6 @@ storiesOf('PostFooter')
       onDeleteConfirmClick={linkTo('PostFooter', 'isDeleting')}
       onEditClick={action('edit-click')}
       draftDetails={draftDetails}
+      view={draftsView}
     />
   ));

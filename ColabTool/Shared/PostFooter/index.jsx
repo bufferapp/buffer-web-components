@@ -49,10 +49,15 @@ const renderMoveToDrafts = ({
 const renderText = ({
   draftDetails,
   isPastDue,
+  view,
 }) =>
   <span className={style['post-action']}>
     <Text size={'small'} color={isPastDue ? 'red' : undefined}>{draftDetails.postAction}</Text>
-    {isPastDue ? <Text size={'small'}> - Please reschedule or delete.</Text> : null}
+    {
+      isPastDue && view === 'drafts' ?
+        <Text size={'small'}> - Please reschedule or delete.</Text>
+      : null
+    }
   </span>;
 
 const renderControls = ({
@@ -145,7 +150,7 @@ const PostFooter = ({
   <div className={style['post-details']}>
     <div className={style['post-action-details']}>
       {renderIcon(isPastDue)}
-      {renderText({ draftDetails, isPastDue })}
+      {renderText({ draftDetails, isPastDue, view })}
     </div>
     <div className={style['post-controls']}>
       {renderControls({
