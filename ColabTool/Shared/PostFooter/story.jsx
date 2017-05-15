@@ -159,6 +159,18 @@ storiesOf('PostFooter')
       view={approvalView}
     />
   ))
+  .add('approval view: not manager, no permission', () => (
+    <PostFooter
+      hasPermission={false}
+      onCancelConfirmClick={linkTo('PostFooter', 'default')}
+      onDeleteClick={linkTo('PostFooter', 'isConfirmingDelete')}
+      onDeleteConfirmClick={linkTo('PostFooter', 'isDeleting')}
+      onEditClick={action('edit-click')}
+      onRequestApprovalClick={linkTo('PostFooter', 'drafts view: isWorking')}
+      draftDetails={draftDetails}
+      view={approvalView}
+    />
+  ))
   .add('isConfirmingDelete', () => (
     <PostFooter
       hasPermission

@@ -32,11 +32,12 @@ const renderEdit = ({
 const renderIcon = isPastDue => (isPastDue ? <WarningIcon color={'torchRed'} /> : <ClockIcon />);
 
 const renderMoveToDrafts = ({
+  hasPermission,
   manager,
   onMoveToDraftsClick,
   view,
 }) => {
-  if (view !== 'approval') return;
+  if (view !== 'approval' || !hasPermission) return;
 
   return (<span>
     <span className={style['vertical-line']} />
@@ -110,6 +111,7 @@ const renderControls = ({
         view,
       })}
       {renderMoveToDrafts({
+        hasPermission,
         manager,
         onMoveToDraftsClick,
         view,
