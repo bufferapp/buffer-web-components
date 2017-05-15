@@ -197,20 +197,6 @@ storiesOf('PostFooter')
       view={draftsView}
     />
   ))
-  .add('managerIsDeleting', () => (
-    <PostFooter
-      hasPermission
-      manager
-      onApproveClick={action('approve-click')}
-      onDeleteClick={linkTo('PostFooter', 'managerIsConfirmingDelete')}
-      onDeleteConfirmClick={linkTo('PostFooter', 'isDeleting')}
-      onCancelConfirmClick={linkTo('PostFooter', 'manager')}
-      onEditClick={action('edit-click')}
-      draftDetails={draftDetails}
-      isDeleting
-      view={draftsView}
-    />
-  ))
   .add('drafts view: managerIsApproving', () => (
     <PostFooter
       hasPermission
@@ -250,32 +236,6 @@ storiesOf('PostFooter')
       draftDetails={draftDetails}
       isWorking
       view={draftsView}
-    />
-  ))
-  .add('past due with permission', () => (
-    <PostFooter
-      hasPermission
-      isPastDue
-      onCancelConfirmClick={linkTo('PostFooter', 'default')}
-      onDeleteClick={linkTo('PostFooter', 'isConfirmingDelete')}
-      onDeleteConfirmClick={linkTo('PostFooter', 'isDeleting')}
-      onEditClick={action('edit-click')}
-      onRescheduleClick={action('reschedule-click')}
-      draftDetails={draftDetailsPastDue}
-    />
-  ))
-  .add('past due no permission', () => (
-    <PostFooter
-      hasPermission={false}
-      isPastDue
-      manager
-      onApproveClick={linkTo('PostFooter', 'managerIsApproving')}
-      onCancelConfirmClick={linkTo('PostFooter', 'manager')}
-      onDeleteClick={linkTo('PostFooter', 'managerIsConfirmingDelete')}
-      onDeleteConfirmClick={linkTo('PostFooter', 'managerIsDeleting')}
-      onEditClick={action('edit-click')}
-      onRescheduleClick={action('reschedule-click')}
-      draftDetails={draftDetailsPastDue}
     />
   ))
   .add('no permission', () => (
