@@ -119,3 +119,8 @@ export const pastDuePosts = posts.map(post => ({
   ...post,
   isPastDue: true,
 }));
+
+export const approvalViewPosts = posts.map(post => ({
+  ...post,
+  view: 'approval',
+}));
