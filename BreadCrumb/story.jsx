@@ -8,5 +8,8 @@ import BreadCrumb from './index';
 storiesOf('BreadCrumb')
   .addDecorator(checkA11y)
   .add('default', () => (
-    <BreadCrumb childPage="Posting Schedule" parentPage="Settings" />
+    <BreadCrumb
+      parentPage="Settings"
+      childPage="Posting Schedule"
+    />
   ));
