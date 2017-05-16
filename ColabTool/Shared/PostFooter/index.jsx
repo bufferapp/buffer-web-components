@@ -65,6 +65,7 @@ const renderControls = ({
   hasPermission,
   isDeleting,
   isConfirmingDelete,
+  isMoving,
   isPastDue,
   isWorking,
   manager,
@@ -78,20 +79,32 @@ const renderControls = ({
   onRequestApprovalClick,
   view,
 }) => {
-  const workingCopy = view === 'drafts' ? 'Adding...' : 'Approving...';
-
   if (isDeleting) {
     return (
       <Text size={'small'}> Deleting... </Text>
     );
-  } else if (manager && isWorking) {
-    return (
-      <Text size={'small'}>{workingCopy}</Text>
-    );
-  } else if (isWorking) {
-    return (
-      <Text size={'small'}> Requesting... </Text>
-    );
+  }
+
+  if (view === 'approval') {
+    if (isMoving) {
+      return (
+        <Text size={'small'}> Moving... </Text>
+      );
+    } else if (manager && isWorking) {
+      return (
+        <Text size={'small'}> Approving... </Text>
+      );
+    }
+  } else {
+    if (manager && isWorking) {
+      return (
+        <Text size={'small'}> Adding... </Text>
+      );
+    } else if (isWorking) {
+      return (
+        <Text size={'small'}> Requesting... </Text>
+      );
+    }
   }
 
   return (
@@ -135,6 +148,7 @@ const PostFooter = ({
   hasPermission,
   isDeleting,
   isConfirmingDelete,
+  isMoving,
   isPastDue,
   isWorking,
   manager,
@@ -159,6 +173,7 @@ const PostFooter = ({
         hasPermission,
         isDeleting,
         isConfirmingDelete,
+        isMoving,
         isPastDue,
         isWorking,
         manager,
@@ -179,6 +194,7 @@ PostFooter.propTypes = {
   hasPermission: PropTypes.bool.isRequired,
   isDeleting: PropTypes.bool,
   isConfirmingDelete: PropTypes.bool,
+  isMoving: PropTypes.bool,
   isPastDue: PropTypes.bool,
   isWorking: PropTypes.bool,
   manager: PropTypes.bool,
@@ -204,6 +220,7 @@ PostFooter.propTypes = {
 PostFooter.defaultProps = {
   isDeleting: false,
   isConfirmingDelete: false,
+  isMoving: false,
   isPastDue: false,
   isWorking: false,
 };
