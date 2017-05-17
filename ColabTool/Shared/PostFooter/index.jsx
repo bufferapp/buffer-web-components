@@ -85,26 +85,24 @@ const renderControls = ({
     );
   }
 
-  if (view === 'approval') {
-    if (isMoving) {
-      return (
-        <Text size={'small'}> Moving... </Text>
-      );
-    } else if (manager && isWorking) {
-      return (
-        <Text size={'small'}> Approving... </Text>
-      );
-    }
-  } else {
-    if (manager && isWorking) {
-      return (
-        <Text size={'small'}> Adding... </Text>
-      );
-    } else if (isWorking) {
-      return (
-        <Text size={'small'}> Requesting... </Text>
-      );
-    }
+  const approvalView = view === 'approval';
+
+  if (approvalView && isMoving) {
+    return (
+      <Text size={'small'}> Moving... </Text>
+    );
+  }
+
+  if (manager && isWorking) {
+    return (
+      <Text size={'small'}>{ approvalView ? 'Approving...' : 'Adding...' }</Text>
+    );
+  }
+
+  if (!approvalView && isWorking) {
+    return (
+      <Text size={'small'}> Requesting... </Text>
+    );
   }
 
   return (
