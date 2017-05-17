@@ -113,7 +113,7 @@ storiesOf('PostFooter')
       onDeleteClick={linkTo('PostFooter', 'managerIsConfirmingDelete')}
       onDeleteConfirmClick={linkTo('PostFooter', 'managerIsDeleting')}
       onEditClick={action('edit-click')}
-      onMoveToDraftsClick={action('move-to-drafts-click')}
+      onMoveToDraftsClick={linkTo('PostFooter', 'approval view: manager moving to drafts')}
       draftDetails={draftDetails}
       view={approvalView}
     />
@@ -140,7 +140,7 @@ storiesOf('PostFooter')
       onDeleteClick={linkTo('PostFooter', 'managerIsConfirmingDelete')}
       onDeleteConfirmClick={linkTo('PostFooter', 'managerIsDeleting')}
       onEditClick={action('edit-click')}
-      onMoveToDraftsClick={action('move-to-drafts-click')}
+      onMoveToDraftsClick={linkTo('PostFooter', 'approval view: not manager moving to drafts')}
       draftDetails={draftDetails}
       view={approvalView}
     />
