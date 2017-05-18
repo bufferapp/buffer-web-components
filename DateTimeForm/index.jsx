@@ -6,15 +6,19 @@ import {
   InputTime,
   Text,
 } from '@bufferapp/components';
-import styles from './style.css';
+
+const formItemStyle = {
+  marginTop: '1rem',
+  textAlign: 'center',
+};
 
 const renderTimezoneLabel = timezoneLabel =>
-  <div className={styles.timezoneLabel}>
+  <div style={formItemStyle}>
     <Text>{timezoneLabel}</Text>
   </div>;
 
 const renderError = error =>
-  <div className={styles.error}>
+  <div style={formItemStyle}>
     <Text color={'red'}>{error}</Text>
   </div>;
 
@@ -35,11 +39,11 @@ const DateTimeForm = ({
         initialMonthYear={initialMonthYear}
       />
     </div>
-    <div className={styles.time}>
+    <div style={formItemStyle}>
       <Field name={'time'} component={InputTime} />
     </div>
     { error ? renderError(error) : null }
-    <div className={styles.submitButton}>
+    <div style={formItemStyle}>
       <Button
         onClick={handleSubmit}
         disabled={submitting}
