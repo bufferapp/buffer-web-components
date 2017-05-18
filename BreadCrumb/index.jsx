@@ -3,7 +3,6 @@ import {
   ArrowRightIcon,
   Text,
 } from '@bufferapp/components';
-// import style from './style.css';
 
 const breadCrumbStyle = {
   alignItems: 'center',
