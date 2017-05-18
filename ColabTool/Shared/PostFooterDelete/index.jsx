@@ -3,12 +3,22 @@ import {
   Button,
   Text,
 } from '@bufferapp/components';
-import style from './style.css';
+
+const postButtonDeleteStyle = {
+  marginLeft: '0.5rem',
+};
+
+// TODO: hover
+// .post-cancel-delete:hover span {
+//   color: var(--black);
+// }
+
+/* eslint-disable react/prop-types */
 
 const renderConfirmDelete = ({
   onCancelConfirmClick,
 }) =>
-  <span className={style['post-cancel-delete']}>
+  <span style={postButtonDeleteStyle}>
     <Button onClick={onCancelConfirmClick} noStyle>
       <Text size={'small'}>Cancel</Text>
     </Button>
@@ -20,13 +30,15 @@ const renderDeleteButton = ({
   onDeleteConfirmClick,
   onDeleteClick,
 }) =>
-  <span className={style['post-button-delete']}>
+  <span style={postButtonDeleteStyle}>
     <Button onClick={isConfirmingDelete ? onDeleteConfirmClick : onDeleteClick} noStyle>
-      <Text size={'small'} color={isConfirmingDelete ? 'red' : undefined}>
+      <Text size={'small'} color={isConfirmingDelete ? 'torchRed' : undefined}>
         {isConfirmingDelete ? 'Confirm' : 'Delete'}
       </Text>
     </Button>
   </span>;
+
+/* eslint-enable react/prop-types */
 
 const PostFooterDelete = ({
   isConfirmingDelete,
