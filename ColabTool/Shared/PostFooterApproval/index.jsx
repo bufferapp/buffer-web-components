@@ -3,7 +3,18 @@ import {
   Button,
   Text,
 } from '@bufferapp/components';
-import style from './style.css';
+import {
+  borderWidth,
+} from '@bufferapp/components/style/border';
+import {
+  mystic,
+} from '@bufferapp/components/style/color';
+
+const verticalLineStyle = {
+  marginRight: '0.7rem',
+  marginLeft: '0.7rem',
+  borderLeft: `${borderWidth} solid ${mystic}`,
+};
 
 const PostFooterApproval = ({
   hasPermission,
@@ -19,27 +30,27 @@ const PostFooterApproval = ({
 
   if (isPastDue && hasPermission) {
     return (<span>
-      <span className={style['vertical-line']} />
+      <span style={verticalLineStyle} />
       <Button onClick={onRescheduleClick} noStyle>
-        <Text size={'small'} color={'blue'}>Reschedule</Text>
+        <Text size={'small'} color={'curiousBlue'}>Reschedule</Text>
       </Button>
     </span>);
   }
 
   if (manager) {
     return (<span>
-      <span className={style['vertical-line']} />
+      <span style={verticalLineStyle} />
       <Button onClick={onApproveClick} noStyle>
-        <Text size={'small'} color={'blue'}>{managerCopy}</Text>
+        <Text size={'small'} color={'curiousBlue'}>{managerCopy}</Text>
       </Button>
     </span>);
   }
 
   if (isDraftsView && hasPermission) {
     return (<span>
-      <span className={style['vertical-line']} />
+      <span style={verticalLineStyle} />
       <Button onClick={onRequestApprovalClick} noStyle>
-        <Text size={'small'} color={'blue'}> Request Approval </Text>
+        <Text size={'small'} color={'curiousBlue'}> Request Approval </Text>
       </Button>
     </span>);
   }
