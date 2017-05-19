@@ -1247,11 +1247,11 @@ exports[`Snapshots DateTimeForm default 1`] = `
     >
       <button
         disabled={false}
-        onBlur={undefined}
+        onBlur={[Function]}
         onClick={[Function]}
-        onFocus={undefined}
-        onMouseEnter={undefined}
-        onMouseLeave={undefined}
+        onFocus={[Function]}
+        onMouseEnter={[Function]}
+        onMouseLeave={[Function]}
         style={
           Object {
             "backgroundColor": "#168eea",
@@ -2438,11 +2438,11 @@ exports[`Snapshots DateTimeForm with error 1`] = `
     >
       <button
         disabled={false}
-        onBlur={undefined}
+        onBlur={[Function]}
         onClick={[Function]}
-        onFocus={undefined}
-        onMouseEnter={undefined}
-        onMouseLeave={undefined}
+        onFocus={[Function]}
+        onMouseEnter={[Function]}
+        onMouseLeave={[Function]}
         style={
           Object {
             "backgroundColor": "#168eea",
@@ -3629,11 +3629,11 @@ exports[`Snapshots DateTimeForm with some dates disabled 1`] = `
     >
       <button
         disabled={false}
-        onBlur={undefined}
+        onBlur={[Function]}
         onClick={[Function]}
-        onFocus={undefined}
-        onMouseEnter={undefined}
-        onMouseLeave={undefined}
+        onFocus={[Function]}
+        onMouseEnter={[Function]}
+        onMouseLeave={[Function]}
         style={
           Object {
             "backgroundColor": "#168eea",
@@ -4820,11 +4820,11 @@ exports[`Snapshots DateTimeForm with submitting delay 1`] = `
     >
       <button
         disabled={false}
-        onBlur={undefined}
+        onBlur={[Function]}
         onClick={[Function]}
-        onFocus={undefined}
-        onMouseEnter={undefined}
-        onMouseLeave={undefined}
+        onFocus={[Function]}
+        onMouseEnter={[Function]}
+        onMouseLeave={[Function]}
         style={
           Object {
             "backgroundColor": "#168eea",
@@ -6011,11 +6011,11 @@ exports[`Snapshots DateTimeForm with timezone label 1`] = `
     >
       <button
         disabled={false}
-        onBlur={undefined}
+        onBlur={[Function]}
         onClick={[Function]}
-        onFocus={undefined}
-        onMouseEnter={undefined}
-        onMouseLeave={undefined}
+        onFocus={[Function]}
+        onMouseEnter={[Function]}
+        onMouseLeave={[Function]}
         style={
           Object {
             "backgroundColor": "#168eea",

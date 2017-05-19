@@ -6,6 +6,7 @@ import {
   InputTime,
   Text,
 } from '@bufferapp/components';
+import HoverableFocusable from '../HoverableFocusable';
 
 const formItemStyle = {
   marginTop: '1rem',
@@ -44,12 +45,14 @@ const DateTimeForm = ({
     </div>
     { error ? renderError(error) : null }
     <div style={formItemStyle}>
-      <Button
-        onClick={handleSubmit}
-        disabled={submitting}
-      >
-          Schedule
-      </Button>
+      <HoverableFocusable>
+        <Button
+          onClick={handleSubmit}
+          disabled={submitting}
+        >
+            Schedule
+        </Button>
+      </HoverableFocusable>
     </div>
     { timezoneLabel ? renderTimezoneLabel(timezoneLabel) : null }
   </form>;
