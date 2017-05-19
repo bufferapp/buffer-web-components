@@ -9,5 +9,7 @@ import HoverableFocusableButton from './index';
 storiesOf('HoverableFocusableButton')
   .addDecorator(checkA11y)
   .add('default', () => (
-    <HoverableFocusableButton onClick={action('on-click')} />
+    <HoverableFocusableButton onClick={action('on-click')}>
+      Hoverable + Focusable
+    </HoverableFocusableButton>
   ));

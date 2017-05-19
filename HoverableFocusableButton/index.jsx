@@ -1,6 +1,56 @@
-import React from 'react';
+import React, { Component } from 'react';
+import {
+  Button,
+} from '@bufferapp/components';
 
-const HoverableFocusableButton = () =>
-  <div>HoverableFocusableButton</div>;
+export default class HoverableFocusableButton extends Component {
+  static propTypes = {
+    ...Button.propTypes,
+  }
+  constructor() {
+    super();
+    this.state = {
+      hovered: false,
+      focused: false,
+    };
+  }
 
-export default HoverableFocusableButton;
+  handleMouseEnter() {
+    this.setState({
+      hovered: true,
+    });
+  }
+
+  handleMouseLeave() {
+    this.setState({
+      hovered: false,
+    });
+  }
+
+  handleFocus() {
+    this.setState({
+      focused: true,
+    });
+  }
+
+  handleBlur() {
+    this.setState({
+      focused: false,
+    });
+  }
+
+  render() {
+    return (
+      <Button
+        hovered={this.state.hovered}
+        focused={this.state.focused}
+        onMouseEnter={() => this.handleMouseEnter()}
+        onMouseLeave={() => this.handleMouseLeave()}
+        onFocus={() => this.handleFocus()}
+        onBlur={() => this.handleBlur()}
+      >
+        {this.props.children}
+      </Button>
+    );
+  }
+}
