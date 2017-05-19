@@ -48,6 +48,7 @@ export default class HoverableFocusableButton extends Component {
         onMouseLeave={() => this.handleMouseLeave()}
         onFocus={() => this.handleFocus()}
         onBlur={() => this.handleBlur()}
+        {...this.props}
       >
         {this.props.children}
       </Button>
