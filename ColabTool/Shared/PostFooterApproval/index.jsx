@@ -101,9 +101,9 @@ PostFooterApproval.propTypes = {
 PostFooterApproval.defaultProps = {
   isPastDue: false,
   manager: false,
-  onApproveClick: () => {},
-  onRequestApprovalClick: () => {},
-  onRescheduleClick: () => {},
+  onApproveClick: undefined,
+  onRequestApprovalClick: undefined,
+  onRescheduleClick: undefined,
 };
 
 export default PostFooterApproval;

@@ -6647,7 +6647,7 @@ exports[`Snapshots ImagePost default. All drafts view. 1`] = `
                 <button
                   disabled={undefined}
                   onBlur={[Function]}
-                  onClick={[Function]}
+                  onClick={undefined}
                   onFocus={[Function]}
                   onMouseEnter={[Function]}
                   onMouseLeave={[Function]}
@@ -8607,7 +8607,7 @@ exports[`Snapshots ImagePost retweet 1`] = `
                 <button
                   disabled={undefined}
                   onBlur={[Function]}
-                  onClick={[Function]}
+                  onClick={undefined}
                   onFocus={[Function]}
                   onMouseEnter={[Function]}
                   onMouseLeave={[Function]}
@@ -9048,7 +9048,7 @@ exports[`Snapshots ImagePost square image 1`] = `
                 <button
                   disabled={undefined}
                   onBlur={[Function]}
-                  onClick={[Function]}
+                  onClick={undefined}
                   onFocus={[Function]}
                   onMouseEnter={[Function]}
                   onMouseLeave={[Function]}
@@ -9523,7 +9523,7 @@ exports[`Snapshots ImagePost tag 1`] = `
                 <button
                   disabled={undefined}
                   onBlur={[Function]}
-                  onClick={[Function]}
+                  onClick={undefined}
                   onFocus={[Function]}
                   onMouseEnter={[Function]}
                   onMouseLeave={[Function]}
@@ -9964,7 +9964,7 @@ exports[`Snapshots ImagePost tall image 1`] = `
                 <button
                   disabled={undefined}
                   onBlur={[Function]}
-                  onClick={[Function]}
+                  onClick={undefined}
                   onFocus={[Function]}
                   onMouseEnter={[Function]}
                   onMouseLeave={[Function]}
@@ -10405,7 +10405,7 @@ exports[`Snapshots ImagePost wide image 1`] = `
                 <button
                   disabled={undefined}
                   onBlur={[Function]}
-                  onClick={[Function]}
+                  onClick={undefined}
                   onFocus={[Function]}
                   onMouseEnter={[Function]}
                   onMouseLeave={[Function]}
@@ -14762,7 +14762,7 @@ exports[`Snapshots MultipleImagesPost default. All drafts view. 1`] = `
                 <button
                   disabled={undefined}
                   onBlur={[Function]}
-                  onClick={[Function]}
+                  onClick={undefined}
                   onFocus={[Function]}
                   onMouseEnter={[Function]}
                   onMouseLeave={[Function]}
@@ -16672,7 +16672,7 @@ exports[`Snapshots Post default 1`] = `
                 <button
                   disabled={undefined}
                   onBlur={[Function]}
-                  onClick={[Function]}
+                  onClick={undefined}
                   onFocus={[Function]}
                   onMouseEnter={[Function]}
                   onMouseLeave={[Function]}
@@ -17108,7 +17108,7 @@ exports[`Snapshots Post isConfirmingDelete 1`] = `
                 <button
                   disabled={undefined}
                   onBlur={[Function]}
-                  onClick={[Function]}
+                  onClick={undefined}
                   onFocus={[Function]}
                   onMouseEnter={[Function]}
                   onMouseLeave={[Function]}
@@ -19483,7 +19483,7 @@ exports[`Snapshots Post retweet 1`] = `
                 <button
                   disabled={undefined}
                   onBlur={[Function]}
-                  onClick={[Function]}
+                  onClick={undefined}
                   onFocus={[Function]}
                   onMouseEnter={[Function]}
                   onMouseLeave={[Function]}
@@ -19987,7 +19987,7 @@ exports[`Snapshots Post retweet with comment 1`] = `
                 <button
                   disabled={undefined}
                   onBlur={[Function]}
-                  onClick={[Function]}
+                  onClick={undefined}
                   onFocus={[Function]}
                   onMouseEnter={[Function]}
                   onMouseLeave={[Function]}
@@ -22808,7 +22808,7 @@ exports[`Snapshots PostFooter drafts view: not manager past due 1`] = `
           <button
             disabled={undefined}
             onBlur={[Function]}
-            onClick={[Function]}
+            onClick={undefined}
             onFocus={[Function]}
             onMouseEnter={[Function]}
             onMouseLeave={[Function]}
@@ -23328,7 +23328,7 @@ exports[`Snapshots PostFooter isConfirmingDelete 1`] = `
           <button
             disabled={undefined}
             onBlur={[Function]}
-            onClick={[Function]}
+            onClick={undefined}
             onFocus={[Function]}
             onMouseEnter={[Function]}
             onMouseLeave={[Function]}
@@ -34365,7 +34365,7 @@ exports[`Snapshots VideoPost default. All drafts view. 1`] = `
                 <button
                   disabled={undefined}
                   onBlur={[Function]}
-                  onClick={[Function]}
+                  onClick={undefined}
                   onFocus={[Function]}
                   onMouseEnter={[Function]}
                   onMouseLeave={[Function]}
@@ -36495,7 +36495,7 @@ exports[`Snapshots VideoPost retweet 1`] = `
                 <button
                   disabled={undefined}
                   onBlur={[Function]}
-                  onClick={[Function]}
+                  onClick={undefined}
                   onFocus={[Function]}
                   onMouseEnter={[Function]}
                   onMouseLeave={[Function]}
@@ -36970,7 +36970,7 @@ exports[`Snapshots VideoPost square image 1`] = `
                 <button
                   disabled={undefined}
                   onBlur={[Function]}
-                  onClick={[Function]}
+                  onClick={undefined}
                   onFocus={[Function]}
                   onMouseEnter={[Function]}
                   onMouseLeave={[Function]}
@@ -37445,7 +37445,7 @@ exports[`Snapshots VideoPost tall image 1`] = `
                 <button
                   disabled={undefined}
                   onBlur={[Function]}
-                  onClick={[Function]}
+                  onClick={undefined}
                   onFocus={[Function]}
                   onMouseEnter={[Function]}
                   onMouseLeave={[Function]}
@@ -37920,7 +37920,7 @@ exports[`Snapshots VideoPost wide image 1`] = `
                 <button
                   disabled={undefined}
                   onBlur={[Function]}
-                  onClick={[Function]}
+                  onClick={undefined}
                   onFocus={[Function]}
                   onMouseEnter={[Function]}
                   onMouseLeave={[Function]}
