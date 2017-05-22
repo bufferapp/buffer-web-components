@@ -1,0 +1,8 @@
+@import '@bufferapp/components/variables.css';
+
+.column {
+  margin-right: -1px;
+  text-align: center;
+  border-right: var(--border-width) solid var(--mystic);
+  flex-grow: 1;
+}
