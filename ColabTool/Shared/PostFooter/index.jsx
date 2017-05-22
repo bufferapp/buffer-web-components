@@ -13,6 +13,8 @@ import {
 } from '@bufferapp/components/style/color';
 import PostFooterDelete from '../PostFooterDelete';
 import PostFooterApproval from '../PostFooterApproval';
+import HoverableText from '../../../HoverableText';
+import HoverableFocusable from '../../../HoverableFocusable';
 
 const postDetailsStyle = {
   display: 'flex',
@@ -53,18 +55,6 @@ const verticalLineStyle = {
   borderLeft: `${borderWidth} solid ${mystic}`,
 };
 
-// TODO: hover
-// .post-button-last:hover span,
-// .post-button:hover span {
-//   color: var(--black);
-// }
-//
-// .post-button-last:hover svg g,
-// .post-button:hover svg g {
-//   fill: var(--black);
-// }
-
-
 /* eslint-disable react/prop-types */
 
 const renderEdit = ({
@@ -78,9 +68,17 @@ const renderEdit = ({
 
   return (
     <span style={postButtonEdit}>
-      <Button onClick={onEditClick} noStyle>
-        <Text size={'small'}>Edit</Text>
-      </Button>
+      <HoverableFocusable>
+        <Button onClick={onEditClick} noStyle>
+          <HoverableFocusable>
+            <HoverableText
+              size={'small'}
+            >
+              Edit
+            </HoverableText>
+          </HoverableFocusable>
+        </Button>
+      </HoverableFocusable>
     </span>
   );
 };
@@ -96,9 +94,19 @@ const renderMoveToDrafts = ({
 
   return (<span>
     <span style={verticalLineStyle} />
-    <Button onClick={onMoveToDraftsClick} noStyle>
-      <Text size={'small'} color={'curiousBlue'}> Move to Drafts </Text>
-    </Button>
+    <HoverableFocusable>
+      <Button onClick={onMoveToDraftsClick} noStyle>
+        <HoverableFocusable>
+          <HoverableText
+            size={'small'}
+            color={'curiousBlue'}
+            hoverColor={'toryBlue'}
+          >
+            Move to Drafts
+          </HoverableText>
+        </HoverableFocusable>
+      </Button>
+    </HoverableFocusable>
   </span>);
 };
 
