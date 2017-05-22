@@ -16,11 +16,6 @@
   flex-grow: 1;
 }
 
-.tableHeader {
-  padding: 0.5rem;
-  border-bottom: var(--border-width) solid var(--mystic);
-}
-
 .tableCell {
   padding-top: 0.5rem;
   padding-bottom: 0.5rem;

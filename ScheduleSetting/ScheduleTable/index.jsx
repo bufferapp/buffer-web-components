@@ -3,6 +3,7 @@ import {
   Text,
 } from '@bufferapp/components';
 import style from './style.css';
+import ScheduleTableHeader from './ScheduleTableHeader';
 
 const ScheduleTable = ({
   day,
@@ -14,10 +15,10 @@ const ScheduleTable = ({
           postingTimesTotal,
         }) =>
           <div className={style.tableColumn}>
-            <div className={style.tableHeader}>
-              <Text color={'outerSpace'} size={'small'} weight={'bold'}>{dayName}</Text><br />
-              <Text size={'small'}>{postingTimesTotal} Posting Times</Text>
-            </div>
+            <ScheduleTableHeader
+              dayName={dayName}
+              postingTimesTotal={postingTimesTotal}
+            />
             <div className={style.tableCell}>
               <Text size={'small'}>09:21</Text>
             </div>
