@@ -1,0 +1,27 @@
+@import '@bufferapp/components/variables.css';
+
+.table {
+  display: flex;
+  border: var(--border-width) solid var(--mystic);
+  border-radius: var(--border-radius);
+}
+
+.table .tableColumn:nth-last-child(1) {
+  border-right: 0;
+}
+
+.tableColumn {
+  text-align: center;
+  border-right: var(--border-width) solid var(--mystic);
+  flex-grow: 1;
+}
+
+.tableHeader {
+  padding: 0.5rem;
+  border-bottom: var(--border-width) solid var(--mystic);
+}
+
+.tableCell {
+  padding-top: 0.5rem;
+  padding-bottom: 0.5rem;
+}
