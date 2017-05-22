@@ -1,7 +1,6 @@
 import React, { PropTypes } from 'react';
 import {
   Button,
-  Text,
 } from '@bufferapp/components';
 import {
   borderWidth,
@@ -9,6 +8,8 @@ import {
 import {
   mystic,
 } from '@bufferapp/components/style/color';
+import HoverableText from '../../../HoverableText';
+import HoverableFocusable from '../../../HoverableFocusable';
 
 const verticalLineStyle = {
   marginRight: '0.7rem',
@@ -31,27 +32,57 @@ const PostFooterApproval = ({
   if (isPastDue && hasPermission) {
     return (<span>
       <span style={verticalLineStyle} />
-      <Button onClick={onRescheduleClick} noStyle>
-        <Text size={'small'} color={'curiousBlue'}>Reschedule</Text>
-      </Button>
+      <HoverableFocusable>
+        <Button onClick={onRescheduleClick} noStyle>
+          <HoverableFocusable>
+            <HoverableText
+              size={'small'}
+              color={'curiousBlue'}
+              hoverColor={'toryBlue'}
+            >
+              Reschedule
+            </HoverableText>
+          </HoverableFocusable>
+        </Button>
+      </HoverableFocusable>
     </span>);
   }
 
   if (manager) {
     return (<span>
       <span style={verticalLineStyle} />
-      <Button onClick={onApproveClick} noStyle>
-        <Text size={'small'} color={'curiousBlue'}>{managerCopy}</Text>
-      </Button>
+      <HoverableFocusable>
+        <Button onClick={onApproveClick} noStyle>
+          <HoverableFocusable>
+            <HoverableText
+              size={'small'}
+              color={'curiousBlue'}
+              hoverColor={'toryBlue'}
+            >
+              {managerCopy}
+            </HoverableText>
+          </HoverableFocusable>
+        </Button>
+      </HoverableFocusable>
     </span>);
   }
 
   if (isDraftsView && hasPermission) {
     return (<span>
       <span style={verticalLineStyle} />
-      <Button onClick={onRequestApprovalClick} noStyle>
-        <Text size={'small'} color={'curiousBlue'}> Request Approval </Text>
-      </Button>
+      <HoverableFocusable>
+        <Button onClick={onRequestApprovalClick} noStyle>
+          <HoverableFocusable>
+            <HoverableText
+              size={'small'}
+              color={'curiousBlue'}
+              hoverColor={'toryBlue'}
+            >
+              Request Approval
+            </HoverableText>
+          </HoverableFocusable>
+        </Button>
+      </HoverableFocusable>
     </span>);
   }
   return null;
@@ -63,12 +94,16 @@ PostFooterApproval.propTypes = {
   onApproveClick: PropTypes.func,
   onRequestApprovalClick: PropTypes.func,
   onRescheduleClick: PropTypes.func,
-  manager: PropTypes.bool,
+  manager: PropTypes.bool.isRequired,
   view: PropTypes.string.isRequired,
 };
 
 PostFooterApproval.defaultProps = {
   isPastDue: false,
+  manager: false,
+  onApproveClick: () => {},
+  onRequestApprovalClick: () => {},
+  onRescheduleClick: () => {},
 };
 
 export default PostFooterApproval;
