@@ -6,31 +6,31 @@ import Schedule from './index';
 const days = [
   {
     dayName: 'Monday',
-    postingTimes: '5 Posting Times',
+    postingTimesTotal: 5,
   },
   {
     dayName: 'Tuesday',
-    postingTimes: '4 Posting Times',
+    postingTimesTotal: 4,
   },
   {
     dayName: 'Wednesday',
-    postingTimes: '5 Posting Times',
+    postingTimesTotal: 5,
   },
   {
     dayName: 'Thursday',
-    postingTimes: '6 Posting Times',
+    postingTimesTotal: 6,
   },
   {
     dayName: 'Friday',
-    postingTimes: '9 Posting Times',
+    postingTimesTotal: 9,
   },
   {
     dayName: 'Saturday',
-    postingTimes: '2 Posting Times',
+    postingTimesTotal: 2,
   },
   {
     dayName: 'Sunday',
-    postingTimes: '3 Posting Times',
+    postingTimesTotal: 3,
   },
 ];
 
