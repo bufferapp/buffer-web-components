@@ -14,43 +14,37 @@ const times = [
 const days = [
   {
     dayName: 'Monday',
-    postingTimesTotal: 5,
-    times: [
-      '09:21',
-      '11:55',
-      '14:12',
-      '16:25',
-      '20:10',
-    ],
+    postingTimesTotal: times.length,
+    times,
   },
   {
     dayName: 'Tuesday',
-    postingTimesTotal: 4,
+    postingTimesTotal: times.length,
     times,
   },
   {
     dayName: 'Wednesday',
-    postingTimesTotal: 5,
+    postingTimesTotal: times.length,
     times,
   },
   {
     dayName: 'Thursday',
-    postingTimesTotal: 6,
+    postingTimesTotal: times.length,
     times,
   },
   {
     dayName: 'Friday',
-    postingTimesTotal: 9,
+    postingTimesTotal: times.length,
     times,
   },
   {
     dayName: 'Saturday',
-    postingTimesTotal: 2,
+    postingTimesTotal: times.length,
     times,
   },
   {
     dayName: 'Sunday',
-    postingTimesTotal: 3,
+    postingTimesTotal: times.length,
     times,
   },
 ];
