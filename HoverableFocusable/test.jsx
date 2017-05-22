@@ -5,7 +5,7 @@ import {
 } from '@bufferapp/components';
 import HoverableFocusable from './index';
 
-describe('DateTimeForm', () => {
+describe('HoverableFocusable', () => {
   it('should toggle hovered prop when mouseEnter and mouseLeave are triggered', () => {
     const wrapper = mount(
       <HoverableFocusable>
