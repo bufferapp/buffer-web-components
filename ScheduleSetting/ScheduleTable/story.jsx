@@ -34,7 +34,7 @@ const days = [
   },
 ];
 
-storiesOf('Schedule')
+storiesOf('ScheduleTable')
   .addDecorator(checkA11y)
   .add('default', () => (
     <ScheduleTable day={days} />
