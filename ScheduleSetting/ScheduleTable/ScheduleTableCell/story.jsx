@@ -9,4 +9,7 @@ storiesOf('ScheduleTableCell')
   .addDecorator(checkA11y)
   .add('default', () => (
     <ScheduleTableCell time={time} />
+  ))
+  .add('isHover', () => (
+    <ScheduleTableCell isHover time={time} />
   ));

@@ -6,14 +6,30 @@ import style from './style.css';
 
 const ScheduleTableCell = ({
   time,
-}) => (
-  <div className={style.cell}>
-    <Text size={'small'}>{time}</Text>
-  </div>
-);
+  isHover,
+}) => {
+  if (isHover) {
+    return (
+      <div className={style.cellHover}>
+        <Text size={'small'}>{time}</Text>
+      </div>
+    );
+  }
+
+  return (
+    <div className={style.cell}>
+      <Text size={'small'}>{time}</Text>
+    </div>
+  );
+};
+
+ScheduleTableCell.defaultProps = {
+  isHover: false,
+};
 
 ScheduleTableCell.propTypes = {
   time: PropTypes.string.isRequired,
+  isHover: PropTypes.bool,
 };
 
 export default ScheduleTableCell;
