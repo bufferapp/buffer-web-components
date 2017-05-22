@@ -15,11 +15,13 @@ const renderConfirmDelete = ({
   onCancelConfirmClick,
 }) =>
   <span style={postButtonDeleteStyle}>
-    <Button onClick={onCancelConfirmClick} noStyle>
-      <HoverableFocusable>
-        <HoverableText size={'small'}>Cancel</HoverableText>
-      </HoverableFocusable>
-    </Button>
+    <HoverableFocusable>
+      <Button onClick={onCancelConfirmClick} noStyle>
+        <HoverableFocusable>
+          <HoverableText size={'small'}>Cancel</HoverableText>
+        </HoverableFocusable>
+      </Button>
+    </HoverableFocusable>
   </span>;
 
 
@@ -29,16 +31,18 @@ const renderDeleteButton = ({
   onDeleteClick,
 }) =>
   <span style={postButtonDeleteStyle}>
-    <Button onClick={isConfirmingDelete ? onDeleteConfirmClick : onDeleteClick} noStyle>
-      <HoverableFocusable>
-        <HoverableText
-          color={isConfirmingDelete ? 'torchRed' : undefined}
-          size={'small'}
-        >
-          {isConfirmingDelete ? 'Confirm' : 'Delete'}
-        </HoverableText>
-      </HoverableFocusable>
-    </Button>
+    <HoverableFocusable>
+      <Button onClick={isConfirmingDelete ? onDeleteConfirmClick : onDeleteClick} noStyle>
+        <HoverableFocusable>
+          <HoverableText
+            color={isConfirmingDelete ? 'torchRed' : undefined}
+            size={'small'}
+          >
+            {isConfirmingDelete ? 'Confirm' : 'Delete'}
+          </HoverableText>
+        </HoverableFocusable>
+      </Button>
+    </HoverableFocusable>
   </span>;
 
 /* eslint-enable react/prop-types */
