@@ -21,10 +21,6 @@
   border-bottom: var(--border-width) solid var(--mystic);
 }
 
-.statusOn {
-  color: var(--shamrock);
-}
-
 .tableCell {
   padding-top: 0.5rem;
   padding-bottom: 0.5rem;

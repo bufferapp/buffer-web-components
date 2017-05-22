@@ -11,12 +11,12 @@ const Schedule = ({
     {
       day.map(({
           dayName,
-          postingTimes,
+          postingTimesTotal,
         }) =>
           <div className={style.tableColumn}>
             <div className={style.tableHeader}>
-              <span className={style.statusOn}>●</span> <Text color={'outerSpace'} size={'small'} weight={'bold'}>{dayName}</Text><br />
-              <Text size={'small'}>{postingTimes}</Text>
+              <Text color={'outerSpace'} size={'small'} weight={'bold'}>{dayName}</Text><br />
+              <Text size={'small'}>{postingTimesTotal} Posting Times</Text>
             </div>
             <div className={style.tableCell}>
               <Text size={'small'}>09:21</Text>
@@ -42,7 +42,7 @@ const Schedule = ({
 Schedule.propTypes = {
   day: PropTypes.shape({
     dayName: PropTypes.string,
-    postingTimes: PropTypes.string,
+    postingTimesTotal: PropTypes.number,
   }).isRequired,
 };
 
