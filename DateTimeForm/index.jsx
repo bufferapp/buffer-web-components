@@ -20,7 +20,7 @@ const renderTimezoneLabel = timezoneLabel =>
 
 const renderError = error =>
   <div style={formItemStyle}>
-    <Text color={'red'}>{error}</Text>
+    <Text color={'torchRed'}>{error}</Text>
   </div>;
 
 const DateTimeForm = ({
