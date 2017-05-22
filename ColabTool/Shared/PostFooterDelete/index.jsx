@@ -1,17 +1,13 @@
 import React, { PropTypes } from 'react';
 import {
   Button,
-  Text,
 } from '@bufferapp/components';
+import HoverableText from '../../../HoverableText';
+import HoverableFocusable from '../../../HoverableFocusable';
 
 const postButtonDeleteStyle = {
   marginLeft: '0.5rem',
 };
-
-// TODO: hover
-// .post-cancel-delete:hover span {
-//   color: var(--black);
-// }
 
 /* eslint-disable react/prop-types */
 
@@ -20,7 +16,9 @@ const renderConfirmDelete = ({
 }) =>
   <span style={postButtonDeleteStyle}>
     <Button onClick={onCancelConfirmClick} noStyle>
-      <Text size={'small'}>Cancel</Text>
+      <HoverableFocusable>
+        <HoverableText size={'small'}>Cancel</HoverableText>
+      </HoverableFocusable>
     </Button>
   </span>;
 
@@ -32,9 +30,14 @@ const renderDeleteButton = ({
 }) =>
   <span style={postButtonDeleteStyle}>
     <Button onClick={isConfirmingDelete ? onDeleteConfirmClick : onDeleteClick} noStyle>
-      <Text size={'small'} color={isConfirmingDelete ? 'torchRed' : undefined}>
-        {isConfirmingDelete ? 'Confirm' : 'Delete'}
-      </Text>
+      <HoverableFocusable>
+        <HoverableText
+          color={isConfirmingDelete ? 'torchRed' : undefined}
+          size={'small'}
+        >
+          {isConfirmingDelete ? 'Confirm' : 'Delete'}
+        </HoverableText>
+      </HoverableFocusable>
     </Button>
   </span>;
 
