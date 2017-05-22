@@ -89,7 +89,6 @@ const renderIcon = isPastDue => (isPastDue ? <WarningIcon color={'torchRed'} /> 
 
 const renderMoveToDrafts = ({
   hasPermission,
-  manager,
   onMoveToDraftsClick,
   view,
 }) => {
