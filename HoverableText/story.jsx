@@ -9,12 +9,17 @@ import HoverableText from './index';
 storiesOf('HoverableText')
   .addDecorator(checkA11y)
   .add('default', () => (
-    <HoverableText>
+    <HoverableText
+      onMouseEnter={action('on-mouse-enter')}
+      onMouseLeave={action('on-mouse-leave')}
+    >
       Hoverable Text!
     </HoverableText>
   ))
   .add('size = small', () => (
     <HoverableText
+      onMouseEnter={action('on-mouse-enter')}
+      onMouseLeave={action('on-mouse-leave')}
       size={'small'}
     >
       Hoverable Text!
@@ -22,6 +27,8 @@ storiesOf('HoverableText')
   ))
   .add('color = torchRed', () => (
     <HoverableText
+      onMouseEnter={action('on-mouse-enter')}
+      onMouseLeave={action('on-mouse-leave')}
       color={'torchRed'}
     >
       Hoverable Text!
@@ -29,6 +36,8 @@ storiesOf('HoverableText')
   ))
   .add('hovered + hoverColor = curiousBlue', () => (
     <HoverableText
+      onMouseEnter={action('on-mouse-enter')}
+      onMouseLeave={action('on-mouse-leave')}
       hoverColor={'curiousBlue'}
       hovered
     >

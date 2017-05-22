@@ -27,14 +27,17 @@ const HoverableText = ({
 
 HoverableText.propTypes = {
   ...Text.propTypes,
-  hovered: PropTypes.bool.isRequired,
+  hovered: PropTypes.bool,
   hoverColor: Text.propTypes.color,
-  onMouseEnter: PropTypes.func.isRequired,
-  onMouseLeave: PropTypes.func.isRequired,
+  onMouseEnter: PropTypes.func,
+  onMouseLeave: PropTypes.func,
 };
 
 HoverableText.defaultProps = {
   hoverColor: 'black',
+  hovered: false,
+  onMouseEnter: () => {},
+  onMouseLeave: () => {},
 };
 
 export default HoverableText;
