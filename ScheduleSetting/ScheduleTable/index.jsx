@@ -9,19 +9,19 @@ const ScheduleTable = ({
   <div className={style.table}>
     {
       day.map(({
-          dayName,
-          postingTimesTotal,
-          times,
-        }) =>
-          <div className={style.tableColumn}>
-            <ScheduleTableHeader
-              dayName={dayName}
-              postingTimesTotal={postingTimesTotal}
-            />
-            {
-              times.map(individualTime => <ScheduleTableCell time={individualTime} />)
-            }
-          </div>,
+        dayName,
+        postingTimesTotal,
+        times,
+      }) =>
+        <div className={style.tableColumn}>
+          <ScheduleTableHeader
+            dayName={dayName}
+            postingTimesTotal={postingTimesTotal}
+          />
+          {
+            times.map(individualTime => <ScheduleTableCell time={individualTime} />)
+          }
+        </div>,
       )
     }
   </div>
