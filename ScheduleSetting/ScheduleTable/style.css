@@ -1,8 +1,0 @@
-@import '@bufferapp/components/variables.css';
-
-.table {
-  display: flex;
-  overflow: hidden;
-  border: var(--border-width) solid var(--mystic);
-  border-radius: var(--border-radius);
-}
