@@ -1247,11 +1247,11 @@ exports[`Snapshots DateTimeForm default 1`] = `
     >
       <button
         disabled={false}
-        onBlur={[Function]}
+        onBlur={undefined}
         onClick={[Function]}
-        onFocus={[Function]}
-        onMouseEnter={[Function]}
-        onMouseLeave={[Function]}
+        onFocus={undefined}
+        onMouseEnter={undefined}
+        onMouseLeave={undefined}
         style={
           Object {
             "backgroundColor": "#168eea",
@@ -2438,11 +2438,11 @@ exports[`Snapshots DateTimeForm with error 1`] = `
     >
       <button
         disabled={false}
-        onBlur={[Function]}
+        onBlur={undefined}
         onClick={[Function]}
-        onFocus={[Function]}
-        onMouseEnter={[Function]}
-        onMouseLeave={[Function]}
+        onFocus={undefined}
+        onMouseEnter={undefined}
+        onMouseLeave={undefined}
         style={
           Object {
             "backgroundColor": "#168eea",
@@ -3629,11 +3629,11 @@ exports[`Snapshots DateTimeForm with some dates disabled 1`] = `
     >
       <button
         disabled={false}
-        onBlur={[Function]}
+        onBlur={undefined}
         onClick={[Function]}
-        onFocus={[Function]}
-        onMouseEnter={[Function]}
-        onMouseLeave={[Function]}
+        onFocus={undefined}
+        onMouseEnter={undefined}
+        onMouseLeave={undefined}
         style={
           Object {
             "backgroundColor": "#168eea",
@@ -4820,11 +4820,11 @@ exports[`Snapshots DateTimeForm with submitting delay 1`] = `
     >
       <button
         disabled={false}
-        onBlur={[Function]}
+        onBlur={undefined}
         onClick={[Function]}
-        onFocus={[Function]}
-        onMouseEnter={[Function]}
-        onMouseLeave={[Function]}
+        onFocus={undefined}
+        onMouseEnter={undefined}
+        onMouseLeave={undefined}
         style={
           Object {
             "backgroundColor": "#168eea",
@@ -6011,11 +6011,11 @@ exports[`Snapshots DateTimeForm with timezone label 1`] = `
     >
       <button
         disabled={false}
-        onBlur={[Function]}
+        onBlur={undefined}
         onClick={[Function]}
-        onFocus={[Function]}
-        onMouseEnter={[Function]}
-        onMouseLeave={[Function]}
+        onFocus={undefined}
+        onMouseEnter={undefined}
+        onMouseLeave={undefined}
         style={
           Object {
             "backgroundColor": "#168eea",
@@ -6059,172 +6059,6 @@ exports[`Snapshots DateTimeForm with timezone label 1`] = `
       </span>
     </div>
   </form>
-</span>
-`;
-
-exports[`Snapshots HoverableButton default 1`] = `
-<span>
-  <button
-    disabled={undefined}
-    onBlur={[Function]}
-    onClick={undefined}
-    onFocus={[Function]}
-    onMouseEnter={[Function]}
-    onMouseLeave={[Function]}
-    style={
-      Object {
-        "backgroundColor": "#168eea",
-        "border": "0.063rem solid transparent",
-        "borderRadius": "2rem",
-        "color": "#fff",
-        "cursor": "pointer",
-        "display": "inline-block",
-        "fontFamily": "\\"Open Sans\\" sans-serif",
-        "fontSize": "0.8rem",
-        "fontWeight": 400,
-        "margin": "0",
-        "outline": "none",
-        "padding": "0.5rem 2rem",
-        "transition": "background-color 0.1s linear",
-      }
-    }
-  >
-    Hoverable Button!
-  </button>
-</span>
-`;
-
-exports[`Snapshots HoverableButton with text that changes text on hover 1`] = `
-<span>
-  <button
-    disabled={undefined}
-    onBlur={[Function]}
-    onClick={undefined}
-    onFocus={[Function]}
-    onMouseEnter={[Function]}
-    onMouseLeave={[Function]}
-    style={
-      Object {
-        "background": "none",
-        "backgroundColor": "unset",
-        "border": "none",
-        "borderRadius": "unset",
-        "color": "unset",
-        "cursor": "pointer",
-        "display": "unset",
-        "fontFamily": "unset",
-        "fontSize": "unset",
-        "fontWeight": "unset",
-        "margin": "unset",
-        "outline": "none",
-        "padding": 0,
-        "transition": "unset",
-      }
-    }
-  >
-    <span
-      onMouseEnter={undefined}
-      onMouseLeave={undefined}
-    >
-      <span
-        style={
-          Object {
-            "color": "#59626a",
-            "fontFamily": "\\"Open Sans\\" sans-serif",
-            "fontSize": "1rem",
-            "fontWeight": 400,
-          }
-        }
-      >
-        Hover And This Changes Color
-      </span>
-    </span>
-  </button>
-</span>
-`;
-
-exports[`Snapshots HoverableFocusable with Button 1`] = `
-<span>
-  <button
-    disabled={undefined}
-    onBlur={[Function]}
-    onClick={[Function]}
-    onFocus={[Function]}
-    onMouseEnter={[Function]}
-    onMouseLeave={[Function]}
-    style={
-      Object {
-        "backgroundColor": "#168eea",
-        "border": "0.063rem solid transparent",
-        "borderRadius": "2rem",
-        "color": "#fff",
-        "cursor": "pointer",
-        "display": "inline-block",
-        "fontFamily": "\\"Open Sans\\" sans-serif",
-        "fontSize": "0.8rem",
-        "fontWeight": 400,
-        "margin": "0",
-        "outline": "none",
-        "padding": "0.5rem 2rem",
-        "transition": "background-color 0.1s linear",
-      }
-    }
-  >
-    Hoverable + Focusable
-  </button>
-</span>
-`;
-
-exports[`Snapshots HoverableFocusable with Link 1`] = `
-<span>
-  <a
-    href="https://buffer.com"
-    onBlur={[Function]}
-    onFocus={[Function]}
-    onMouseEnter={[Function]}
-    onMouseLeave={[Function]}
-    style={
-      Object {
-        "color": "#168eea",
-      }
-    }
-    target="_self"
-  >
-    Hoverable + Focusable Link
-  </a>
-</span>
-`;
-
-exports[`Snapshots HoverableFocusable with warning Button 1`] = `
-<span>
-  <button
-    disabled={undefined}
-    onBlur={[Function]}
-    onClick={[Function]}
-    onFocus={[Function]}
-    onMouseEnter={[Function]}
-    onMouseLeave={[Function]}
-    style={
-      Object {
-        "backgroundColor": "transparent",
-        "border": "0.063rem solid transparent",
-        "borderColor": "#ff1e1e",
-        "borderRadius": "2rem",
-        "color": "#323b43",
-        "cursor": "pointer",
-        "display": "inline-block",
-        "fontFamily": "\\"Open Sans\\" sans-serif",
-        "fontSize": "0.8rem",
-        "fontWeight": 400,
-        "margin": "0",
-        "outline": "none",
-        "padding": "0.5rem 2rem",
-        "transition": "background-color 0.1s linear",
-      }
-    }
-  >
-    Danger!
-  </button>
 </span>
 `;
 
@@ -6580,11 +6414,11 @@ exports[`Snapshots ImagePost default. All drafts view. 1`] = `
                 >
                   <button
                     disabled={undefined}
-                    onBlur={[Function]}
+                    onBlur={undefined}
                     onClick={[Function]}
-                    onFocus={[Function]}
-                    onMouseEnter={[Function]}
-                    onMouseLeave={[Function]}
+                    onFocus={undefined}
+                    onMouseEnter={undefined}
+                    onMouseLeave={undefined}
                     style={
                       Object {
                         "background": "none",
@@ -6633,11 +6467,11 @@ exports[`Snapshots ImagePost default. All drafts view. 1`] = `
               >
                 <button
                   disabled={undefined}
-                  onBlur={[Function]}
+                  onBlur={undefined}
                   onClick={[Function]}
-                  onFocus={[Function]}
-                  onMouseEnter={[Function]}
-                  onMouseLeave={[Function]}
+                  onFocus={undefined}
+                  onMouseEnter={undefined}
+                  onMouseLeave={undefined}
                   style={
                     Object {
                       "background": "none",
@@ -6688,11 +6522,11 @@ exports[`Snapshots ImagePost default. All drafts view. 1`] = `
                 />
                 <button
                   disabled={undefined}
-                  onBlur={[Function]}
+                  onBlur={undefined}
                   onClick={undefined}
-                  onFocus={[Function]}
-                  onMouseEnter={[Function]}
-                  onMouseLeave={[Function]}
+                  onFocus={undefined}
+                  onMouseEnter={undefined}
+                  onMouseLeave={undefined}
                   style={
                     Object {
                       "background": "none",
@@ -6982,11 +6816,11 @@ exports[`Snapshots ImagePost manager 1`] = `
                 >
                   <button
                     disabled={undefined}
-                    onBlur={[Function]}
+                    onBlur={undefined}
                     onClick={[Function]}
-                    onFocus={[Function]}
-                    onMouseEnter={[Function]}
-                    onMouseLeave={[Function]}
+                    onFocus={undefined}
+                    onMouseEnter={undefined}
+                    onMouseLeave={undefined}
                     style={
                       Object {
                         "background": "none",
@@ -7035,11 +6869,11 @@ exports[`Snapshots ImagePost manager 1`] = `
               >
                 <button
                   disabled={undefined}
-                  onBlur={[Function]}
+                  onBlur={undefined}
                   onClick={[Function]}
-                  onFocus={[Function]}
-                  onMouseEnter={[Function]}
-                  onMouseLeave={[Function]}
+                  onFocus={undefined}
+                  onMouseEnter={undefined}
+                  onMouseLeave={undefined}
                   style={
                     Object {
                       "background": "none",
@@ -7090,11 +6924,11 @@ exports[`Snapshots ImagePost manager 1`] = `
                 />
                 <button
                   disabled={undefined}
-                  onBlur={[Function]}
+                  onBlur={undefined}
                   onClick={[Function]}
-                  onFocus={[Function]}
-                  onMouseEnter={[Function]}
-                  onMouseLeave={[Function]}
+                  onFocus={undefined}
+                  onMouseEnter={undefined}
+                  onMouseLeave={undefined}
                   style={
                     Object {
                       "background": "none",
@@ -7660,11 +7494,11 @@ exports[`Snapshots ImagePost past due 1`] = `
                 >
                   <button
                     disabled={undefined}
-                    onBlur={[Function]}
+                    onBlur={undefined}
                     onClick={[Function]}
-                    onFocus={[Function]}
-                    onMouseEnter={[Function]}
-                    onMouseLeave={[Function]}
+                    onFocus={undefined}
+                    onMouseEnter={undefined}
+                    onMouseLeave={undefined}
                     style={
                       Object {
                         "background": "none",
@@ -7713,11 +7547,11 @@ exports[`Snapshots ImagePost past due 1`] = `
               >
                 <button
                   disabled={undefined}
-                  onBlur={[Function]}
+                  onBlur={undefined}
                   onClick={[Function]}
-                  onFocus={[Function]}
-                  onMouseEnter={[Function]}
-                  onMouseLeave={[Function]}
+                  onFocus={undefined}
+                  onMouseEnter={undefined}
+                  onMouseLeave={undefined}
                   style={
                     Object {
                       "background": "none",
@@ -7768,11 +7602,11 @@ exports[`Snapshots ImagePost past due 1`] = `
                 />
                 <button
                   disabled={undefined}
-                  onBlur={[Function]}
+                  onBlur={undefined}
                   onClick={[Function]}
-                  onFocus={[Function]}
-                  onMouseEnter={[Function]}
-                  onMouseLeave={[Function]}
+                  onFocus={undefined}
+                  onMouseEnter={undefined}
+                  onMouseLeave={undefined}
                   style={
                     Object {
                       "background": "none",
@@ -8423,11 +8257,11 @@ exports[`Snapshots ImagePost retweet 1`] = `
                 >
                   <button
                     disabled={undefined}
-                    onBlur={[Function]}
+                    onBlur={undefined}
                     onClick={[Function]}
-                    onFocus={[Function]}
-                    onMouseEnter={[Function]}
-                    onMouseLeave={[Function]}
+                    onFocus={undefined}
+                    onMouseEnter={undefined}
+                    onMouseLeave={undefined}
                     style={
                       Object {
                         "background": "none",
@@ -8476,11 +8310,11 @@ exports[`Snapshots ImagePost retweet 1`] = `
               >
                 <button
                   disabled={undefined}
-                  onBlur={[Function]}
+                  onBlur={undefined}
                   onClick={[Function]}
-                  onFocus={[Function]}
-                  onMouseEnter={[Function]}
-                  onMouseLeave={[Function]}
+                  onFocus={undefined}
+                  onMouseEnter={undefined}
+                  onMouseLeave={undefined}
                   style={
                     Object {
                       "background": "none",
@@ -8531,11 +8365,11 @@ exports[`Snapshots ImagePost retweet 1`] = `
                 />
                 <button
                   disabled={undefined}
-                  onBlur={[Function]}
+                  onBlur={undefined}
                   onClick={undefined}
-                  onFocus={[Function]}
-                  onMouseEnter={[Function]}
-                  onMouseLeave={[Function]}
+                  onFocus={undefined}
+                  onMouseEnter={undefined}
+                  onMouseLeave={undefined}
                   style={
                     Object {
                       "background": "none",
@@ -8864,11 +8698,11 @@ exports[`Snapshots ImagePost scheduled 1`] = `
                 >
                   <button
                     disabled={undefined}
-                    onBlur={[Function]}
+                    onBlur={undefined}
                     onClick={[Function]}
-                    onFocus={[Function]}
-                    onMouseEnter={[Function]}
-                    onMouseLeave={[Function]}
+                    onFocus={undefined}
+                    onMouseEnter={undefined}
+                    onMouseLeave={undefined}
                     style={
                       Object {
                         "background": "none",
@@ -8917,11 +8751,11 @@ exports[`Snapshots ImagePost scheduled 1`] = `
               >
                 <button
                   disabled={undefined}
-                  onBlur={[Function]}
+                  onBlur={undefined}
                   onClick={[Function]}
-                  onFocus={[Function]}
-                  onMouseEnter={[Function]}
-                  onMouseLeave={[Function]}
+                  onFocus={undefined}
+                  onMouseEnter={undefined}
+                  onMouseLeave={undefined}
                   style={
                     Object {
                       "background": "none",
@@ -8972,11 +8806,11 @@ exports[`Snapshots ImagePost scheduled 1`] = `
                 />
                 <button
                   disabled={undefined}
-                  onBlur={[Function]}
+                  onBlur={undefined}
                   onClick={undefined}
-                  onFocus={[Function]}
-                  onMouseEnter={[Function]}
-                  onMouseLeave={[Function]}
+                  onFocus={undefined}
+                  onMouseEnter={undefined}
+                  onMouseLeave={undefined}
                   style={
                     Object {
                       "background": "none",
@@ -9266,11 +9100,11 @@ exports[`Snapshots ImagePost square image 1`] = `
                 >
                   <button
                     disabled={undefined}
-                    onBlur={[Function]}
+                    onBlur={undefined}
                     onClick={[Function]}
-                    onFocus={[Function]}
-                    onMouseEnter={[Function]}
-                    onMouseLeave={[Function]}
+                    onFocus={undefined}
+                    onMouseEnter={undefined}
+                    onMouseLeave={undefined}
                     style={
                       Object {
                         "background": "none",
@@ -9319,11 +9153,11 @@ exports[`Snapshots ImagePost square image 1`] = `
               >
                 <button
                   disabled={undefined}
-                  onBlur={[Function]}
+                  onBlur={undefined}
                   onClick={[Function]}
-                  onFocus={[Function]}
-                  onMouseEnter={[Function]}
-                  onMouseLeave={[Function]}
+                  onFocus={undefined}
+                  onMouseEnter={undefined}
+                  onMouseLeave={undefined}
                   style={
                     Object {
                       "background": "none",
@@ -9374,11 +9208,11 @@ exports[`Snapshots ImagePost square image 1`] = `
                 />
                 <button
                   disabled={undefined}
-                  onBlur={[Function]}
+                  onBlur={undefined}
                   onClick={undefined}
-                  onFocus={[Function]}
-                  onMouseEnter={[Function]}
-                  onMouseLeave={[Function]}
+                  onFocus={undefined}
+                  onMouseEnter={undefined}
+                  onMouseLeave={undefined}
                   style={
                     Object {
                       "background": "none",
@@ -9702,11 +9536,11 @@ exports[`Snapshots ImagePost tag 1`] = `
                 >
                   <button
                     disabled={undefined}
-                    onBlur={[Function]}
+                    onBlur={undefined}
                     onClick={[Function]}
-                    onFocus={[Function]}
-                    onMouseEnter={[Function]}
-                    onMouseLeave={[Function]}
+                    onFocus={undefined}
+                    onMouseEnter={undefined}
+                    onMouseLeave={undefined}
                     style={
                       Object {
                         "background": "none",
@@ -9755,11 +9589,11 @@ exports[`Snapshots ImagePost tag 1`] = `
               >
                 <button
                   disabled={undefined}
-                  onBlur={[Function]}
+                  onBlur={undefined}
                   onClick={[Function]}
-                  onFocus={[Function]}
-                  onMouseEnter={[Function]}
-                  onMouseLeave={[Function]}
+                  onFocus={undefined}
+                  onMouseEnter={undefined}
+                  onMouseLeave={undefined}
                   style={
                     Object {
                       "background": "none",
@@ -9810,11 +9644,11 @@ exports[`Snapshots ImagePost tag 1`] = `
                 />
                 <button
                   disabled={undefined}
-                  onBlur={[Function]}
+                  onBlur={undefined}
                   onClick={undefined}
-                  onFocus={[Function]}
-                  onMouseEnter={[Function]}
-                  onMouseLeave={[Function]}
+                  onFocus={undefined}
+                  onMouseEnter={undefined}
+                  onMouseLeave={undefined}
                   style={
                     Object {
                       "background": "none",
@@ -10104,11 +9938,11 @@ exports[`Snapshots ImagePost tall image 1`] = `
                 >
                   <button
                     disabled={undefined}
-                    onBlur={[Function]}
+                    onBlur={undefined}
                     onClick={[Function]}
-                    onFocus={[Function]}
-                    onMouseEnter={[Function]}
-                    onMouseLeave={[Function]}
+                    onFocus={undefined}
+                    onMouseEnter={undefined}
+                    onMouseLeave={undefined}
                     style={
                       Object {
                         "background": "none",
@@ -10157,11 +9991,11 @@ exports[`Snapshots ImagePost tall image 1`] = `
               >
                 <button
                   disabled={undefined}
-                  onBlur={[Function]}
+                  onBlur={undefined}
                   onClick={[Function]}
-                  onFocus={[Function]}
-                  onMouseEnter={[Function]}
-                  onMouseLeave={[Function]}
+                  onFocus={undefined}
+                  onMouseEnter={undefined}
+                  onMouseLeave={undefined}
                   style={
                     Object {
                       "background": "none",
@@ -10212,11 +10046,11 @@ exports[`Snapshots ImagePost tall image 1`] = `
                 />
                 <button
                   disabled={undefined}
-                  onBlur={[Function]}
+                  onBlur={undefined}
                   onClick={undefined}
-                  onFocus={[Function]}
-                  onMouseEnter={[Function]}
-                  onMouseLeave={[Function]}
+                  onFocus={undefined}
+                  onMouseEnter={undefined}
+                  onMouseLeave={undefined}
                   style={
                     Object {
                       "background": "none",
@@ -10506,11 +10340,11 @@ exports[`Snapshots ImagePost wide image 1`] = `
                 >
                   <button
                     disabled={undefined}
-                    onBlur={[Function]}
+                    onBlur={undefined}
                     onClick={[Function]}
-                    onFocus={[Function]}
-                    onMouseEnter={[Function]}
-                    onMouseLeave={[Function]}
+                    onFocus={undefined}
+                    onMouseEnter={undefined}
+                    onMouseLeave={undefined}
                     style={
                       Object {
                         "background": "none",
@@ -10559,11 +10393,11 @@ exports[`Snapshots ImagePost wide image 1`] = `
               >
                 <button
                   disabled={undefined}
-                  onBlur={[Function]}
+                  onBlur={undefined}
                   onClick={[Function]}
-                  onFocus={[Function]}
-                  onMouseEnter={[Function]}
-                  onMouseLeave={[Function]}
+                  onFocus={undefined}
+                  onMouseEnter={undefined}
+                  onMouseLeave={undefined}
                   style={
                     Object {
                       "background": "none",
@@ -10614,11 +10448,11 @@ exports[`Snapshots ImagePost wide image 1`] = `
                 />
                 <button
                   disabled={undefined}
-                  onBlur={[Function]}
+                  onBlur={undefined}
                   onClick={undefined}
-                  onFocus={[Function]}
-                  onMouseEnter={[Function]}
-                  onMouseLeave={[Function]}
+                  onFocus={undefined}
+                  onMouseEnter={undefined}
+                  onMouseLeave={undefined}
                   style={
                     Object {
                       "background": "none",
@@ -11007,11 +10841,11 @@ exports[`Snapshots LinkPost default. All approval view. 1`] = `
                 >
                   <button
                     disabled={undefined}
-                    onBlur={[Function]}
+                    onBlur={undefined}
                     onClick={[Function]}
-                    onFocus={[Function]}
-                    onMouseEnter={[Function]}
-                    onMouseLeave={[Function]}
+                    onFocus={undefined}
+                    onMouseEnter={undefined}
+                    onMouseLeave={undefined}
                     style={
                       Object {
                         "background": "none",
@@ -11063,11 +10897,11 @@ exports[`Snapshots LinkPost default. All approval view. 1`] = `
                 />
                 <button
                   disabled={undefined}
-                  onBlur={[Function]}
+                  onBlur={undefined}
                   onClick={undefined}
-                  onFocus={[Function]}
-                  onMouseEnter={[Function]}
-                  onMouseLeave={[Function]}
+                  onFocus={undefined}
+                  onMouseEnter={undefined}
+                  onMouseLeave={undefined}
                   style={
                     Object {
                       "background": "none",
@@ -11456,11 +11290,11 @@ exports[`Snapshots LinkPost manager 1`] = `
                 >
                   <button
                     disabled={undefined}
-                    onBlur={[Function]}
+                    onBlur={undefined}
                     onClick={[Function]}
-                    onFocus={[Function]}
-                    onMouseEnter={[Function]}
-                    onMouseLeave={[Function]}
+                    onFocus={undefined}
+                    onMouseEnter={undefined}
+                    onMouseLeave={undefined}
                     style={
                       Object {
                         "background": "none",
@@ -11509,11 +11343,11 @@ exports[`Snapshots LinkPost manager 1`] = `
               >
                 <button
                   disabled={undefined}
-                  onBlur={[Function]}
+                  onBlur={undefined}
                   onClick={[Function]}
-                  onFocus={[Function]}
-                  onMouseEnter={[Function]}
-                  onMouseLeave={[Function]}
+                  onFocus={undefined}
+                  onMouseEnter={undefined}
+                  onMouseLeave={undefined}
                   style={
                     Object {
                       "background": "none",
@@ -11564,11 +11398,11 @@ exports[`Snapshots LinkPost manager 1`] = `
                 />
                 <button
                   disabled={undefined}
-                  onBlur={[Function]}
+                  onBlur={undefined}
                   onClick={undefined}
-                  onFocus={[Function]}
-                  onMouseEnter={[Function]}
-                  onMouseLeave={[Function]}
+                  onFocus={undefined}
+                  onMouseEnter={undefined}
+                  onMouseLeave={undefined}
                   style={
                     Object {
                       "background": "none",
@@ -11619,11 +11453,11 @@ exports[`Snapshots LinkPost manager 1`] = `
                 />
                 <button
                   disabled={undefined}
-                  onBlur={[Function]}
+                  onBlur={undefined}
                   onClick={[Function]}
-                  onFocus={[Function]}
-                  onMouseEnter={[Function]}
-                  onMouseLeave={[Function]}
+                  onFocus={undefined}
+                  onMouseEnter={undefined}
+                  onMouseLeave={undefined}
                   style={
                     Object {
                       "background": "none",
@@ -12375,11 +12209,11 @@ exports[`Snapshots LinkPost past due 1`] = `
                 >
                   <button
                     disabled={undefined}
-                    onBlur={[Function]}
+                    onBlur={undefined}
                     onClick={[Function]}
-                    onFocus={[Function]}
-                    onMouseEnter={[Function]}
-                    onMouseLeave={[Function]}
+                    onFocus={undefined}
+                    onMouseEnter={undefined}
+                    onMouseLeave={undefined}
                     style={
                       Object {
                         "background": "none",
@@ -12431,11 +12265,11 @@ exports[`Snapshots LinkPost past due 1`] = `
                 />
                 <button
                   disabled={undefined}
-                  onBlur={[Function]}
+                  onBlur={undefined}
                   onClick={undefined}
-                  onFocus={[Function]}
-                  onMouseEnter={[Function]}
-                  onMouseLeave={[Function]}
+                  onFocus={undefined}
+                  onMouseEnter={undefined}
+                  onMouseLeave={undefined}
                   style={
                     Object {
                       "background": "none",
@@ -12486,11 +12320,11 @@ exports[`Snapshots LinkPost past due 1`] = `
                 />
                 <button
                   disabled={undefined}
-                  onBlur={[Function]}
+                  onBlur={undefined}
                   onClick={[Function]}
-                  onFocus={[Function]}
-                  onMouseEnter={[Function]}
-                  onMouseLeave={[Function]}
+                  onFocus={undefined}
+                  onMouseEnter={undefined}
+                  onMouseLeave={undefined}
                   style={
                     Object {
                       "background": "none",
@@ -13281,11 +13115,11 @@ exports[`Snapshots LinkPost scheduled 1`] = `
                 >
                   <button
                     disabled={undefined}
-                    onBlur={[Function]}
+                    onBlur={undefined}
                     onClick={[Function]}
-                    onFocus={[Function]}
-                    onMouseEnter={[Function]}
-                    onMouseLeave={[Function]}
+                    onFocus={undefined}
+                    onMouseEnter={undefined}
+                    onMouseLeave={undefined}
                     style={
                       Object {
                         "background": "none",
@@ -13337,11 +13171,11 @@ exports[`Snapshots LinkPost scheduled 1`] = `
                 />
                 <button
                   disabled={undefined}
-                  onBlur={[Function]}
+                  onBlur={undefined}
                   onClick={undefined}
-                  onFocus={[Function]}
-                  onMouseEnter={[Function]}
-                  onMouseLeave={[Function]}
+                  onFocus={undefined}
+                  onMouseEnter={undefined}
+                  onMouseLeave={undefined}
                   style={
                     Object {
                       "background": "none",
@@ -13730,11 +13564,11 @@ exports[`Snapshots LinkPost square image 1`] = `
                 >
                   <button
                     disabled={undefined}
-                    onBlur={[Function]}
+                    onBlur={undefined}
                     onClick={[Function]}
-                    onFocus={[Function]}
-                    onMouseEnter={[Function]}
-                    onMouseLeave={[Function]}
+                    onFocus={undefined}
+                    onMouseEnter={undefined}
+                    onMouseLeave={undefined}
                     style={
                       Object {
                         "background": "none",
@@ -13786,11 +13620,11 @@ exports[`Snapshots LinkPost square image 1`] = `
                 />
                 <button
                   disabled={undefined}
-                  onBlur={[Function]}
+                  onBlur={undefined}
                   onClick={undefined}
-                  onFocus={[Function]}
-                  onMouseEnter={[Function]}
-                  onMouseLeave={[Function]}
+                  onFocus={undefined}
+                  onMouseEnter={undefined}
+                  onMouseLeave={undefined}
                   style={
                     Object {
                       "background": "none",
@@ -14179,11 +14013,11 @@ exports[`Snapshots LinkPost tall image 1`] = `
                 >
                   <button
                     disabled={undefined}
-                    onBlur={[Function]}
+                    onBlur={undefined}
                     onClick={[Function]}
-                    onFocus={[Function]}
-                    onMouseEnter={[Function]}
-                    onMouseLeave={[Function]}
+                    onFocus={undefined}
+                    onMouseEnter={undefined}
+                    onMouseLeave={undefined}
                     style={
                       Object {
                         "background": "none",
@@ -14235,11 +14069,11 @@ exports[`Snapshots LinkPost tall image 1`] = `
                 />
                 <button
                   disabled={undefined}
-                  onBlur={[Function]}
+                  onBlur={undefined}
                   onClick={undefined}
-                  onFocus={[Function]}
-                  onMouseEnter={[Function]}
-                  onMouseLeave={[Function]}
+                  onFocus={undefined}
+                  onMouseEnter={undefined}
+                  onMouseLeave={undefined}
                   style={
                     Object {
                       "background": "none",
@@ -14628,11 +14462,11 @@ exports[`Snapshots LinkPost wide image 1`] = `
                 >
                   <button
                     disabled={undefined}
-                    onBlur={[Function]}
+                    onBlur={undefined}
                     onClick={[Function]}
-                    onFocus={[Function]}
-                    onMouseEnter={[Function]}
-                    onMouseLeave={[Function]}
+                    onFocus={undefined}
+                    onMouseEnter={undefined}
+                    onMouseLeave={undefined}
                     style={
                       Object {
                         "background": "none",
@@ -14684,11 +14518,11 @@ exports[`Snapshots LinkPost wide image 1`] = `
                 />
                 <button
                   disabled={undefined}
-                  onBlur={[Function]}
+                  onBlur={undefined}
                   onClick={undefined}
-                  onFocus={[Function]}
-                  onMouseEnter={[Function]}
-                  onMouseLeave={[Function]}
+                  onFocus={undefined}
+                  onMouseEnter={undefined}
+                  onMouseLeave={undefined}
                   style={
                     Object {
                       "background": "none",
@@ -15078,11 +14912,11 @@ exports[`Snapshots MultipleImagesPost default. All drafts view. 1`] = `
                 >
                   <button
                     disabled={undefined}
-                    onBlur={[Function]}
+                    onBlur={undefined}
                     onClick={[Function]}
-                    onFocus={[Function]}
-                    onMouseEnter={[Function]}
-                    onMouseLeave={[Function]}
+                    onFocus={undefined}
+                    onMouseEnter={undefined}
+                    onMouseLeave={undefined}
                     style={
                       Object {
                         "background": "none",
@@ -15131,11 +14965,11 @@ exports[`Snapshots MultipleImagesPost default. All drafts view. 1`] = `
               >
                 <button
                   disabled={undefined}
-                  onBlur={[Function]}
+                  onBlur={undefined}
                   onClick={[Function]}
-                  onFocus={[Function]}
-                  onMouseEnter={[Function]}
-                  onMouseLeave={[Function]}
+                  onFocus={undefined}
+                  onMouseEnter={undefined}
+                  onMouseLeave={undefined}
                   style={
                     Object {
                       "background": "none",
@@ -15186,11 +15020,11 @@ exports[`Snapshots MultipleImagesPost default. All drafts view. 1`] = `
                 />
                 <button
                   disabled={undefined}
-                  onBlur={[Function]}
+                  onBlur={undefined}
                   onClick={undefined}
-                  onFocus={[Function]}
-                  onMouseEnter={[Function]}
-                  onMouseLeave={[Function]}
+                  onFocus={undefined}
+                  onMouseEnter={undefined}
+                  onMouseLeave={undefined}
                   style={
                     Object {
                       "background": "none",
@@ -15956,11 +15790,11 @@ exports[`Snapshots MultipleImagesPost past due 1`] = `
                 >
                   <button
                     disabled={undefined}
-                    onBlur={[Function]}
+                    onBlur={undefined}
                     onClick={[Function]}
-                    onFocus={[Function]}
-                    onMouseEnter={[Function]}
-                    onMouseLeave={[Function]}
+                    onFocus={undefined}
+                    onMouseEnter={undefined}
+                    onMouseLeave={undefined}
                     style={
                       Object {
                         "background": "none",
@@ -16009,11 +15843,11 @@ exports[`Snapshots MultipleImagesPost past due 1`] = `
               >
                 <button
                   disabled={undefined}
-                  onBlur={[Function]}
+                  onBlur={undefined}
                   onClick={[Function]}
-                  onFocus={[Function]}
-                  onMouseEnter={[Function]}
-                  onMouseLeave={[Function]}
+                  onFocus={undefined}
+                  onMouseEnter={undefined}
+                  onMouseLeave={undefined}
                   style={
                     Object {
                       "background": "none",
@@ -16064,11 +15898,11 @@ exports[`Snapshots MultipleImagesPost past due 1`] = `
                 />
                 <button
                   disabled={undefined}
-                  onBlur={[Function]}
+                  onBlur={undefined}
                   onClick={[Function]}
-                  onFocus={[Function]}
-                  onMouseEnter={[Function]}
-                  onMouseLeave={[Function]}
+                  onFocus={undefined}
+                  onMouseEnter={undefined}
+                  onMouseLeave={undefined}
                   style={
                     Object {
                       "background": "none",
@@ -16873,11 +16707,11 @@ exports[`Snapshots MultipleImagesPost scheduled 1`] = `
                 >
                   <button
                     disabled={undefined}
-                    onBlur={[Function]}
+                    onBlur={undefined}
                     onClick={[Function]}
-                    onFocus={[Function]}
-                    onMouseEnter={[Function]}
-                    onMouseLeave={[Function]}
+                    onFocus={undefined}
+                    onMouseEnter={undefined}
+                    onMouseLeave={undefined}
                     style={
                       Object {
                         "background": "none",
@@ -16926,11 +16760,11 @@ exports[`Snapshots MultipleImagesPost scheduled 1`] = `
               >
                 <button
                   disabled={undefined}
-                  onBlur={[Function]}
+                  onBlur={undefined}
                   onClick={[Function]}
-                  onFocus={[Function]}
-                  onMouseEnter={[Function]}
-                  onMouseLeave={[Function]}
+                  onFocus={undefined}
+                  onMouseEnter={undefined}
+                  onMouseLeave={undefined}
                   style={
                     Object {
                       "background": "none",
@@ -16981,11 +16815,11 @@ exports[`Snapshots MultipleImagesPost scheduled 1`] = `
                 />
                 <button
                   disabled={undefined}
-                  onBlur={[Function]}
+                  onBlur={undefined}
                   onClick={undefined}
-                  onFocus={[Function]}
-                  onMouseEnter={[Function]}
-                  onMouseLeave={[Function]}
+                  onFocus={undefined}
+                  onMouseEnter={undefined}
+                  onMouseLeave={undefined}
                   style={
                     Object {
                       "background": "none",
@@ -17412,11 +17246,11 @@ exports[`Snapshots Post default 1`] = `
                 >
                   <button
                     disabled={undefined}
-                    onBlur={[Function]}
+                    onBlur={undefined}
                     onClick={[Function]}
-                    onFocus={[Function]}
-                    onMouseEnter={[Function]}
-                    onMouseLeave={[Function]}
+                    onFocus={undefined}
+                    onMouseEnter={undefined}
+                    onMouseLeave={undefined}
                     style={
                       Object {
                         "background": "none",
@@ -17465,11 +17299,11 @@ exports[`Snapshots Post default 1`] = `
               >
                 <button
                   disabled={undefined}
-                  onBlur={[Function]}
+                  onBlur={undefined}
                   onClick={[Function]}
-                  onFocus={[Function]}
-                  onMouseEnter={[Function]}
-                  onMouseLeave={[Function]}
+                  onFocus={undefined}
+                  onMouseEnter={undefined}
+                  onMouseLeave={undefined}
                   style={
                     Object {
                       "background": "none",
@@ -17520,11 +17354,11 @@ exports[`Snapshots Post default 1`] = `
                 />
                 <button
                   disabled={undefined}
-                  onBlur={[Function]}
+                  onBlur={undefined}
                   onClick={undefined}
-                  onFocus={[Function]}
-                  onMouseEnter={[Function]}
-                  onMouseLeave={[Function]}
+                  onFocus={undefined}
+                  onMouseEnter={undefined}
+                  onMouseLeave={undefined}
                   style={
                     Object {
                       "background": "none",
@@ -17757,11 +17591,11 @@ exports[`Snapshots Post isConfirmingDelete 1`] = `
                 >
                   <button
                     disabled={undefined}
-                    onBlur={[Function]}
+                    onBlur={undefined}
                     onClick={[Function]}
-                    onFocus={[Function]}
-                    onMouseEnter={[Function]}
-                    onMouseLeave={[Function]}
+                    onFocus={undefined}
+                    onMouseEnter={undefined}
+                    onMouseLeave={undefined}
                     style={
                       Object {
                         "background": "none",
@@ -17809,11 +17643,11 @@ exports[`Snapshots Post isConfirmingDelete 1`] = `
                 >
                   <button
                     disabled={undefined}
-                    onBlur={[Function]}
+                    onBlur={undefined}
                     onClick={[Function]}
-                    onFocus={[Function]}
-                    onMouseEnter={[Function]}
-                    onMouseLeave={[Function]}
+                    onFocus={undefined}
+                    onMouseEnter={undefined}
+                    onMouseLeave={undefined}
                     style={
                       Object {
                         "background": "none",
@@ -17862,11 +17696,11 @@ exports[`Snapshots Post isConfirmingDelete 1`] = `
               >
                 <button
                   disabled={undefined}
-                  onBlur={[Function]}
+                  onBlur={undefined}
                   onClick={[Function]}
-                  onFocus={[Function]}
-                  onMouseEnter={[Function]}
-                  onMouseLeave={[Function]}
+                  onFocus={undefined}
+                  onMouseEnter={undefined}
+                  onMouseLeave={undefined}
                   style={
                     Object {
                       "background": "none",
@@ -17917,11 +17751,11 @@ exports[`Snapshots Post isConfirmingDelete 1`] = `
                 />
                 <button
                   disabled={undefined}
-                  onBlur={[Function]}
+                  onBlur={undefined}
                   onClick={undefined}
-                  onFocus={[Function]}
-                  onMouseEnter={[Function]}
-                  onMouseLeave={[Function]}
+                  onFocus={undefined}
+                  onMouseEnter={undefined}
+                  onMouseLeave={undefined}
                   style={
                     Object {
                       "background": "none",
@@ -18737,11 +18571,11 @@ exports[`Snapshots Post manager 1`] = `
                 >
                   <button
                     disabled={undefined}
-                    onBlur={[Function]}
+                    onBlur={undefined}
                     onClick={[Function]}
-                    onFocus={[Function]}
-                    onMouseEnter={[Function]}
-                    onMouseLeave={[Function]}
+                    onFocus={undefined}
+                    onMouseEnter={undefined}
+                    onMouseLeave={undefined}
                     style={
                       Object {
                         "background": "none",
@@ -18790,11 +18624,11 @@ exports[`Snapshots Post manager 1`] = `
               >
                 <button
                   disabled={undefined}
-                  onBlur={[Function]}
+                  onBlur={undefined}
                   onClick={[Function]}
-                  onFocus={[Function]}
-                  onMouseEnter={[Function]}
-                  onMouseLeave={[Function]}
+                  onFocus={undefined}
+                  onMouseEnter={undefined}
+                  onMouseLeave={undefined}
                   style={
                     Object {
                       "background": "none",
@@ -18845,11 +18679,11 @@ exports[`Snapshots Post manager 1`] = `
                 />
                 <button
                   disabled={undefined}
-                  onBlur={[Function]}
+                  onBlur={undefined}
                   onClick={[Function]}
-                  onFocus={[Function]}
-                  onMouseEnter={[Function]}
-                  onMouseLeave={[Function]}
+                  onFocus={undefined}
+                  onMouseEnter={undefined}
+                  onMouseLeave={undefined}
                   style={
                     Object {
                       "background": "none",
@@ -19301,11 +19135,11 @@ exports[`Snapshots Post past due 1`] = `
                 >
                   <button
                     disabled={undefined}
-                    onBlur={[Function]}
+                    onBlur={undefined}
                     onClick={[Function]}
-                    onFocus={[Function]}
-                    onMouseEnter={[Function]}
-                    onMouseLeave={[Function]}
+                    onFocus={undefined}
+                    onMouseEnter={undefined}
+                    onMouseLeave={undefined}
                     style={
                       Object {
                         "background": "none",
@@ -19354,11 +19188,11 @@ exports[`Snapshots Post past due 1`] = `
               >
                 <button
                   disabled={undefined}
-                  onBlur={[Function]}
+                  onBlur={undefined}
                   onClick={[Function]}
-                  onFocus={[Function]}
-                  onMouseEnter={[Function]}
-                  onMouseLeave={[Function]}
+                  onFocus={undefined}
+                  onMouseEnter={undefined}
+                  onMouseLeave={undefined}
                   style={
                     Object {
                       "background": "none",
@@ -19409,11 +19243,11 @@ exports[`Snapshots Post past due 1`] = `
                 />
                 <button
                   disabled={undefined}
-                  onBlur={[Function]}
+                  onBlur={undefined}
                   onClick={[Function]}
-                  onFocus={[Function]}
-                  onMouseEnter={[Function]}
-                  onMouseLeave={[Function]}
+                  onFocus={undefined}
+                  onMouseEnter={undefined}
+                  onMouseLeave={undefined}
                   style={
                     Object {
                       "background": "none",
@@ -19950,11 +19784,11 @@ exports[`Snapshots Post retweet 1`] = `
                 >
                   <button
                     disabled={undefined}
-                    onBlur={[Function]}
+                    onBlur={undefined}
                     onClick={[Function]}
-                    onFocus={[Function]}
-                    onMouseEnter={[Function]}
-                    onMouseLeave={[Function]}
+                    onFocus={undefined}
+                    onMouseEnter={undefined}
+                    onMouseLeave={undefined}
                     style={
                       Object {
                         "background": "none",
@@ -20003,11 +19837,11 @@ exports[`Snapshots Post retweet 1`] = `
               >
                 <button
                   disabled={undefined}
-                  onBlur={[Function]}
+                  onBlur={undefined}
                   onClick={[Function]}
-                  onFocus={[Function]}
-                  onMouseEnter={[Function]}
-                  onMouseLeave={[Function]}
+                  onFocus={undefined}
+                  onMouseEnter={undefined}
+                  onMouseLeave={undefined}
                   style={
                     Object {
                       "background": "none",
@@ -20058,11 +19892,11 @@ exports[`Snapshots Post retweet 1`] = `
                 />
                 <button
                   disabled={undefined}
-                  onBlur={[Function]}
+                  onBlur={undefined}
                   onClick={undefined}
-                  onFocus={[Function]}
-                  onMouseEnter={[Function]}
-                  onMouseLeave={[Function]}
+                  onFocus={undefined}
+                  onMouseEnter={undefined}
+                  onMouseLeave={undefined}
                   style={
                     Object {
                       "background": "none",
@@ -20415,11 +20249,11 @@ exports[`Snapshots Post retweet with comment 1`] = `
                 >
                   <button
                     disabled={undefined}
-                    onBlur={[Function]}
+                    onBlur={undefined}
                     onClick={[Function]}
-                    onFocus={[Function]}
-                    onMouseEnter={[Function]}
-                    onMouseLeave={[Function]}
+                    onFocus={undefined}
+                    onMouseEnter={undefined}
+                    onMouseLeave={undefined}
                     style={
                       Object {
                         "background": "none",
@@ -20468,11 +20302,11 @@ exports[`Snapshots Post retweet with comment 1`] = `
               >
                 <button
                   disabled={undefined}
-                  onBlur={[Function]}
+                  onBlur={undefined}
                   onClick={[Function]}
-                  onFocus={[Function]}
-                  onMouseEnter={[Function]}
-                  onMouseLeave={[Function]}
+                  onFocus={undefined}
+                  onMouseEnter={undefined}
+                  onMouseLeave={undefined}
                   style={
                     Object {
                       "background": "none",
@@ -20523,11 +20357,11 @@ exports[`Snapshots Post retweet with comment 1`] = `
                 />
                 <button
                   disabled={undefined}
-                  onBlur={[Function]}
+                  onBlur={undefined}
                   onClick={undefined}
-                  onFocus={[Function]}
-                  onMouseEnter={[Function]}
-                  onMouseLeave={[Function]}
+                  onFocus={undefined}
+                  onMouseEnter={undefined}
+                  onMouseLeave={undefined}
                   style={
                     Object {
                       "background": "none",
@@ -20799,11 +20633,11 @@ exports[`Snapshots Post scheduled 1`] = `
                 >
                   <button
                     disabled={undefined}
-                    onBlur={[Function]}
+                    onBlur={undefined}
                     onClick={[Function]}
-                    onFocus={[Function]}
-                    onMouseEnter={[Function]}
-                    onMouseLeave={[Function]}
+                    onFocus={undefined}
+                    onMouseEnter={undefined}
+                    onMouseLeave={undefined}
                     style={
                       Object {
                         "background": "none",
@@ -20852,11 +20686,11 @@ exports[`Snapshots Post scheduled 1`] = `
               >
                 <button
                   disabled={undefined}
-                  onBlur={[Function]}
+                  onBlur={undefined}
                   onClick={[Function]}
-                  onFocus={[Function]}
-                  onMouseEnter={[Function]}
-                  onMouseLeave={[Function]}
+                  onFocus={undefined}
+                  onMouseEnter={undefined}
+                  onMouseLeave={undefined}
                   style={
                     Object {
                       "background": "none",
@@ -20907,11 +20741,11 @@ exports[`Snapshots Post scheduled 1`] = `
                 />
                 <button
                   disabled={undefined}
-                  onBlur={[Function]}
+                  onBlur={undefined}
                   onClick={undefined}
-                  onFocus={[Function]}
-                  onMouseEnter={[Function]}
-                  onMouseLeave={[Function]}
+                  onFocus={undefined}
+                  onMouseEnter={undefined}
+                  onMouseLeave={undefined}
                   style={
                     Object {
                       "background": "none",
@@ -21028,11 +20862,11 @@ exports[`Snapshots PostFooter approval view: manager 1`] = `
           >
             <button
               disabled={undefined}
-              onBlur={[Function]}
+              onBlur={undefined}
               onClick={[Function]}
-              onFocus={[Function]}
-              onMouseEnter={[Function]}
-              onMouseLeave={[Function]}
+              onFocus={undefined}
+              onMouseEnter={undefined}
+              onMouseLeave={undefined}
               style={
                 Object {
                   "background": "none",
@@ -21081,11 +20915,11 @@ exports[`Snapshots PostFooter approval view: manager 1`] = `
         >
           <button
             disabled={undefined}
-            onBlur={[Function]}
+            onBlur={undefined}
             onClick={[Function]}
-            onFocus={[Function]}
-            onMouseEnter={[Function]}
-            onMouseLeave={[Function]}
+            onFocus={undefined}
+            onMouseEnter={undefined}
+            onMouseLeave={undefined}
             style={
               Object {
                 "background": "none",
@@ -21136,11 +20970,11 @@ exports[`Snapshots PostFooter approval view: manager 1`] = `
           />
           <button
             disabled={undefined}
-            onBlur={[Function]}
+            onBlur={undefined}
             onClick={[Function]}
-            onFocus={[Function]}
-            onMouseEnter={[Function]}
-            onMouseLeave={[Function]}
+            onFocus={undefined}
+            onMouseEnter={undefined}
+            onMouseLeave={undefined}
             style={
               Object {
                 "background": "none",
@@ -21191,11 +21025,11 @@ exports[`Snapshots PostFooter approval view: manager 1`] = `
           />
           <button
             disabled={undefined}
-            onBlur={[Function]}
+            onBlur={undefined}
             onClick={[Function]}
-            onFocus={[Function]}
-            onMouseEnter={[Function]}
-            onMouseLeave={[Function]}
+            onFocus={undefined}
+            onMouseEnter={undefined}
+            onMouseLeave={undefined}
             style={
               Object {
                 "background": "none",
@@ -21408,11 +21242,11 @@ exports[`Snapshots PostFooter approval view: manager past due 1`] = `
           >
             <button
               disabled={undefined}
-              onBlur={[Function]}
+              onBlur={undefined}
               onClick={[Function]}
-              onFocus={[Function]}
-              onMouseEnter={[Function]}
-              onMouseLeave={[Function]}
+              onFocus={undefined}
+              onMouseEnter={undefined}
+              onMouseLeave={undefined}
               style={
                 Object {
                   "background": "none",
@@ -21461,11 +21295,11 @@ exports[`Snapshots PostFooter approval view: manager past due 1`] = `
         >
           <button
             disabled={undefined}
-            onBlur={[Function]}
+            onBlur={undefined}
             onClick={[Function]}
-            onFocus={[Function]}
-            onMouseEnter={[Function]}
-            onMouseLeave={[Function]}
+            onFocus={undefined}
+            onMouseEnter={undefined}
+            onMouseLeave={undefined}
             style={
               Object {
                 "background": "none",
@@ -21516,11 +21350,11 @@ exports[`Snapshots PostFooter approval view: manager past due 1`] = `
           />
           <button
             disabled={undefined}
-            onBlur={[Function]}
+            onBlur={undefined}
             onClick={undefined}
-            onFocus={[Function]}
-            onMouseEnter={[Function]}
-            onMouseLeave={[Function]}
+            onFocus={undefined}
+            onMouseEnter={undefined}
+            onMouseLeave={undefined}
             style={
               Object {
                 "background": "none",
@@ -21571,11 +21405,11 @@ exports[`Snapshots PostFooter approval view: manager past due 1`] = `
           />
           <button
             disabled={undefined}
-            onBlur={[Function]}
+            onBlur={undefined}
             onClick={[Function]}
-            onFocus={[Function]}
-            onMouseEnter={[Function]}
-            onMouseLeave={[Function]}
+            onFocus={undefined}
+            onMouseEnter={undefined}
+            onMouseLeave={undefined}
             style={
               Object {
                 "background": "none",
@@ -21764,11 +21598,11 @@ exports[`Snapshots PostFooter approval view: not a manager 1`] = `
           >
             <button
               disabled={undefined}
-              onBlur={[Function]}
+              onBlur={undefined}
               onClick={[Function]}
-              onFocus={[Function]}
-              onMouseEnter={[Function]}
-              onMouseLeave={[Function]}
+              onFocus={undefined}
+              onMouseEnter={undefined}
+              onMouseLeave={undefined}
               style={
                 Object {
                   "background": "none",
@@ -21820,11 +21654,11 @@ exports[`Snapshots PostFooter approval view: not a manager 1`] = `
           />
           <button
             disabled={undefined}
-            onBlur={[Function]}
+            onBlur={undefined}
             onClick={[Function]}
-            onFocus={[Function]}
-            onMouseEnter={[Function]}
-            onMouseLeave={[Function]}
+            onFocus={undefined}
+            onMouseEnter={undefined}
+            onMouseLeave={undefined}
             style={
               Object {
                 "background": "none",
@@ -21962,11 +21796,11 @@ exports[`Snapshots PostFooter approval view: not a manager past due 1`] = `
           >
             <button
               disabled={undefined}
-              onBlur={[Function]}
+              onBlur={undefined}
               onClick={[Function]}
-              onFocus={[Function]}
-              onMouseEnter={[Function]}
-              onMouseLeave={[Function]}
+              onFocus={undefined}
+              onMouseEnter={undefined}
+              onMouseLeave={undefined}
               style={
                 Object {
                   "background": "none",
@@ -22018,11 +21852,11 @@ exports[`Snapshots PostFooter approval view: not a manager past due 1`] = `
           />
           <button
             disabled={undefined}
-            onBlur={[Function]}
+            onBlur={undefined}
             onClick={[Function]}
-            onFocus={[Function]}
-            onMouseEnter={[Function]}
-            onMouseLeave={[Function]}
+            onFocus={undefined}
+            onMouseEnter={undefined}
+            onMouseLeave={undefined}
             style={
               Object {
                 "background": "none",
@@ -22073,11 +21907,11 @@ exports[`Snapshots PostFooter approval view: not a manager past due 1`] = `
           />
           <button
             disabled={undefined}
-            onBlur={[Function]}
+            onBlur={undefined}
             onClick={[Function]}
-            onFocus={[Function]}
-            onMouseEnter={[Function]}
-            onMouseLeave={[Function]}
+            onFocus={undefined}
+            onMouseEnter={undefined}
+            onMouseLeave={undefined}
             style={
               Object {
                 "background": "none",
@@ -22444,11 +22278,11 @@ exports[`Snapshots PostFooter drafts view: manager - scheduled post 1`] = `
           >
             <button
               disabled={undefined}
-              onBlur={[Function]}
+              onBlur={undefined}
               onClick={[Function]}
-              onFocus={[Function]}
-              onMouseEnter={[Function]}
-              onMouseLeave={[Function]}
+              onFocus={undefined}
+              onMouseEnter={undefined}
+              onMouseLeave={undefined}
               style={
                 Object {
                   "background": "none",
@@ -22497,11 +22331,11 @@ exports[`Snapshots PostFooter drafts view: manager - scheduled post 1`] = `
         >
           <button
             disabled={undefined}
-            onBlur={[Function]}
+            onBlur={undefined}
             onClick={[Function]}
-            onFocus={[Function]}
-            onMouseEnter={[Function]}
-            onMouseLeave={[Function]}
+            onFocus={undefined}
+            onMouseEnter={undefined}
+            onMouseLeave={undefined}
             style={
               Object {
                 "background": "none",
@@ -22552,11 +22386,11 @@ exports[`Snapshots PostFooter drafts view: manager - scheduled post 1`] = `
           />
           <button
             disabled={undefined}
-            onBlur={[Function]}
+            onBlur={undefined}
             onClick={[Function]}
-            onFocus={[Function]}
-            onMouseEnter={[Function]}
-            onMouseLeave={[Function]}
+            onFocus={undefined}
+            onMouseEnter={undefined}
+            onMouseLeave={undefined}
             style={
               Object {
                 "background": "none",
@@ -22670,11 +22504,11 @@ exports[`Snapshots PostFooter drafts view: manager 1`] = `
           >
             <button
               disabled={undefined}
-              onBlur={[Function]}
+              onBlur={undefined}
               onClick={[Function]}
-              onFocus={[Function]}
-              onMouseEnter={[Function]}
-              onMouseLeave={[Function]}
+              onFocus={undefined}
+              onMouseEnter={undefined}
+              onMouseLeave={undefined}
               style={
                 Object {
                   "background": "none",
@@ -22723,11 +22557,11 @@ exports[`Snapshots PostFooter drafts view: manager 1`] = `
         >
           <button
             disabled={undefined}
-            onBlur={[Function]}
+            onBlur={undefined}
             onClick={[Function]}
-            onFocus={[Function]}
-            onMouseEnter={[Function]}
-            onMouseLeave={[Function]}
+            onFocus={undefined}
+            onMouseEnter={undefined}
+            onMouseLeave={undefined}
             style={
               Object {
                 "background": "none",
@@ -22778,11 +22612,11 @@ exports[`Snapshots PostFooter drafts view: manager 1`] = `
           />
           <button
             disabled={undefined}
-            onBlur={[Function]}
+            onBlur={undefined}
             onClick={[Function]}
-            onFocus={[Function]}
-            onMouseEnter={[Function]}
-            onMouseLeave={[Function]}
+            onFocus={undefined}
+            onMouseEnter={undefined}
+            onMouseLeave={undefined}
             style={
               Object {
                 "background": "none",
@@ -22932,11 +22766,11 @@ exports[`Snapshots PostFooter drafts view: manager past due 1`] = `
           >
             <button
               disabled={undefined}
-              onBlur={[Function]}
+              onBlur={undefined}
               onClick={[Function]}
-              onFocus={[Function]}
-              onMouseEnter={[Function]}
-              onMouseLeave={[Function]}
+              onFocus={undefined}
+              onMouseEnter={undefined}
+              onMouseLeave={undefined}
               style={
                 Object {
                   "background": "none",
@@ -22985,11 +22819,11 @@ exports[`Snapshots PostFooter drafts view: manager past due 1`] = `
         >
           <button
             disabled={undefined}
-            onBlur={[Function]}
+            onBlur={undefined}
             onClick={[Function]}
-            onFocus={[Function]}
-            onMouseEnter={[Function]}
-            onMouseLeave={[Function]}
+            onFocus={undefined}
+            onMouseEnter={undefined}
+            onMouseLeave={undefined}
             style={
               Object {
                 "background": "none",
@@ -23040,11 +22874,11 @@ exports[`Snapshots PostFooter drafts view: manager past due 1`] = `
           />
           <button
             disabled={undefined}
-            onBlur={[Function]}
+            onBlur={undefined}
             onClick={[Function]}
-            onFocus={[Function]}
-            onMouseEnter={[Function]}
-            onMouseLeave={[Function]}
+            onFocus={undefined}
+            onMouseEnter={undefined}
+            onMouseLeave={undefined}
             style={
               Object {
                 "background": "none",
@@ -23233,11 +23067,11 @@ exports[`Snapshots PostFooter drafts view: not manager 1`] = `
           >
             <button
               disabled={undefined}
-              onBlur={[Function]}
+              onBlur={undefined}
               onClick={[Function]}
-              onFocus={[Function]}
-              onMouseEnter={[Function]}
-              onMouseLeave={[Function]}
+              onFocus={undefined}
+              onMouseEnter={undefined}
+              onMouseLeave={undefined}
               style={
                 Object {
                   "background": "none",
@@ -23286,11 +23120,11 @@ exports[`Snapshots PostFooter drafts view: not manager 1`] = `
         >
           <button
             disabled={undefined}
-            onBlur={[Function]}
+            onBlur={undefined}
             onClick={[Function]}
-            onFocus={[Function]}
-            onMouseEnter={[Function]}
-            onMouseLeave={[Function]}
+            onFocus={undefined}
+            onMouseEnter={undefined}
+            onMouseLeave={undefined}
             style={
               Object {
                 "background": "none",
@@ -23341,11 +23175,11 @@ exports[`Snapshots PostFooter drafts view: not manager 1`] = `
           />
           <button
             disabled={undefined}
-            onBlur={[Function]}
+            onBlur={undefined}
             onClick={[Function]}
-            onFocus={[Function]}
-            onMouseEnter={[Function]}
-            onMouseLeave={[Function]}
+            onFocus={undefined}
+            onMouseEnter={undefined}
+            onMouseLeave={undefined}
             style={
               Object {
                 "background": "none",
@@ -23495,11 +23329,11 @@ exports[`Snapshots PostFooter drafts view: not manager past due 1`] = `
           >
             <button
               disabled={undefined}
-              onBlur={[Function]}
+              onBlur={undefined}
               onClick={[Function]}
-              onFocus={[Function]}
-              onMouseEnter={[Function]}
-              onMouseLeave={[Function]}
+              onFocus={undefined}
+              onMouseEnter={undefined}
+              onMouseLeave={undefined}
               style={
                 Object {
                   "background": "none",
@@ -23548,11 +23382,11 @@ exports[`Snapshots PostFooter drafts view: not manager past due 1`] = `
         >
           <button
             disabled={undefined}
-            onBlur={[Function]}
+            onBlur={undefined}
             onClick={[Function]}
-            onFocus={[Function]}
-            onMouseEnter={[Function]}
-            onMouseLeave={[Function]}
+            onFocus={undefined}
+            onMouseEnter={undefined}
+            onMouseLeave={undefined}
             style={
               Object {
                 "background": "none",
@@ -23603,11 +23437,11 @@ exports[`Snapshots PostFooter drafts view: not manager past due 1`] = `
           />
           <button
             disabled={undefined}
-            onBlur={[Function]}
+            onBlur={undefined}
             onClick={undefined}
-            onFocus={[Function]}
-            onMouseEnter={[Function]}
-            onMouseLeave={[Function]}
+            onFocus={undefined}
+            onMouseEnter={undefined}
+            onMouseLeave={undefined}
             style={
               Object {
                 "background": "none",
@@ -23885,11 +23719,11 @@ exports[`Snapshots PostFooter isConfirmingDelete 1`] = `
           >
             <button
               disabled={undefined}
-              onBlur={[Function]}
+              onBlur={undefined}
               onClick={[Function]}
-              onFocus={[Function]}
-              onMouseEnter={[Function]}
-              onMouseLeave={[Function]}
+              onFocus={undefined}
+              onMouseEnter={undefined}
+              onMouseLeave={undefined}
               style={
                 Object {
                   "background": "none",
@@ -23937,11 +23771,11 @@ exports[`Snapshots PostFooter isConfirmingDelete 1`] = `
           >
             <button
               disabled={undefined}
-              onBlur={[Function]}
+              onBlur={undefined}
               onClick={[Function]}
-              onFocus={[Function]}
-              onMouseEnter={[Function]}
-              onMouseLeave={[Function]}
+              onFocus={undefined}
+              onMouseEnter={undefined}
+              onMouseLeave={undefined}
               style={
                 Object {
                   "background": "none",
@@ -23990,11 +23824,11 @@ exports[`Snapshots PostFooter isConfirmingDelete 1`] = `
         >
           <button
             disabled={undefined}
-            onBlur={[Function]}
+            onBlur={undefined}
             onClick={[Function]}
-            onFocus={[Function]}
-            onMouseEnter={[Function]}
-            onMouseLeave={[Function]}
+            onFocus={undefined}
+            onMouseEnter={undefined}
+            onMouseLeave={undefined}
             style={
               Object {
                 "background": "none",
@@ -24045,11 +23879,11 @@ exports[`Snapshots PostFooter isConfirmingDelete 1`] = `
           />
           <button
             disabled={undefined}
-            onBlur={[Function]}
+            onBlur={undefined}
             onClick={undefined}
-            onFocus={[Function]}
-            onMouseEnter={[Function]}
-            onMouseLeave={[Function]}
+            onFocus={undefined}
+            onMouseEnter={undefined}
+            onMouseLeave={undefined}
             style={
               Object {
                 "background": "none",
@@ -24238,11 +24072,11 @@ exports[`Snapshots PostFooter managerIsConfirmingDelete 1`] = `
           >
             <button
               disabled={undefined}
-              onBlur={[Function]}
+              onBlur={undefined}
               onClick={[Function]}
-              onFocus={[Function]}
-              onMouseEnter={[Function]}
-              onMouseLeave={[Function]}
+              onFocus={undefined}
+              onMouseEnter={undefined}
+              onMouseLeave={undefined}
               style={
                 Object {
                   "background": "none",
@@ -24290,11 +24124,11 @@ exports[`Snapshots PostFooter managerIsConfirmingDelete 1`] = `
           >
             <button
               disabled={undefined}
-              onBlur={[Function]}
+              onBlur={undefined}
               onClick={[Function]}
-              onFocus={[Function]}
-              onMouseEnter={[Function]}
-              onMouseLeave={[Function]}
+              onFocus={undefined}
+              onMouseEnter={undefined}
+              onMouseLeave={undefined}
               style={
                 Object {
                   "background": "none",
@@ -24343,11 +24177,11 @@ exports[`Snapshots PostFooter managerIsConfirmingDelete 1`] = `
         >
           <button
             disabled={undefined}
-            onBlur={[Function]}
+            onBlur={undefined}
             onClick={[Function]}
-            onFocus={[Function]}
-            onMouseEnter={[Function]}
-            onMouseLeave={[Function]}
+            onFocus={undefined}
+            onMouseEnter={undefined}
+            onMouseLeave={undefined}
             style={
               Object {
                 "background": "none",
@@ -24398,11 +24232,11 @@ exports[`Snapshots PostFooter managerIsConfirmingDelete 1`] = `
           />
           <button
             disabled={undefined}
-            onBlur={[Function]}
+            onBlur={undefined}
             onClick={[Function]}
-            onFocus={[Function]}
-            onMouseEnter={[Function]}
-            onMouseLeave={[Function]}
+            onFocus={undefined}
+            onMouseEnter={undefined}
+            onMouseLeave={undefined}
             style={
               Object {
                 "background": "none",
@@ -24525,11 +24359,11 @@ exports[`Snapshots PostFooterApproval approval view: manager 1`] = `
     />
     <button
       disabled={undefined}
-      onBlur={[Function]}
+      onBlur={undefined}
       onClick={[Function]}
-      onFocus={[Function]}
-      onMouseEnter={[Function]}
-      onMouseLeave={[Function]}
+      onFocus={undefined}
+      onMouseEnter={undefined}
+      onMouseLeave={undefined}
       style={
         Object {
           "background": "none",
@@ -24585,11 +24419,11 @@ exports[`Snapshots PostFooterApproval approval view: manager past due 1`] = `
     />
     <button
       disabled={undefined}
-      onBlur={[Function]}
+      onBlur={undefined}
       onClick={[Function]}
-      onFocus={[Function]}
-      onMouseEnter={[Function]}
-      onMouseLeave={[Function]}
+      onFocus={undefined}
+      onMouseEnter={undefined}
+      onMouseLeave={undefined}
       style={
         Object {
           "background": "none",
@@ -24647,11 +24481,11 @@ exports[`Snapshots PostFooterApproval approval view: not manager. past due 1`] =
     />
     <button
       disabled={undefined}
-      onBlur={[Function]}
+      onBlur={undefined}
       onClick={[Function]}
-      onFocus={[Function]}
-      onMouseEnter={[Function]}
-      onMouseLeave={[Function]}
+      onFocus={undefined}
+      onMouseEnter={undefined}
+      onMouseLeave={undefined}
       style={
         Object {
           "background": "none",
@@ -24709,11 +24543,11 @@ exports[`Snapshots PostFooterApproval drafts view: manager 1`] = `
     />
     <button
       disabled={undefined}
-      onBlur={[Function]}
+      onBlur={undefined}
       onClick={[Function]}
-      onFocus={[Function]}
-      onMouseEnter={[Function]}
-      onMouseLeave={[Function]}
+      onFocus={undefined}
+      onMouseEnter={undefined}
+      onMouseLeave={undefined}
       style={
         Object {
           "background": "none",
@@ -24769,11 +24603,11 @@ exports[`Snapshots PostFooterApproval drafts view: manager past due 1`] = `
     />
     <button
       disabled={undefined}
-      onBlur={[Function]}
+      onBlur={undefined}
       onClick={[Function]}
-      onFocus={[Function]}
-      onMouseEnter={[Function]}
-      onMouseLeave={[Function]}
+      onFocus={undefined}
+      onMouseEnter={undefined}
+      onMouseLeave={undefined}
       style={
         Object {
           "background": "none",
@@ -24829,11 +24663,11 @@ exports[`Snapshots PostFooterApproval drafts view: not manager 1`] = `
     />
     <button
       disabled={undefined}
-      onBlur={[Function]}
+      onBlur={undefined}
       onClick={[Function]}
-      onFocus={[Function]}
-      onMouseEnter={[Function]}
-      onMouseLeave={[Function]}
+      onFocus={undefined}
+      onMouseEnter={undefined}
+      onMouseLeave={undefined}
       style={
         Object {
           "background": "none",
@@ -24891,11 +24725,11 @@ exports[`Snapshots PostFooterApproval drafts view: not manager. past due 1`] = `
     />
     <button
       disabled={undefined}
-      onBlur={[Function]}
+      onBlur={undefined}
       onClick={[Function]}
-      onFocus={[Function]}
-      onMouseEnter={[Function]}
-      onMouseLeave={[Function]}
+      onFocus={undefined}
+      onMouseEnter={undefined}
+      onMouseLeave={undefined}
       style={
         Object {
           "background": "none",
@@ -24951,11 +24785,11 @@ exports[`Snapshots PostFooterDelete default 1`] = `
     >
       <button
         disabled={undefined}
-        onBlur={[Function]}
+        onBlur={undefined}
         onClick={[Function]}
-        onFocus={[Function]}
-        onMouseEnter={[Function]}
-        onMouseLeave={[Function]}
+        onFocus={undefined}
+        onMouseEnter={undefined}
+        onMouseLeave={undefined}
         style={
           Object {
             "background": "none",
@@ -25010,11 +24844,11 @@ exports[`Snapshots PostFooterDelete isConfirmingDelete 1`] = `
     >
       <button
         disabled={undefined}
-        onBlur={[Function]}
+        onBlur={undefined}
         onClick={[Function]}
-        onFocus={[Function]}
-        onMouseEnter={[Function]}
-        onMouseLeave={[Function]}
+        onFocus={undefined}
+        onMouseEnter={undefined}
+        onMouseLeave={undefined}
         style={
           Object {
             "background": "none",
@@ -25062,11 +24896,11 @@ exports[`Snapshots PostFooterDelete isConfirmingDelete 1`] = `
     >
       <button
         disabled={undefined}
-        onBlur={[Function]}
+        onBlur={undefined}
         onClick={[Function]}
-        onFocus={[Function]}
-        onMouseEnter={[Function]}
-        onMouseLeave={[Function]}
+        onFocus={undefined}
+        onMouseEnter={undefined}
+        onMouseLeave={undefined}
         style={
           Object {
             "background": "none",
@@ -26270,11 +26104,11 @@ exports[`Snapshots PostList default 1`] = `
                       >
                         <button
                           disabled={undefined}
-                          onBlur={[Function]}
+                          onBlur={undefined}
                           onClick={[Function]}
-                          onFocus={[Function]}
-                          onMouseEnter={[Function]}
-                          onMouseLeave={[Function]}
+                          onFocus={undefined}
+                          onMouseEnter={undefined}
+                          onMouseLeave={undefined}
                           style={
                             Object {
                               "background": "none",
@@ -26323,11 +26157,11 @@ exports[`Snapshots PostList default 1`] = `
                     >
                       <button
                         disabled={undefined}
-                        onBlur={[Function]}
+                        onBlur={undefined}
                         onClick={[Function]}
-                        onFocus={[Function]}
-                        onMouseEnter={[Function]}
-                        onMouseLeave={[Function]}
+                        onFocus={undefined}
+                        onMouseEnter={undefined}
+                        onMouseLeave={undefined}
                         style={
                           Object {
                             "background": "none",
@@ -26378,11 +26212,11 @@ exports[`Snapshots PostList default 1`] = `
                       />
                       <button
                         disabled={undefined}
-                        onBlur={[Function]}
+                        onBlur={undefined}
                         onClick={[Function]}
-                        onFocus={[Function]}
-                        onMouseEnter={[Function]}
-                        onMouseLeave={[Function]}
+                        onFocus={undefined}
+                        onMouseEnter={undefined}
+                        onMouseLeave={undefined}
                         style={
                           Object {
                             "background": "none",
@@ -26682,11 +26516,11 @@ exports[`Snapshots PostList default 1`] = `
                       >
                         <button
                           disabled={undefined}
-                          onBlur={[Function]}
+                          onBlur={undefined}
                           onClick={[Function]}
-                          onFocus={[Function]}
-                          onMouseEnter={[Function]}
-                          onMouseLeave={[Function]}
+                          onFocus={undefined}
+                          onMouseEnter={undefined}
+                          onMouseLeave={undefined}
                           style={
                             Object {
                               "background": "none",
@@ -26735,11 +26569,11 @@ exports[`Snapshots PostList default 1`] = `
                     >
                       <button
                         disabled={undefined}
-                        onBlur={[Function]}
+                        onBlur={undefined}
                         onClick={[Function]}
-                        onFocus={[Function]}
-                        onMouseEnter={[Function]}
-                        onMouseLeave={[Function]}
+                        onFocus={undefined}
+                        onMouseEnter={undefined}
+                        onMouseLeave={undefined}
                         style={
                           Object {
                             "background": "none",
@@ -26790,11 +26624,11 @@ exports[`Snapshots PostList default 1`] = `
                       />
                       <button
                         disabled={undefined}
-                        onBlur={[Function]}
+                        onBlur={undefined}
                         onClick={[Function]}
-                        onFocus={[Function]}
-                        onMouseEnter={[Function]}
-                        onMouseLeave={[Function]}
+                        onFocus={undefined}
+                        onMouseEnter={undefined}
+                        onMouseLeave={undefined}
                         style={
                           Object {
                             "background": "none",
@@ -27133,11 +26967,11 @@ exports[`Snapshots PostList image posts 1`] = `
                       >
                         <button
                           disabled={undefined}
-                          onBlur={[Function]}
+                          onBlur={undefined}
                           onClick={[Function]}
-                          onFocus={[Function]}
-                          onMouseEnter={[Function]}
-                          onMouseLeave={[Function]}
+                          onFocus={undefined}
+                          onMouseEnter={undefined}
+                          onMouseLeave={undefined}
                           style={
                             Object {
                               "background": "none",
@@ -27186,11 +27020,11 @@ exports[`Snapshots PostList image posts 1`] = `
                     >
                       <button
                         disabled={undefined}
-                        onBlur={[Function]}
+                        onBlur={undefined}
                         onClick={[Function]}
-                        onFocus={[Function]}
-                        onMouseEnter={[Function]}
-                        onMouseLeave={[Function]}
+                        onFocus={undefined}
+                        onMouseEnter={undefined}
+                        onMouseLeave={undefined}
                         style={
                           Object {
                             "background": "none",
@@ -27241,11 +27075,11 @@ exports[`Snapshots PostList image posts 1`] = `
                       />
                       <button
                         disabled={undefined}
-                        onBlur={[Function]}
+                        onBlur={undefined}
                         onClick={[Function]}
-                        onFocus={[Function]}
-                        onMouseEnter={[Function]}
-                        onMouseLeave={[Function]}
+                        onFocus={undefined}
+                        onMouseEnter={undefined}
+                        onMouseLeave={undefined}
                         style={
                           Object {
                             "background": "none",
@@ -27569,11 +27403,11 @@ exports[`Snapshots PostList image posts 1`] = `
                       >
                         <button
                           disabled={undefined}
-                          onBlur={[Function]}
+                          onBlur={undefined}
                           onClick={[Function]}
-                          onFocus={[Function]}
-                          onMouseEnter={[Function]}
-                          onMouseLeave={[Function]}
+                          onFocus={undefined}
+                          onMouseEnter={undefined}
+                          onMouseLeave={undefined}
                           style={
                             Object {
                               "background": "none",
@@ -27622,11 +27456,11 @@ exports[`Snapshots PostList image posts 1`] = `
                     >
                       <button
                         disabled={undefined}
-                        onBlur={[Function]}
+                        onBlur={undefined}
                         onClick={[Function]}
-                        onFocus={[Function]}
-                        onMouseEnter={[Function]}
-                        onMouseLeave={[Function]}
+                        onFocus={undefined}
+                        onMouseEnter={undefined}
+                        onMouseLeave={undefined}
                         style={
                           Object {
                             "background": "none",
@@ -27677,11 +27511,11 @@ exports[`Snapshots PostList image posts 1`] = `
                       />
                       <button
                         disabled={undefined}
-                        onBlur={[Function]}
+                        onBlur={undefined}
                         onClick={[Function]}
-                        onFocus={[Function]}
-                        onMouseEnter={[Function]}
-                        onMouseLeave={[Function]}
+                        onFocus={undefined}
+                        onMouseEnter={undefined}
+                        onMouseLeave={undefined}
                         style={
                           Object {
                             "background": "none",
@@ -28135,11 +27969,11 @@ exports[`Snapshots PostList link posts 1`] = `
                       >
                         <button
                           disabled={undefined}
-                          onBlur={[Function]}
+                          onBlur={undefined}
                           onClick={[Function]}
-                          onFocus={[Function]}
-                          onMouseEnter={[Function]}
-                          onMouseLeave={[Function]}
+                          onFocus={undefined}
+                          onMouseEnter={undefined}
+                          onMouseLeave={undefined}
                           style={
                             Object {
                               "background": "none",
@@ -28188,11 +28022,11 @@ exports[`Snapshots PostList link posts 1`] = `
                     >
                       <button
                         disabled={undefined}
-                        onBlur={[Function]}
+                        onBlur={undefined}
                         onClick={[Function]}
-                        onFocus={[Function]}
-                        onMouseEnter={[Function]}
-                        onMouseLeave={[Function]}
+                        onFocus={undefined}
+                        onMouseEnter={undefined}
+                        onMouseLeave={undefined}
                         style={
                           Object {
                             "background": "none",
@@ -28243,11 +28077,11 @@ exports[`Snapshots PostList link posts 1`] = `
                       />
                       <button
                         disabled={undefined}
-                        onBlur={[Function]}
+                        onBlur={undefined}
                         onClick={[Function]}
-                        onFocus={[Function]}
-                        onMouseEnter={[Function]}
-                        onMouseLeave={[Function]}
+                        onFocus={undefined}
+                        onMouseEnter={undefined}
+                        onMouseLeave={undefined}
                         style={
                           Object {
                             "background": "none",
@@ -28686,11 +28520,11 @@ exports[`Snapshots PostList link posts 1`] = `
                       >
                         <button
                           disabled={undefined}
-                          onBlur={[Function]}
+                          onBlur={undefined}
                           onClick={[Function]}
-                          onFocus={[Function]}
-                          onMouseEnter={[Function]}
-                          onMouseLeave={[Function]}
+                          onFocus={undefined}
+                          onMouseEnter={undefined}
+                          onMouseLeave={undefined}
                           style={
                             Object {
                               "background": "none",
@@ -28739,11 +28573,11 @@ exports[`Snapshots PostList link posts 1`] = `
                     >
                       <button
                         disabled={undefined}
-                        onBlur={[Function]}
+                        onBlur={undefined}
                         onClick={[Function]}
-                        onFocus={[Function]}
-                        onMouseEnter={[Function]}
-                        onMouseLeave={[Function]}
+                        onFocus={undefined}
+                        onMouseEnter={undefined}
+                        onMouseLeave={undefined}
                         style={
                           Object {
                             "background": "none",
@@ -28794,11 +28628,11 @@ exports[`Snapshots PostList link posts 1`] = `
                       />
                       <button
                         disabled={undefined}
-                        onBlur={[Function]}
+                        onBlur={undefined}
                         onClick={[Function]}
-                        onFocus={[Function]}
-                        onMouseEnter={[Function]}
-                        onMouseLeave={[Function]}
+                        onFocus={undefined}
+                        onMouseEnter={undefined}
+                        onMouseLeave={undefined}
                         style={
                           Object {
                             "background": "none",
@@ -29113,11 +28947,11 @@ exports[`Snapshots PostList missing type 1`] = `
                       >
                         <button
                           disabled={undefined}
-                          onBlur={[Function]}
+                          onBlur={undefined}
                           onClick={[Function]}
-                          onFocus={[Function]}
-                          onMouseEnter={[Function]}
-                          onMouseLeave={[Function]}
+                          onFocus={undefined}
+                          onMouseEnter={undefined}
+                          onMouseLeave={undefined}
                           style={
                             Object {
                               "background": "none",
@@ -29166,11 +29000,11 @@ exports[`Snapshots PostList missing type 1`] = `
                     >
                       <button
                         disabled={undefined}
-                        onBlur={[Function]}
+                        onBlur={undefined}
                         onClick={[Function]}
-                        onFocus={[Function]}
-                        onMouseEnter={[Function]}
-                        onMouseLeave={[Function]}
+                        onFocus={undefined}
+                        onMouseEnter={undefined}
+                        onMouseLeave={undefined}
                         style={
                           Object {
                             "background": "none",
@@ -29221,11 +29055,11 @@ exports[`Snapshots PostList missing type 1`] = `
                       />
                       <button
                         disabled={undefined}
-                        onBlur={[Function]}
+                        onBlur={undefined}
                         onClick={[Function]}
-                        onFocus={[Function]}
-                        onMouseEnter={[Function]}
-                        onMouseLeave={[Function]}
+                        onFocus={undefined}
+                        onMouseEnter={undefined}
+                        onMouseLeave={undefined}
                         style={
                           Object {
                             "background": "none",
@@ -29525,11 +29359,11 @@ exports[`Snapshots PostList missing type 1`] = `
                       >
                         <button
                           disabled={undefined}
-                          onBlur={[Function]}
+                          onBlur={undefined}
                           onClick={[Function]}
-                          onFocus={[Function]}
-                          onMouseEnter={[Function]}
-                          onMouseLeave={[Function]}
+                          onFocus={undefined}
+                          onMouseEnter={undefined}
+                          onMouseLeave={undefined}
                           style={
                             Object {
                               "background": "none",
@@ -29578,11 +29412,11 @@ exports[`Snapshots PostList missing type 1`] = `
                     >
                       <button
                         disabled={undefined}
-                        onBlur={[Function]}
+                        onBlur={undefined}
                         onClick={[Function]}
-                        onFocus={[Function]}
-                        onMouseEnter={[Function]}
-                        onMouseLeave={[Function]}
+                        onFocus={undefined}
+                        onMouseEnter={undefined}
+                        onMouseLeave={undefined}
                         style={
                           Object {
                             "background": "none",
@@ -29633,11 +29467,11 @@ exports[`Snapshots PostList missing type 1`] = `
                       />
                       <button
                         disabled={undefined}
-                        onBlur={[Function]}
+                        onBlur={undefined}
                         onClick={[Function]}
-                        onFocus={[Function]}
-                        onMouseEnter={[Function]}
-                        onMouseLeave={[Function]}
+                        onFocus={undefined}
+                        onMouseEnter={undefined}
+                        onMouseLeave={undefined}
                         style={
                           Object {
                             "background": "none",
@@ -30076,11 +29910,11 @@ exports[`Snapshots PostList multiple image posts 1`] = `
                       >
                         <button
                           disabled={undefined}
-                          onBlur={[Function]}
+                          onBlur={undefined}
                           onClick={[Function]}
-                          onFocus={[Function]}
-                          onMouseEnter={[Function]}
-                          onMouseLeave={[Function]}
+                          onFocus={undefined}
+                          onMouseEnter={undefined}
+                          onMouseLeave={undefined}
                           style={
                             Object {
                               "background": "none",
@@ -30129,11 +29963,11 @@ exports[`Snapshots PostList multiple image posts 1`] = `
                     >
                       <button
                         disabled={undefined}
-                        onBlur={[Function]}
+                        onBlur={undefined}
                         onClick={[Function]}
-                        onFocus={[Function]}
-                        onMouseEnter={[Function]}
-                        onMouseLeave={[Function]}
+                        onFocus={undefined}
+                        onMouseEnter={undefined}
+                        onMouseLeave={undefined}
                         style={
                           Object {
                             "background": "none",
@@ -30184,11 +30018,11 @@ exports[`Snapshots PostList multiple image posts 1`] = `
                       />
                       <button
                         disabled={undefined}
-                        onBlur={[Function]}
+                        onBlur={undefined}
                         onClick={[Function]}
-                        onFocus={[Function]}
-                        onMouseEnter={[Function]}
-                        onMouseLeave={[Function]}
+                        onFocus={undefined}
+                        onMouseEnter={undefined}
+                        onMouseLeave={undefined}
                         style={
                           Object {
                             "background": "none",
@@ -30612,11 +30446,11 @@ exports[`Snapshots PostList multiple image posts 1`] = `
                       >
                         <button
                           disabled={undefined}
-                          onBlur={[Function]}
+                          onBlur={undefined}
                           onClick={[Function]}
-                          onFocus={[Function]}
-                          onMouseEnter={[Function]}
-                          onMouseLeave={[Function]}
+                          onFocus={undefined}
+                          onMouseEnter={undefined}
+                          onMouseLeave={undefined}
                           style={
                             Object {
                               "background": "none",
@@ -30665,11 +30499,11 @@ exports[`Snapshots PostList multiple image posts 1`] = `
                     >
                       <button
                         disabled={undefined}
-                        onBlur={[Function]}
+                        onBlur={undefined}
                         onClick={[Function]}
-                        onFocus={[Function]}
-                        onMouseEnter={[Function]}
-                        onMouseLeave={[Function]}
+                        onFocus={undefined}
+                        onMouseEnter={undefined}
+                        onMouseLeave={undefined}
                         style={
                           Object {
                             "background": "none",
@@ -30720,11 +30554,11 @@ exports[`Snapshots PostList multiple image posts 1`] = `
                       />
                       <button
                         disabled={undefined}
-                        onBlur={[Function]}
+                        onBlur={undefined}
                         onClick={[Function]}
-                        onFocus={[Function]}
-                        onMouseEnter={[Function]}
-                        onMouseLeave={[Function]}
+                        onFocus={undefined}
+                        onMouseEnter={undefined}
+                        onMouseLeave={undefined}
                         style={
                           Object {
                             "background": "none",
@@ -31000,11 +30834,11 @@ exports[`Snapshots PostList unscheduled posts 1`] = `
                       >
                         <button
                           disabled={undefined}
-                          onBlur={[Function]}
+                          onBlur={undefined}
                           onClick={[Function]}
-                          onFocus={[Function]}
-                          onMouseEnter={[Function]}
-                          onMouseLeave={[Function]}
+                          onFocus={undefined}
+                          onMouseEnter={undefined}
+                          onMouseLeave={undefined}
                           style={
                             Object {
                               "background": "none",
@@ -31053,11 +30887,11 @@ exports[`Snapshots PostList unscheduled posts 1`] = `
                     >
                       <button
                         disabled={undefined}
-                        onBlur={[Function]}
+                        onBlur={undefined}
                         onClick={[Function]}
-                        onFocus={[Function]}
-                        onMouseEnter={[Function]}
-                        onMouseLeave={[Function]}
+                        onFocus={undefined}
+                        onMouseEnter={undefined}
+                        onMouseLeave={undefined}
                         style={
                           Object {
                             "background": "none",
@@ -31108,11 +30942,11 @@ exports[`Snapshots PostList unscheduled posts 1`] = `
                       />
                       <button
                         disabled={undefined}
-                        onBlur={[Function]}
+                        onBlur={undefined}
                         onClick={[Function]}
-                        onFocus={[Function]}
-                        onMouseEnter={[Function]}
-                        onMouseLeave={[Function]}
+                        onFocus={undefined}
+                        onMouseEnter={undefined}
+                        onMouseLeave={undefined}
                         style={
                           Object {
                             "background": "none",
@@ -31373,11 +31207,11 @@ exports[`Snapshots PostList unscheduled posts 1`] = `
                       >
                         <button
                           disabled={undefined}
-                          onBlur={[Function]}
+                          onBlur={undefined}
                           onClick={[Function]}
-                          onFocus={[Function]}
-                          onMouseEnter={[Function]}
-                          onMouseLeave={[Function]}
+                          onFocus={undefined}
+                          onMouseEnter={undefined}
+                          onMouseLeave={undefined}
                           style={
                             Object {
                               "background": "none",
@@ -31426,11 +31260,11 @@ exports[`Snapshots PostList unscheduled posts 1`] = `
                     >
                       <button
                         disabled={undefined}
-                        onBlur={[Function]}
+                        onBlur={undefined}
                         onClick={[Function]}
-                        onFocus={[Function]}
-                        onMouseEnter={[Function]}
-                        onMouseLeave={[Function]}
+                        onFocus={undefined}
+                        onMouseEnter={undefined}
+                        onMouseLeave={undefined}
                         style={
                           Object {
                             "background": "none",
@@ -31481,11 +31315,11 @@ exports[`Snapshots PostList unscheduled posts 1`] = `
                       />
                       <button
                         disabled={undefined}
-                        onBlur={[Function]}
+                        onBlur={undefined}
                         onClick={[Function]}
-                        onFocus={[Function]}
-                        onMouseEnter={[Function]}
-                        onMouseLeave={[Function]}
+                        onFocus={undefined}
+                        onMouseEnter={undefined}
+                        onMouseLeave={undefined}
                         style={
                           Object {
                             "background": "none",
@@ -31858,11 +31692,11 @@ exports[`Snapshots PostList video posts 1`] = `
                       >
                         <button
                           disabled={undefined}
-                          onBlur={[Function]}
+                          onBlur={undefined}
                           onClick={[Function]}
-                          onFocus={[Function]}
-                          onMouseEnter={[Function]}
-                          onMouseLeave={[Function]}
+                          onFocus={undefined}
+                          onMouseEnter={undefined}
+                          onMouseLeave={undefined}
                           style={
                             Object {
                               "background": "none",
@@ -31911,11 +31745,11 @@ exports[`Snapshots PostList video posts 1`] = `
                     >
                       <button
                         disabled={undefined}
-                        onBlur={[Function]}
+                        onBlur={undefined}
                         onClick={[Function]}
-                        onFocus={[Function]}
-                        onMouseEnter={[Function]}
-                        onMouseLeave={[Function]}
+                        onFocus={undefined}
+                        onMouseEnter={undefined}
+                        onMouseLeave={undefined}
                         style={
                           Object {
                             "background": "none",
@@ -31966,11 +31800,11 @@ exports[`Snapshots PostList video posts 1`] = `
                       />
                       <button
                         disabled={undefined}
-                        onBlur={[Function]}
+                        onBlur={undefined}
                         onClick={[Function]}
-                        onFocus={[Function]}
-                        onMouseEnter={[Function]}
-                        onMouseLeave={[Function]}
+                        onFocus={undefined}
+                        onMouseEnter={undefined}
+                        onMouseLeave={undefined}
                         style={
                           Object {
                             "background": "none",
@@ -32328,11 +32162,11 @@ exports[`Snapshots PostList video posts 1`] = `
                       >
                         <button
                           disabled={undefined}
-                          onBlur={[Function]}
+                          onBlur={undefined}
                           onClick={[Function]}
-                          onFocus={[Function]}
-                          onMouseEnter={[Function]}
-                          onMouseLeave={[Function]}
+                          onFocus={undefined}
+                          onMouseEnter={undefined}
+                          onMouseLeave={undefined}
                           style={
                             Object {
                               "background": "none",
@@ -32381,11 +32215,11 @@ exports[`Snapshots PostList video posts 1`] = `
                     >
                       <button
                         disabled={undefined}
-                        onBlur={[Function]}
+                        onBlur={undefined}
                         onClick={[Function]}
-                        onFocus={[Function]}
-                        onMouseEnter={[Function]}
-                        onMouseLeave={[Function]}
+                        onFocus={undefined}
+                        onMouseEnter={undefined}
+                        onMouseLeave={undefined}
                         style={
                           Object {
                             "background": "none",
@@ -32436,11 +32270,11 @@ exports[`Snapshots PostList video posts 1`] = `
                       />
                       <button
                         disabled={undefined}
-                        onBlur={[Function]}
+                        onBlur={undefined}
                         onClick={[Function]}
-                        onFocus={[Function]}
-                        onMouseEnter={[Function]}
-                        onMouseLeave={[Function]}
+                        onFocus={undefined}
+                        onMouseEnter={undefined}
+                        onMouseLeave={undefined}
                         style={
                           Object {
                             "background": "none",
@@ -32982,11 +32816,11 @@ exports[`Snapshots TextPost default. All approval view. 1`] = `
                 >
                   <button
                     disabled={undefined}
-                    onBlur={[Function]}
+                    onBlur={undefined}
                     onClick={[Function]}
-                    onFocus={[Function]}
-                    onMouseEnter={[Function]}
-                    onMouseLeave={[Function]}
+                    onFocus={undefined}
+                    onMouseEnter={undefined}
+                    onMouseLeave={undefined}
                     style={
                       Object {
                         "background": "none",
@@ -33038,11 +32872,11 @@ exports[`Snapshots TextPost default. All approval view. 1`] = `
                 />
                 <button
                   disabled={undefined}
-                  onBlur={[Function]}
+                  onBlur={undefined}
                   onClick={undefined}
-                  onFocus={[Function]}
-                  onMouseEnter={[Function]}
-                  onMouseLeave={[Function]}
+                  onFocus={undefined}
+                  onMouseEnter={undefined}
+                  onMouseLeave={undefined}
                   style={
                     Object {
                       "background": "none",
@@ -33308,11 +33142,11 @@ exports[`Snapshots TextPost manager 1`] = `
                 >
                   <button
                     disabled={undefined}
-                    onBlur={[Function]}
+                    onBlur={undefined}
                     onClick={[Function]}
-                    onFocus={[Function]}
-                    onMouseEnter={[Function]}
-                    onMouseLeave={[Function]}
+                    onFocus={undefined}
+                    onMouseEnter={undefined}
+                    onMouseLeave={undefined}
                     style={
                       Object {
                         "background": "none",
@@ -33361,11 +33195,11 @@ exports[`Snapshots TextPost manager 1`] = `
               >
                 <button
                   disabled={undefined}
-                  onBlur={[Function]}
+                  onBlur={undefined}
                   onClick={[Function]}
-                  onFocus={[Function]}
-                  onMouseEnter={[Function]}
-                  onMouseLeave={[Function]}
+                  onFocus={undefined}
+                  onMouseEnter={undefined}
+                  onMouseLeave={undefined}
                   style={
                     Object {
                       "background": "none",
@@ -33416,11 +33250,11 @@ exports[`Snapshots TextPost manager 1`] = `
                 />
                 <button
                   disabled={undefined}
-                  onBlur={[Function]}
+                  onBlur={undefined}
                   onClick={undefined}
-                  onFocus={[Function]}
-                  onMouseEnter={[Function]}
-                  onMouseLeave={[Function]}
+                  onFocus={undefined}
+                  onMouseEnter={undefined}
+                  onMouseLeave={undefined}
                   style={
                     Object {
                       "background": "none",
@@ -33471,11 +33305,11 @@ exports[`Snapshots TextPost manager 1`] = `
                 />
                 <button
                   disabled={undefined}
-                  onBlur={[Function]}
+                  onBlur={undefined}
                   onClick={[Function]}
-                  onFocus={[Function]}
-                  onMouseEnter={[Function]}
-                  onMouseLeave={[Function]}
+                  onFocus={undefined}
+                  onMouseEnter={undefined}
+                  onMouseLeave={undefined}
                   style={
                     Object {
                       "background": "none",
@@ -33981,11 +33815,11 @@ exports[`Snapshots TextPost past due 1`] = `
                 >
                   <button
                     disabled={undefined}
-                    onBlur={[Function]}
+                    onBlur={undefined}
                     onClick={[Function]}
-                    onFocus={[Function]}
-                    onMouseEnter={[Function]}
-                    onMouseLeave={[Function]}
+                    onFocus={undefined}
+                    onMouseEnter={undefined}
+                    onMouseLeave={undefined}
                     style={
                       Object {
                         "background": "none",
@@ -34037,11 +33871,11 @@ exports[`Snapshots TextPost past due 1`] = `
                 />
                 <button
                   disabled={undefined}
-                  onBlur={[Function]}
+                  onBlur={undefined}
                   onClick={undefined}
-                  onFocus={[Function]}
-                  onMouseEnter={[Function]}
-                  onMouseLeave={[Function]}
+                  onFocus={undefined}
+                  onMouseEnter={undefined}
+                  onMouseLeave={undefined}
                   style={
                     Object {
                       "background": "none",
@@ -34092,11 +33926,11 @@ exports[`Snapshots TextPost past due 1`] = `
                 />
                 <button
                   disabled={undefined}
-                  onBlur={[Function]}
+                  onBlur={undefined}
                   onClick={[Function]}
-                  onFocus={[Function]}
-                  onMouseEnter={[Function]}
-                  onMouseLeave={[Function]}
+                  onFocus={undefined}
+                  onMouseEnter={undefined}
+                  onMouseLeave={undefined}
                   style={
                     Object {
                       "background": "none",
@@ -34687,11 +34521,11 @@ exports[`Snapshots TextPost retweet 1`] = `
                 >
                   <button
                     disabled={undefined}
-                    onBlur={[Function]}
+                    onBlur={undefined}
                     onClick={[Function]}
-                    onFocus={[Function]}
-                    onMouseEnter={[Function]}
-                    onMouseLeave={[Function]}
+                    onFocus={undefined}
+                    onMouseEnter={undefined}
+                    onMouseLeave={undefined}
                     style={
                       Object {
                         "background": "none",
@@ -34743,11 +34577,11 @@ exports[`Snapshots TextPost retweet 1`] = `
                 />
                 <button
                   disabled={undefined}
-                  onBlur={[Function]}
+                  onBlur={undefined}
                   onClick={undefined}
-                  onFocus={[Function]}
-                  onMouseEnter={[Function]}
-                  onMouseLeave={[Function]}
+                  onFocus={undefined}
+                  onMouseEnter={undefined}
+                  onMouseLeave={undefined}
                   style={
                     Object {
                       "background": "none",
@@ -35133,11 +34967,11 @@ exports[`Snapshots TextPost retweet with comment 1`] = `
                 >
                   <button
                     disabled={undefined}
-                    onBlur={[Function]}
+                    onBlur={undefined}
                     onClick={[Function]}
-                    onFocus={[Function]}
-                    onMouseEnter={[Function]}
-                    onMouseLeave={[Function]}
+                    onFocus={undefined}
+                    onMouseEnter={undefined}
+                    onMouseLeave={undefined}
                     style={
                       Object {
                         "background": "none",
@@ -35189,11 +35023,11 @@ exports[`Snapshots TextPost retweet with comment 1`] = `
                 />
                 <button
                   disabled={undefined}
-                  onBlur={[Function]}
+                  onBlur={undefined}
                   onClick={undefined}
-                  onFocus={[Function]}
-                  onMouseEnter={[Function]}
-                  onMouseLeave={[Function]}
+                  onFocus={undefined}
+                  onMouseEnter={undefined}
+                  onMouseLeave={undefined}
                   style={
                     Object {
                       "background": "none",
@@ -35498,11 +35332,11 @@ exports[`Snapshots TextPost scheduled 1`] = `
                 >
                   <button
                     disabled={undefined}
-                    onBlur={[Function]}
+                    onBlur={undefined}
                     onClick={[Function]}
-                    onFocus={[Function]}
-                    onMouseEnter={[Function]}
-                    onMouseLeave={[Function]}
+                    onFocus={undefined}
+                    onMouseEnter={undefined}
+                    onMouseLeave={undefined}
                     style={
                       Object {
                         "background": "none",
@@ -35554,11 +35388,11 @@ exports[`Snapshots TextPost scheduled 1`] = `
                 />
                 <button
                   disabled={undefined}
-                  onBlur={[Function]}
+                  onBlur={undefined}
                   onClick={undefined}
-                  onFocus={[Function]}
-                  onMouseEnter={[Function]}
-                  onMouseLeave={[Function]}
+                  onFocus={undefined}
+                  onMouseEnter={undefined}
+                  onMouseLeave={undefined}
                   style={
                     Object {
                       "background": "none",
@@ -35882,11 +35716,11 @@ exports[`Snapshots VideoPost default. All drafts view. 1`] = `
                 >
                   <button
                     disabled={undefined}
-                    onBlur={[Function]}
+                    onBlur={undefined}
                     onClick={[Function]}
-                    onFocus={[Function]}
-                    onMouseEnter={[Function]}
-                    onMouseLeave={[Function]}
+                    onFocus={undefined}
+                    onMouseEnter={undefined}
+                    onMouseLeave={undefined}
                     style={
                       Object {
                         "background": "none",
@@ -35935,11 +35769,11 @@ exports[`Snapshots VideoPost default. All drafts view. 1`] = `
               >
                 <button
                   disabled={undefined}
-                  onBlur={[Function]}
+                  onBlur={undefined}
                   onClick={[Function]}
-                  onFocus={[Function]}
-                  onMouseEnter={[Function]}
-                  onMouseLeave={[Function]}
+                  onFocus={undefined}
+                  onMouseEnter={undefined}
+                  onMouseLeave={undefined}
                   style={
                     Object {
                       "background": "none",
@@ -35990,11 +35824,11 @@ exports[`Snapshots VideoPost default. All drafts view. 1`] = `
                 />
                 <button
                   disabled={undefined}
-                  onBlur={[Function]}
+                  onBlur={undefined}
                   onClick={undefined}
-                  onFocus={[Function]}
-                  onMouseEnter={[Function]}
-                  onMouseLeave={[Function]}
+                  onFocus={undefined}
+                  onMouseEnter={undefined}
+                  onMouseLeave={undefined}
                   style={
                     Object {
                       "background": "none",
@@ -36318,11 +36152,11 @@ exports[`Snapshots VideoPost manager 1`] = `
                 >
                   <button
                     disabled={undefined}
-                    onBlur={[Function]}
+                    onBlur={undefined}
                     onClick={[Function]}
-                    onFocus={[Function]}
-                    onMouseEnter={[Function]}
-                    onMouseLeave={[Function]}
+                    onFocus={undefined}
+                    onMouseEnter={undefined}
+                    onMouseLeave={undefined}
                     style={
                       Object {
                         "background": "none",
@@ -36371,11 +36205,11 @@ exports[`Snapshots VideoPost manager 1`] = `
               >
                 <button
                   disabled={undefined}
-                  onBlur={[Function]}
+                  onBlur={undefined}
                   onClick={[Function]}
-                  onFocus={[Function]}
-                  onMouseEnter={[Function]}
-                  onMouseLeave={[Function]}
+                  onFocus={undefined}
+                  onMouseEnter={undefined}
+                  onMouseLeave={undefined}
                   style={
                     Object {
                       "background": "none",
@@ -36426,11 +36260,11 @@ exports[`Snapshots VideoPost manager 1`] = `
                 />
                 <button
                   disabled={undefined}
-                  onBlur={[Function]}
+                  onBlur={undefined}
                   onClick={[Function]}
-                  onFocus={[Function]}
-                  onMouseEnter={[Function]}
-                  onMouseLeave={[Function]}
+                  onFocus={undefined}
+                  onMouseEnter={undefined}
+                  onMouseLeave={undefined}
                   style={
                     Object {
                       "background": "none",
@@ -37064,11 +36898,11 @@ exports[`Snapshots VideoPost past due 1`] = `
                 >
                   <button
                     disabled={undefined}
-                    onBlur={[Function]}
+                    onBlur={undefined}
                     onClick={[Function]}
-                    onFocus={[Function]}
-                    onMouseEnter={[Function]}
-                    onMouseLeave={[Function]}
+                    onFocus={undefined}
+                    onMouseEnter={undefined}
+                    onMouseLeave={undefined}
                     style={
                       Object {
                         "background": "none",
@@ -37117,11 +36951,11 @@ exports[`Snapshots VideoPost past due 1`] = `
               >
                 <button
                   disabled={undefined}
-                  onBlur={[Function]}
+                  onBlur={undefined}
                   onClick={[Function]}
-                  onFocus={[Function]}
-                  onMouseEnter={[Function]}
-                  onMouseLeave={[Function]}
+                  onFocus={undefined}
+                  onMouseEnter={undefined}
+                  onMouseLeave={undefined}
                   style={
                     Object {
                       "background": "none",
@@ -37172,11 +37006,11 @@ exports[`Snapshots VideoPost past due 1`] = `
                 />
                 <button
                   disabled={undefined}
-                  onBlur={[Function]}
+                  onBlur={undefined}
                   onClick={[Function]}
-                  onFocus={[Function]}
-                  onMouseEnter={[Function]}
-                  onMouseLeave={[Function]}
+                  onFocus={undefined}
+                  onMouseEnter={undefined}
+                  onMouseLeave={undefined}
                   style={
                     Object {
                       "background": "none",
@@ -37895,11 +37729,11 @@ exports[`Snapshots VideoPost retweet 1`] = `
                 >
                   <button
                     disabled={undefined}
-                    onBlur={[Function]}
+                    onBlur={undefined}
                     onClick={[Function]}
-                    onFocus={[Function]}
-                    onMouseEnter={[Function]}
-                    onMouseLeave={[Function]}
+                    onFocus={undefined}
+                    onMouseEnter={undefined}
+                    onMouseLeave={undefined}
                     style={
                       Object {
                         "background": "none",
@@ -37948,11 +37782,11 @@ exports[`Snapshots VideoPost retweet 1`] = `
               >
                 <button
                   disabled={undefined}
-                  onBlur={[Function]}
+                  onBlur={undefined}
                   onClick={[Function]}
-                  onFocus={[Function]}
-                  onMouseEnter={[Function]}
-                  onMouseLeave={[Function]}
+                  onFocus={undefined}
+                  onMouseEnter={undefined}
+                  onMouseLeave={undefined}
                   style={
                     Object {
                       "background": "none",
@@ -38003,11 +37837,11 @@ exports[`Snapshots VideoPost retweet 1`] = `
                 />
                 <button
                   disabled={undefined}
-                  onBlur={[Function]}
+                  onBlur={undefined}
                   onClick={undefined}
-                  onFocus={[Function]}
-                  onMouseEnter={[Function]}
-                  onMouseLeave={[Function]}
+                  onFocus={undefined}
+                  onMouseEnter={undefined}
+                  onMouseLeave={undefined}
                   style={
                     Object {
                       "background": "none",
@@ -38370,11 +38204,11 @@ exports[`Snapshots VideoPost scheduled 1`] = `
                 >
                   <button
                     disabled={undefined}
-                    onBlur={[Function]}
+                    onBlur={undefined}
                     onClick={[Function]}
-                    onFocus={[Function]}
-                    onMouseEnter={[Function]}
-                    onMouseLeave={[Function]}
+                    onFocus={undefined}
+                    onMouseEnter={undefined}
+                    onMouseLeave={undefined}
                     style={
                       Object {
                         "background": "none",
@@ -38423,11 +38257,11 @@ exports[`Snapshots VideoPost scheduled 1`] = `
               >
                 <button
                   disabled={undefined}
-                  onBlur={[Function]}
+                  onBlur={undefined}
                   onClick={[Function]}
-                  onFocus={[Function]}
-                  onMouseEnter={[Function]}
-                  onMouseLeave={[Function]}
+                  onFocus={undefined}
+                  onMouseEnter={undefined}
+                  onMouseLeave={undefined}
                   style={
                     Object {
                       "background": "none",
@@ -38478,11 +38312,11 @@ exports[`Snapshots VideoPost scheduled 1`] = `
                 />
                 <button
                   disabled={undefined}
-                  onBlur={[Function]}
+                  onBlur={undefined}
                   onClick={undefined}
-                  onFocus={[Function]}
-                  onMouseEnter={[Function]}
-                  onMouseLeave={[Function]}
+                  onFocus={undefined}
+                  onMouseEnter={undefined}
+                  onMouseLeave={undefined}
                   style={
                     Object {
                       "background": "none",
@@ -38806,11 +38640,11 @@ exports[`Snapshots VideoPost square image 1`] = `
                 >
                   <button
                     disabled={undefined}
-                    onBlur={[Function]}
+                    onBlur={undefined}
                     onClick={[Function]}
-                    onFocus={[Function]}
-                    onMouseEnter={[Function]}
-                    onMouseLeave={[Function]}
+                    onFocus={undefined}
+                    onMouseEnter={undefined}
+                    onMouseLeave={undefined}
                     style={
                       Object {
                         "background": "none",
@@ -38859,11 +38693,11 @@ exports[`Snapshots VideoPost square image 1`] = `
               >
                 <button
                   disabled={undefined}
-                  onBlur={[Function]}
+                  onBlur={undefined}
                   onClick={[Function]}
-                  onFocus={[Function]}
-                  onMouseEnter={[Function]}
-                  onMouseLeave={[Function]}
+                  onFocus={undefined}
+                  onMouseEnter={undefined}
+                  onMouseLeave={undefined}
                   style={
                     Object {
                       "background": "none",
@@ -38914,11 +38748,11 @@ exports[`Snapshots VideoPost square image 1`] = `
                 />
                 <button
                   disabled={undefined}
-                  onBlur={[Function]}
+                  onBlur={undefined}
                   onClick={undefined}
-                  onFocus={[Function]}
-                  onMouseEnter={[Function]}
-                  onMouseLeave={[Function]}
+                  onFocus={undefined}
+                  onMouseEnter={undefined}
+                  onMouseLeave={undefined}
                   style={
                     Object {
                       "background": "none",
@@ -39242,11 +39076,11 @@ exports[`Snapshots VideoPost tall image 1`] = `
                 >
                   <button
                     disabled={undefined}
-                    onBlur={[Function]}
+                    onBlur={undefined}
                     onClick={[Function]}
-                    onFocus={[Function]}
-                    onMouseEnter={[Function]}
-                    onMouseLeave={[Function]}
+                    onFocus={undefined}
+                    onMouseEnter={undefined}
+                    onMouseLeave={undefined}
                     style={
                       Object {
                         "background": "none",
@@ -39295,11 +39129,11 @@ exports[`Snapshots VideoPost tall image 1`] = `
               >
                 <button
                   disabled={undefined}
-                  onBlur={[Function]}
+                  onBlur={undefined}
                   onClick={[Function]}
-                  onFocus={[Function]}
-                  onMouseEnter={[Function]}
-                  onMouseLeave={[Function]}
+                  onFocus={undefined}
+                  onMouseEnter={undefined}
+                  onMouseLeave={undefined}
                   style={
                     Object {
                       "background": "none",
@@ -39350,11 +39184,11 @@ exports[`Snapshots VideoPost tall image 1`] = `
                 />
                 <button
                   disabled={undefined}
-                  onBlur={[Function]}
+                  onBlur={undefined}
                   onClick={undefined}
-                  onFocus={[Function]}
-                  onMouseEnter={[Function]}
-                  onMouseLeave={[Function]}
+                  onFocus={undefined}
+                  onMouseEnter={undefined}
+                  onMouseLeave={undefined}
                   style={
                     Object {
                       "background": "none",
@@ -39678,11 +39512,11 @@ exports[`Snapshots VideoPost wide image 1`] = `
                 >
                   <button
                     disabled={undefined}
-                    onBlur={[Function]}
+                    onBlur={undefined}
                     onClick={[Function]}
-                    onFocus={[Function]}
-                    onMouseEnter={[Function]}
-                    onMouseLeave={[Function]}
+                    onFocus={undefined}
+                    onMouseEnter={undefined}
+                    onMouseLeave={undefined}
                     style={
                       Object {
                         "background": "none",
@@ -39731,11 +39565,11 @@ exports[`Snapshots VideoPost wide image 1`] = `
               >
                 <button
                   disabled={undefined}
-                  onBlur={[Function]}
+                  onBlur={undefined}
                   onClick={[Function]}
-                  onFocus={[Function]}
-                  onMouseEnter={[Function]}
-                  onMouseLeave={[Function]}
+                  onFocus={undefined}
+                  onMouseEnter={undefined}
+                  onMouseLeave={undefined}
                   style={
                     Object {
                       "background": "none",
@@ -39786,11 +39620,11 @@ exports[`Snapshots VideoPost wide image 1`] = `
                 />
                 <button
                   disabled={undefined}
-                  onBlur={[Function]}
+                  onBlur={undefined}
                   onClick={undefined}
-                  onFocus={[Function]}
-                  onMouseEnter={[Function]}
-                  onMouseLeave={[Function]}
+                  onFocus={undefined}
+                  onMouseEnter={undefined}
+                  onMouseLeave={undefined}
                   style={
                     Object {
                       "background": "none",
