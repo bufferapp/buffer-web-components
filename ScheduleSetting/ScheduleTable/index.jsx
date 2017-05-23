@@ -1,11 +1,22 @@
 import React, { PropTypes } from 'react';
-import style from './style.css';
+import {
+  borderWidth,
+  borderRadius,
+} from '@bufferapp/components/style/border';
+import { mystic } from '@bufferapp/components/style/color';
 import ScheduleTableColumn from './ScheduleTableColumn';
+
+const tableStyle = {
+  border: `${borderWidth} solid ${mystic}`,
+  borderRadius,
+  display: 'flex',
+  overflow: 'hidden',
+};
 
 const ScheduleTable = ({
   day,
 }) => (
-  <div className={style.table}>
+  <div style={tableStyle}>
     {
       day.map(({
         dayName,
