@@ -1,14 +1,18 @@
 import React, { PropTypes } from 'react';
-import {
-  Text,
-} from '@bufferapp/components';
-import style from './style.css';
+import { borderWidth } from '@bufferapp/components/style/border';
+import { mystic } from '@bufferapp/components/style/color';
+import { Text } from '@bufferapp/components';
+
+const headerStyle = {
+  borderBottom: `${borderWidth} solid ${mystic}`,
+  padding: '0.5rem',
+};
 
 const ScheduleTableHeader = ({
   dayName,
   postingTimesTotal,
 }) => (
-  <div className={style.header}>
+  <div style={headerStyle}>
     <Text color={'outerSpace'} size={'small'} weight={'bold'}>{dayName}</Text><br />
     <Text size={'small'}>{postingTimesTotal} Posting Times</Text>
   </div>
