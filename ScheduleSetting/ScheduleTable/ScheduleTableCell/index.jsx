@@ -7,19 +7,19 @@ import {
 } from '@bufferapp/components/style/color';
 
 const cellStyle = {
-  paddingTop: '0.5rem',
   paddingBottom: '0.5rem',
+  paddingTop: '0.5rem',
 };
 
 const cellHoverStyle = {
-  paddingTop: '0.5rem',
-  paddingBottom: '0.5rem',
   backgroundColor: mystic,
+  paddingBottom: '0.5rem',
+  paddingTop: '0.5rem',
 };
 
 const ScheduleTableCell = ({
-  time,
   isHover,
+  time,
 }) => {
   if (isHover) {
     return (
@@ -41,8 +41,8 @@ ScheduleTableCell.defaultProps = {
 };
 
 ScheduleTableCell.propTypes = {
-  time: PropTypes.string.isRequired,
   isHover: PropTypes.bool,
+  time: PropTypes.string.isRequired,
 };
 
 export default ScheduleTableCell;
