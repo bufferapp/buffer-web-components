@@ -1,14 +1,22 @@
 import React, { PropTypes } from 'react';
-import style from './style.css';
-import ScheduleTableHeader from '../ScheduleTableHeader';
+import { borderWidth } from '@bufferapp/components/style/border';
+import { mystic } from '@bufferapp/components/style/color';
 import ScheduleTableCell from '../ScheduleTableCell';
+import ScheduleTableHeader from '../ScheduleTableHeader';
+
+const columnStyle = {
+  borderRight: `${borderWidth} solid ${mystic}`,
+  flexGrow: '1',
+  marginRight: '-1px',
+  textAlign: 'center',
+};
 
 const ScheduleTableColumn = ({
   dayName,
   postingTimesTotal,
   times,
 }) => (
-  <div className={style.column}>
+  <div style={columnStyle}>
     <ScheduleTableHeader
       dayName={dayName}
       postingTimesTotal={postingTimesTotal}
