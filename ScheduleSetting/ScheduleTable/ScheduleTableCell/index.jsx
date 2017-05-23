@@ -2,7 +2,20 @@ import React, { PropTypes } from 'react';
 import {
   Text,
 } from '@bufferapp/components';
-import style from './style.css';
+import {
+  mystic,
+} from '@bufferapp/components/style/color';
+
+const cellStyle = {
+  paddingTop: '0.5rem',
+  paddingBottom: '0.5rem',
+};
+
+const cellHoverStyle = {
+  paddingTop: '0.5rem',
+  paddingBottom: '0.5rem',
+  backgroundColor: mystic,
+};
 
 const ScheduleTableCell = ({
   time,
@@ -10,14 +23,14 @@ const ScheduleTableCell = ({
 }) => {
   if (isHover) {
     return (
-      <div className={style.cellHover}>
+      <div style={cellHoverStyle}>
         <Text size={'small'}>{time}</Text>
       </div>
     );
   }
 
   return (
-    <div className={style.cell}>
+    <div style={cellStyle}>
       <Text size={'small'}>{time}</Text>
     </div>
   );
