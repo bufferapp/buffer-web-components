@@ -1,17 +1,20 @@
 import React, { PropTypes } from 'react';
-import {
-  Button,
-  Text,
-} from '@bufferapp/components';
-import style from './style.css';
+import HoverableText from '../../../HoverableText';
+import HoverableButton from '../../../HoverableButton';
+
+const postButtonDeleteStyle = {
+  marginLeft: '0.5rem',
+};
+
+/* eslint-disable react/prop-types */
 
 const renderConfirmDelete = ({
   onCancelConfirmClick,
 }) =>
-  <span className={style['post-cancel-delete']}>
-    <Button onClick={onCancelConfirmClick} noStyle>
-      <Text size={'small'}>Cancel</Text>
-    </Button>
+  <span style={postButtonDeleteStyle}>
+    <HoverableButton onClick={onCancelConfirmClick} noStyle>
+      <HoverableText size={'small'}>Cancel</HoverableText>
+    </HoverableButton>
   </span>;
 
 
@@ -20,13 +23,18 @@ const renderDeleteButton = ({
   onDeleteConfirmClick,
   onDeleteClick,
 }) =>
-  <span className={style['post-button-delete']}>
-    <Button onClick={isConfirmingDelete ? onDeleteConfirmClick : onDeleteClick} noStyle>
-      <Text size={'small'} color={isConfirmingDelete ? 'red' : undefined}>
+  <span style={postButtonDeleteStyle}>
+    <HoverableButton onClick={isConfirmingDelete ? onDeleteConfirmClick : onDeleteClick} noStyle>
+      <HoverableText
+        color={isConfirmingDelete ? 'torchRed' : undefined}
+        size={'small'}
+      >
         {isConfirmingDelete ? 'Confirm' : 'Delete'}
-      </Text>
-    </Button>
+      </HoverableText>
+    </HoverableButton>
   </span>;
+
+/* eslint-enable react/prop-types */
 
 const PostFooterDelete = ({
   isConfirmingDelete,
