@@ -1,10 +1,6 @@
 import React, { PropTypes } from 'react';
-import {
-  Text,
-} from '@bufferapp/components';
-import {
-  mystic,
-} from '@bufferapp/components/style/color';
+import { mystic } from '@bufferapp/components/style/color';
+import { Text } from '@bufferapp/components';
 
 const cellStyle = {
   paddingBottom: '0.5rem',

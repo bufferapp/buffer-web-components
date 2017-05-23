@@ -1,8 +1,8 @@
 import React, { PropTypes } from 'react';
 import { borderWidth } from '@bufferapp/components/style/border';
 import { mystic } from '@bufferapp/components/style/color';
-import ScheduleTableCell from '../ScheduleTableCell';
 import ScheduleTableHeader from '../ScheduleTableHeader';
+import ScheduleTableCell from '../ScheduleTableCell';
 
 const columnStyle = {
   borderRight: `${borderWidth} solid ${mystic}`,
