@@ -6,9 +6,6 @@ import ScheduleTable from './index';
 const times = [
   '09:21',
   '11:55',
-  '14:12',
-  '16:25',
-  '20:10',
 ];
 
 const days = [
