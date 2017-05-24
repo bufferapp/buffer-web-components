@@ -1,4 +1,5 @@
-import React, { PropTypes } from 'react';
+import React from 'react';
+import PropTypes from 'prop-types';
 import { boxShadowLevelOne } from '@bufferapp/components/style/dropShadow';
 import { Text } from '@bufferapp/components';
 import { calculateStyles } from '@bufferapp/components/lib/utils';

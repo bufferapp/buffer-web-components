@@ -76,6 +76,7 @@
   },
   "dependencies": {
     "@bufferapp/components": "0.5.2",
+    "prop-types": "^15.5.10",
     "redux-form": "6.6.3"
   }
 }
