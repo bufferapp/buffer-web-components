@@ -13,13 +13,12 @@ const columnStyle = {
 
 const ScheduleTableColumn = ({
   dayName,
-  postingTimesTotal,
   times,
 }) => (
   <div style={columnStyle}>
     <ScheduleTableHeader
       dayName={dayName}
-      postingTimesTotal={postingTimesTotal}
+      postingTimesTotal={times.length}
     />
     {
       times.map(individualTime => <ScheduleTableCell time={individualTime} />)
@@ -29,7 +28,6 @@ const ScheduleTableColumn = ({
 
 ScheduleTableColumn.propTypes = {
   dayName: PropTypes.string.isRequired,
-  postingTimesTotal: PropTypes.number.isRequired,
   times: PropTypes.arrayOf(PropTypes.string).isRequired,
 };
 
