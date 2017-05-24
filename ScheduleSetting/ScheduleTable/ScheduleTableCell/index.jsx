@@ -1,7 +1,11 @@
 import React from 'react';
 import PropTypes from 'prop-types';
 import { boxShadowLevelOne } from '@bufferapp/components/style/dropShadow';
-import { Text } from '@bufferapp/components';
+import {
+  Button,
+  CloseIcon,
+  Text,
+} from '@bufferapp/components';
 import { calculateStyles } from '@bufferapp/components/lib/utils';
 import PseudoClassComponent from '@bufferapp/components/PseudoClassComponent';
 
@@ -13,8 +17,11 @@ const ScheduleTableCellStateless = ({
 }) => {
   const style = calculateStyles({
     default: {
-      paddingBottom: '0.5rem',
+      display: 'flex',
       paddingTop: '0.5rem',
+      paddingBottom: '0.5rem',
+      alignItems: 'center',
+      justifyContent: 'center',
     },
     hovered: {
       boxShadow: boxShadowLevelOne,
@@ -22,6 +29,30 @@ const ScheduleTableCellStateless = ({
   }, {
     hovered,
   });
+
+  const buttonStyle = calculateStyles({
+    default: {
+      display: 'flex',
+      marginRight: '0.5rem',
+    },
+  });
+
+  if (hovered) {
+    return (
+      <div
+        onMouseEnter={onMouseEnter}
+        onMouseLeave={onMouseLeave}
+        style={style}
+      >
+        <div style={buttonStyle}>
+          <Button icon>
+            <CloseIcon />
+          </Button>
+        </div>
+        <Text size={'small'}>{children}</Text>
+      </div>
+    );
+  }
 
   return (
     <div
