@@ -22,7 +22,12 @@ const ScheduleTableColumn = ({
       postingTimesTotal={times.length}
     />
     {
-      times.map(individualTime => <ScheduleTableCell time={individualTime} />)
+      times.map(time =>
+        <div key={time}>
+          <ScheduleTableCell>
+            {time}
+          </ScheduleTableCell>
+        </div>)
     }
   </div>
 );
