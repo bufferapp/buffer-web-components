@@ -81,11 +81,10 @@ const renderEdit = ({
 const renderIcon = ({ isPastDue, scheduledAt }) => {
   if (isPastDue) {
     return (<WarningIcon color={'torchRed'} />);
-  }
-
-  if (scheduledAt) {
+  } else if (scheduledAt) {
     return (<ClockIcon />);
   }
+  return null;
 };
 
 const renderMoveToDrafts = ({
