@@ -8,6 +8,8 @@ const times = [
   '11:55',
 ];
 
+const timesEmpty = [];
+
 const days = [
   {
     dayName: 'Monday',
@@ -46,8 +48,49 @@ const days = [
   },
 ];
 
+const withEmptyDays = [
+  {
+    dayName: 'Monday',
+    postingTimesTotal: timesEmpty.length,
+    times: timesEmpty,
+  },
+  {
+    dayName: 'Tuesday',
+    postingTimesTotal: timesEmpty.length,
+    times: timesEmpty,
+  },
+  {
+    dayName: 'Wednesday',
+    postingTimesTotal: timesEmpty.length,
+    times: timesEmpty,
+  },
+  {
+    dayName: 'Thursday',
+    postingTimesTotal: timesEmpty.length,
+    times: timesEmpty,
+  },
+  {
+    dayName: 'Friday',
+    postingTimesTotal: timesEmpty.length,
+    times: timesEmpty,
+  },
+  {
+    dayName: 'Saturday',
+    postingTimesTotal: timesEmpty.length,
+    times: timesEmpty,
+  },
+  {
+    dayName: 'Sunday',
+    postingTimesTotal: timesEmpty.length,
+    times: timesEmpty,
+  },
+];
+
 storiesOf('ScheduleTable')
   .addDecorator(checkA11y)
   .add('default', () => (
     <ScheduleTable day={days} />
+  ))
+  .add('withEmptyDays', () => (
+    <ScheduleTable day={withEmptyDays} />
   ));
