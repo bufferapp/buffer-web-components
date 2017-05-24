@@ -10,7 +10,6 @@ const tableStyle = {
   border: `${borderWidth} solid ${mystic}`,
   borderRadius,
   display: 'flex',
-  overflow: 'hidden',
 };
 
 const ScheduleTable = ({
