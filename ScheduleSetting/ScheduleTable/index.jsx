@@ -13,6 +13,11 @@ const tableStyle = {
   display: 'flex',
 };
 
+const tableColumnWrapper = {
+  display: 'flex',
+  flexGrow: '1',
+};
+
 const ScheduleTable = ({
   day,
 }) => (
@@ -23,22 +28,26 @@ const ScheduleTable = ({
         postingTimesTotal,
         times,
       }) =>
-        <ScheduleTableColumn
-          dayName={dayName}
-          postingTimesTotal={postingTimesTotal}
-          times={times}
-        />,
+        <div key={dayName} style={tableColumnWrapper}>
+          <ScheduleTableColumn
+            dayName={dayName}
+            postingTimesTotal={postingTimesTotal}
+            times={times}
+          />
+        </div>,
       )
     }
   </div>
 );
 
 ScheduleTable.propTypes = {
-  day: PropTypes.shape({
-    dayName: PropTypes.string,
-    postingTimesTotal: PropTypes.number,
-    times: PropTypes.arrayOf(PropTypes.string),
-  }).isRequired,
+  day: PropTypes.arrayOf(
+    PropTypes.shape({
+      dayName: PropTypes.string,
+      postingTimesTotal: PropTypes.number,
+      times: PropTypes.arrayOf(PropTypes.string),
+    }),
+  ).isRequired,
 };
 
 export default ScheduleTable;
