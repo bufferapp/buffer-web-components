@@ -11,5 +11,7 @@ const time = '09:21';
 storiesOf('ScheduleTableCell')
   .addDecorator(checkA11y)
   .add('default', () => (
-    <ScheduleTableCell time={time} />
+    <ScheduleTableCell>
+      {time}
+    </ScheduleTableCell>
   ));

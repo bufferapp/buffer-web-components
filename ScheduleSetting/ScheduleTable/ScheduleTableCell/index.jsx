@@ -6,10 +6,10 @@ import { calculateStyles } from '@bufferapp/components/lib/utils';
 import PseudoClassComponent from '@bufferapp/components/PseudoClassComponent';
 
 const ScheduleTableCellStateless = ({
+  children,
   hovered,
   onMouseEnter,
   onMouseLeave,
-  time,
 }) => {
   const style = calculateStyles({
     default: {
@@ -29,7 +29,7 @@ const ScheduleTableCellStateless = ({
       onMouseLeave={onMouseLeave}
       style={style}
     >
-      <Text size={'small'}>{time}</Text>
+      <Text size={'small'}>{children}</Text>
     </div>
   );
 };
@@ -41,10 +41,10 @@ ScheduleTableCellStateless.defaultProps = {
 };
 
 ScheduleTableCellStateless.propTypes = {
+  children: PropTypes.string.isRequired,
   hovered: PropTypes.bool,
   onMouseEnter: PropTypes.func,
   onMouseLeave: PropTypes.func,
-  time: PropTypes.string.isRequired,
 };
 
 class ScheduleTableCell extends PseudoClassComponent {
