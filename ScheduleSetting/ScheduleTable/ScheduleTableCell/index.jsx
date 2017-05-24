@@ -1,44 +1,76 @@
 import React, { PropTypes } from 'react';
-import { mystic } from '@bufferapp/components/style/color';
+import { boxShadowLevelOne } from '@bufferapp/components/style/dropShadow';
 import { Text } from '@bufferapp/components';
+import { calculateStyles } from '@bufferapp/components/lib/utils';
+import PseudoClassComponent from '@bufferapp/components/PseudoClassComponent';
 
-const cellStyle = {
-  paddingBottom: '0.5rem',
-  paddingTop: '0.5rem',
-};
-
-const cellHoverStyle = {
-  backgroundColor: mystic,
-  paddingBottom: '0.5rem',
-  paddingTop: '0.5rem',
-};
-
-const ScheduleTableCell = ({
-  isHover,
+const ScheduleTableCellStateless = ({
+  hovered,
+  onMouseEnter,
+  onMouseLeave,
   time,
 }) => {
-  if (isHover) {
-    return (
-      <div style={cellHoverStyle}>
-        <Text size={'small'}>{time}</Text>
-      </div>
-    );
-  }
+  const style = calculateStyles({
+    default: {
+      paddingBottom: '0.5rem',
+      paddingTop: '0.5rem',
+    },
+    hovered: {
+      boxShadow: boxShadowLevelOne,
+    },
+  }, {
+    hovered,
+  });
 
   return (
-    <div style={cellStyle}>
+    <div
+      onMouseEnter={onMouseEnter}
+      onMouseLeave={onMouseLeave}
+      style={style}
+    >
       <Text size={'small'}>{time}</Text>
     </div>
   );
 };
 
-ScheduleTableCell.defaultProps = {
-  isHover: false,
+ScheduleTableCellStateless.defaultProps = {
+  hovered: false,
+  onMouseEnter: undefined,
+  onMouseLeave: undefined,
 };
 
-ScheduleTableCell.propTypes = {
-  isHover: PropTypes.bool,
+ScheduleTableCellStateless.propTypes = {
+  hovered: PropTypes.bool,
+  onMouseEnter: PropTypes.func,
+  onMouseLeave: PropTypes.func,
   time: PropTypes.string.isRequired,
 };
+
+class ScheduleTableCell extends PseudoClassComponent {
+  render() {
+    const { children, ...rest } = this.props;
+    let hoveredChildren = children;
+    // string as children isn't clonable
+    if (React.isValidElement(children)) {
+      hoveredChildren = React.cloneElement(
+        children,
+        { hovered: this.state.hovered },
+      );
+    }
+    return (
+      <ScheduleTableCellStateless
+        {...rest}
+        hovered={this.state.hovered}
+        focused={this.state.focused}
+        onMouseEnter={() => this.handleMouseEnter()}
+        onMouseLeave={() => this.handleMouseLeave()}
+        onFocus={() => this.handleFocus()}
+        onBlur={() => this.handleBlur()}
+      >
+        {hoveredChildren}
+      </ScheduleTableCellStateless>
+    );
+  }
+}
 
 export default ScheduleTableCell;
