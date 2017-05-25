@@ -1,13 +1,38 @@
 import React from 'react';
-import { storiesOf } from '@kadira/storybook';
+import {
+  action,
+  storiesOf,
+} from '@kadira/storybook';
 import { checkA11y } from 'storybook-addon-a11y';
 import ScheduleTableColumn from './index';
 
 const dayName = 'Monday';
 const times = [
-  '09:21',
-  '11:55',
+  {
+    value: {
+      hours: 9,
+      minutes: 41,
+    },
+    onChange: action('on-change'),
+  },
+  {
+    value: {
+      hours: 19,
+      minutes: 0,
+    },
+    onChange: action('on-change'),
+  },
 ];
+const timesSingle = [
+  {
+    value: {
+      hours: 9,
+      minutes: 41,
+    },
+    onChange: action('on-change'),
+  },
+];
+
 const timesEmpty = [];
 
 storiesOf('ScheduleTableColumn')
@@ -18,7 +43,13 @@ storiesOf('ScheduleTableColumn')
       times={times}
     />
   ))
-  .add('withoutTimes', () => (
+  .add('with a single time', () => (
+    <ScheduleTableColumn
+      dayName={dayName}
+      times={timesSingle}
+    />
+  ))
+  .add('without times', () => (
     <ScheduleTableColumn
       dayName={dayName}
       times={timesEmpty}
