@@ -45,7 +45,18 @@ ScheduleTable.propTypes = {
     PropTypes.shape({
       dayName: PropTypes.string,
       postingTimesTotal: PropTypes.number,
-      times: PropTypes.arrayOf(PropTypes.string),
+      times: PropTypes.arrayOf(
+        PropTypes.shape({
+          value: PropTypes.oneOfType([
+            PropTypes.shape({
+              hours: PropTypes.number.isRequired,
+              minutes: PropTypes.number.isRequired,
+            }),
+            PropTypes.string,
+          ]),
+          onChange: PropTypes.func.isRequired,
+        }).isRequired,
+      ).isRequired,
     }),
   ).isRequired,
 };

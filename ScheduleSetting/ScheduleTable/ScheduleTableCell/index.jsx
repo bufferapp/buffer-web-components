@@ -17,11 +17,12 @@ const ScheduleTableCellStateless = ({
 }) => {
   const style = calculateStyles({
     default: {
-      display: 'flex',
-      paddingTop: '0.5rem',
-      paddingBottom: '0.5rem',
       alignItems: 'center',
+      display: 'flex',
       justifyContent: 'center',
+      paddingBottom: '0.5rem',
+      paddingTop: '0.5rem',
+      position: 'relative',
     },
     hovered: {
       boxShadow: boxShadowLevelOne,
@@ -33,7 +34,8 @@ const ScheduleTableCellStateless = ({
   const buttonStyle = calculateStyles({
     default: {
       display: 'flex',
-      marginRight: '0.5rem',
+      left: '0.5rem',
+      position: 'absolute',
     },
   });
 

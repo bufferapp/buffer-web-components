@@ -1,11 +1,36 @@
 import React from 'react';
-import { storiesOf } from '@kadira/storybook';
+import {
+  action,
+  storiesOf,
+} from '@kadira/storybook';
 import { checkA11y } from 'storybook-addon-a11y';
 import ScheduleTable from './index';
 
 const times = [
-  '09:21',
-  '11:55',
+  {
+    value: {
+      hours: 9,
+      minutes: 41,
+    },
+    onChange: action('on-change'),
+  },
+  {
+    value: {
+      hours: 19,
+      minutes: 0,
+    },
+    onChange: action('on-change'),
+  },
+];
+
+const timesSingle = [
+  {
+    value: {
+      hours: 9,
+      minutes: 41,
+    },
+    onChange: action('on-change'),
+  },
 ];
 
 const timesEmpty = [];
@@ -48,7 +73,45 @@ const days = [
   },
 ];
 
-const withEmptyDays = [
+const withSingleTime = [
+  {
+    dayName: 'Monday',
+    postingTimesTotal: timesSingle.length,
+    times: timesSingle,
+  },
+  {
+    dayName: 'Tuesday',
+    postingTimesTotal: timesSingle.length,
+    times: timesSingle,
+  },
+  {
+    dayName: 'Wednesday',
+    postingTimesTotal: timesSingle.length,
+    times: timesSingle,
+  },
+  {
+    dayName: 'Thursday',
+    postingTimesTotal: timesSingle.length,
+    times: timesSingle,
+  },
+  {
+    dayName: 'Friday',
+    postingTimesTotal: timesSingle.length,
+    times: timesSingle,
+  },
+  {
+    dayName: 'Saturday',
+    postingTimesTotal: timesSingle.length,
+    times: timesSingle,
+  },
+  {
+    dayName: 'Sunday',
+    postingTimesTotal: timesSingle.length,
+    times: timesSingle,
+  },
+];
+
+const withoutTimes = [
   {
     dayName: 'Monday',
     postingTimesTotal: timesEmpty.length,
@@ -86,11 +149,55 @@ const withEmptyDays = [
   },
 ];
 
+const someWithoutTimes = [
+  {
+    dayName: 'Monday',
+    postingTimesTotal: times.length,
+    times,
+  },
+  {
+    dayName: 'Tuesday',
+    postingTimesTotal: times.length,
+    times,
+  },
+  {
+    dayName: 'Wednesday',
+    postingTimesTotal: times.length,
+    times,
+  },
+  {
+    dayName: 'Thursday',
+    postingTimesTotal: times.length,
+    times,
+  },
+  {
+    dayName: 'Friday',
+    postingTimesTotal: times.length,
+    times,
+  },
+  {
+    dayName: 'Saturday',
+    postingTimesTotal: timesEmpty.length,
+    times: timesEmpty,
+  },
+  {
+    dayName: 'Sunday',
+    postingTimesTotal: timesEmpty.length,
+    times: timesEmpty,
+  },
+];
+
 storiesOf('ScheduleTable')
   .addDecorator(checkA11y)
   .add('default', () => (
     <ScheduleTable day={days} />
   ))
-  .add('withEmptyDays', () => (
-    <ScheduleTable day={withEmptyDays} />
+  .add('with a single time', () => (
+    <ScheduleTable day={withSingleTime} />
+  ))
+  .add('without any times', () => (
+    <ScheduleTable day={withoutTimes} />
+  ))
+  .add('some days without times', () => (
+    <ScheduleTable day={someWithoutTimes} />
   ));
