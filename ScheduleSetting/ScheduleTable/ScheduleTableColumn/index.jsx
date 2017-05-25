@@ -8,6 +8,7 @@ import ScheduleTableCell from '../ScheduleTableCell';
 const columnStyle = {
   borderRight: `${borderWidth} solid ${mystic}`,
   flexGrow: '1',
+  minHeight: '8.6875rem',
   textAlign: 'center',
 };
 
@@ -16,6 +17,7 @@ const columnNoTimesStyle = {
   borderRight: `${borderWidth} solid ${mystic}`,
   color: geyser,
   flexGrow: '1',
+  minHeight: '8.6875rem',
   textAlign: 'center',
 };
 
@@ -31,12 +33,7 @@ const ScheduleTableColumn = ({
           postingTimesTotal={times.length}
         />
         {
-          times.map(time =>
-            <div key={time}>
-              <ScheduleTableCell>
-                {time}
-              </ScheduleTableCell>
-            </div>)
+          times.map((time, index) => <ScheduleTableCell input={time} key={index} />)
         }
       </div>
     );
@@ -48,12 +45,7 @@ const ScheduleTableColumn = ({
         postingTimesTotal={times.length}
       />
       {
-        times.map(time =>
-          <div key={time}>
-            <ScheduleTableCell>
-              {time}
-            </ScheduleTableCell>
-          </div>)
+        times.map((time, index) => <ScheduleTableCell input={time} key={index} />)
       }
     </div>
   );
@@ -61,7 +53,18 @@ const ScheduleTableColumn = ({
 
 ScheduleTableColumn.propTypes = {
   dayName: PropTypes.string.isRequired,
-  times: PropTypes.arrayOf(PropTypes.string).isRequired,
+  times: PropTypes.arrayOf(
+    PropTypes.shape({
+      value: PropTypes.oneOfType([
+        PropTypes.shape({
+          hours: PropTypes.number.isRequired,
+          minutes: PropTypes.number.isRequired,
+        }),
+        PropTypes.string,
+      ]),
+      onChange: PropTypes.func.isRequired,
+    }).isRequired,
+  ).isRequired,
 };
 
 export default ScheduleTableColumn;
