@@ -6,7 +6,7 @@ import { Text } from '@bufferapp/components';
 
 const headerStyle = {
   borderBottom: `${borderWidth} solid ${mystic}`,
-  padding: '0.5rem',
+  padding: '0.25rem',
 };
 
 const ScheduleTableHeader = ({
