@@ -33,7 +33,7 @@ const ScheduleTableColumn = ({
           postingTimesTotal={times.length}
         />
         {
-          times.map((time, index) => <ScheduleTableCell input={time} key={index} />)
+          times.map((time, index) => <ScheduleTableCell time={time} key={index} />)
         }
       </div>
     );
@@ -45,7 +45,7 @@ const ScheduleTableColumn = ({
         postingTimesTotal={times.length}
       />
       {
-        times.map((time, index) => <ScheduleTableCell input={time} key={index} />)
+        times.map((time, index) => <ScheduleTableCell time={time} key={index} />)
       }
     </div>
   );
