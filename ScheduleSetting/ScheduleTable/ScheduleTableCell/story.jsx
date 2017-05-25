@@ -8,9 +8,10 @@ import ScheduleTableCell from './index';
 
 const time = {
   value: {
-    hours: 16,
-    minutes: 33,
+    hours: 9,
+    minutes: 41,
   },
+  onChange: action('on-change'),
 };
 
 storiesOf('ScheduleTableCell')
