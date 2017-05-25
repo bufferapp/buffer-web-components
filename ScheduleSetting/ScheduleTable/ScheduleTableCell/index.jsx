@@ -4,14 +4,14 @@ import { boxShadowLevelOne } from '@bufferapp/components/style/dropShadow';
 import {
   Button,
   CloseIcon,
-  Text,
+  InputTime,
 } from '@bufferapp/components';
 import { calculateStyles } from '@bufferapp/components/lib/utils';
 import PseudoClassComponent from '@bufferapp/components/PseudoClassComponent';
 
 const ScheduleTableCellStateless = ({
-  children,
   hovered,
+  input,
   onMouseEnter,
   onMouseLeave,
 }) => {
@@ -49,7 +49,7 @@ const ScheduleTableCellStateless = ({
             <CloseIcon />
           </Button>
         </div>
-        <Text size={'small'}>{children}</Text>
+        <InputTime input={input} />
       </div>
     );
   }
@@ -60,7 +60,7 @@ const ScheduleTableCellStateless = ({
       onMouseLeave={onMouseLeave}
       style={style}
     >
-      <Text size={'small'}>{children}</Text>
+      <InputTime input={input} />
     </div>
   );
 };
@@ -72,8 +72,17 @@ ScheduleTableCellStateless.defaultProps = {
 };
 
 ScheduleTableCellStateless.propTypes = {
-  children: PropTypes.string.isRequired,
   hovered: PropTypes.bool,
+  input: PropTypes.shape({
+    value: PropTypes.oneOfType([
+      PropTypes.shape({
+        hours: PropTypes.number.isRequired,
+        minutes: PropTypes.number.isRequired,
+      }),
+      PropTypes.string,
+    ]),
+    onChange: PropTypes.func.isRequired,
+  }).isRequired,
   onMouseEnter: PropTypes.func,
   onMouseLeave: PropTypes.func,
 };
