@@ -45,7 +45,10 @@ const TableCellContents = ({
           <CloseIcon />
         </Button>
       </div> : null }
-      <InputTime input={time} />
+      <InputTime
+        input={time}
+        noStyle
+      />
     </div>
   );
 };
