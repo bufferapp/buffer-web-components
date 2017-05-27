@@ -44,6 +44,7 @@ class TableCell extends PseudoClassComponent {
   render() {
     const { children, ...rest } = this.props;
     let hoveredChildren = children;
+
     // string as children isn't clonable
     if (React.isValidElement(children)) {
       hoveredChildren = React.cloneElement(
@@ -51,6 +52,7 @@ class TableCell extends PseudoClassComponent {
         { hovered: this.state.hovered },
       );
     }
+
     return (
       <TableCellStateless
         {...rest}
