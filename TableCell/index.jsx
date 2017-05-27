@@ -1,5 +1,6 @@
 import React from 'react';
 import PropTypes from 'prop-types';
+import { calculateStyles } from '@bufferapp/components/lib/utils';
 import PseudoClassComponent from '@bufferapp/components/PseudoClassComponent';
 
 const TableCellStateless = ({
@@ -7,14 +8,23 @@ const TableCellStateless = ({
   hovered,
   onMouseEnter,
   onMouseLeave,
-}) => (
-  <div
-    onMouseEnter={onMouseEnter}
-    onMouseLeave={onMouseLeave}
-  >
-    {children}
-  </div>
+}) => {
+  const style = calculateStyles({
+    default: {},
+    hovered: {},
+  }, {
+    hovered,
+  });
+  return (
+    <div
+      onMouseEnter={onMouseEnter}
+      onMouseLeave={onMouseLeave}
+      style={style}
+    >
+      {children}
+    </div>
   );
+};
 
 TableCellStateless.defaultProps = {
   children: '',
@@ -45,11 +55,8 @@ class TableCell extends PseudoClassComponent {
       <TableCellStateless
         {...rest}
         hovered={this.state.hovered}
-        focused={this.state.focused}
         onMouseEnter={() => this.handleMouseEnter()}
         onMouseLeave={() => this.handleMouseLeave()}
-        onFocus={() => this.handleFocus()}
-        onBlur={() => this.handleBlur()}
       >
         {hoveredChildren}
       </TableCellStateless>
