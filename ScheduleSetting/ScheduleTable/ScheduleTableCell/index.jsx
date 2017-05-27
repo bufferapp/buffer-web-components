@@ -40,11 +40,15 @@ const TableCellContents = ({
 
   return (
     <div style={style}>
-      { hovered ? <div style={buttonStyle}>
-        <Button noStyle>
-          <CloseIcon />
-        </Button>
-      </div> : null }
+      { hovered ?
+        <div style={buttonStyle}>
+          <Button noStyle>
+            <CloseIcon />
+          </Button>
+        </div>
+        :
+        null
+      }
       <InputTime
         input={time}
         noStyle
