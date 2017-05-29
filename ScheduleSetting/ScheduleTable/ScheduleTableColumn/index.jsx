@@ -25,21 +25,8 @@ const ScheduleTableColumn = ({
   dayName,
   times,
 }) => {
-  if (times.length === 0) {
-    return (
-      <div style={columnNoTimesStyle}>
-        <ScheduleTableHeader
-          dayName={dayName}
-          postingTimesTotal={times.length}
-        />
-        {
-          times.map((time, index) => <ScheduleTableCell time={time} key={index} />)
-        }
-      </div>
-    );
-  }
   return (
-    <div style={columnStyle}>
+    <div style={(times.length === 0) ? columnNoTimesStyle : columnStyle}>
       <ScheduleTableHeader
         dayName={dayName}
         postingTimesTotal={times.length}
