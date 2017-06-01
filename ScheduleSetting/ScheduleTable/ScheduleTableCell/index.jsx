@@ -11,6 +11,7 @@ import TableCell from '../../../TableCell';
 
 /* eslint-disable react/prop-types */
 const TableCellContents = ({
+  disabled,
   hovered,
   select24Hours,
   time,
@@ -39,6 +40,42 @@ const TableCellContents = ({
     },
   });
 
+  const renderInputTime = () => {
+    if (disabled && select24Hours) {
+      return (
+        <InputTime
+          disabled
+          input={time}
+          noStyle
+          select24Hours
+        />
+      );
+    } else if (!disabled && select24Hours) {
+      return (
+        <InputTime
+          input={time}
+          noStyle
+          select24Hours
+        />
+      );
+    } else if (disabled && !select24Hours) {
+      return (
+        <InputTime
+          disabled
+          input={time}
+          noStyle
+        />
+      );
+    } else if (!disabled && !select24Hours) {
+      return (
+        <InputTime
+          input={time}
+          noStyle
+        />
+      );
+    }
+  };
+
   return (
     <div style={style}>
       { hovered ?
@@ -50,33 +87,29 @@ const TableCellContents = ({
         :
         null
       }
-      { select24Hours ?
-        <InputTime
-          input={time}
-          noStyle
-          select24Hours
-        />
-        :
-        <InputTime
-          input={time}
-          noStyle
-        />
-      }
+      {renderInputTime()}
     </div>
   );
 };
 /* eslint-enable react/prop-types */
 
 const ScheduleTableCell = ({
+  disabled,
   select24Hours,
   time,
 }) => (
   <TableCell>
-    <TableCellContents select24Hours={select24Hours} time={time} />
+    <TableCellContents disabled={disabled} select24Hours={select24Hours} time={time} />
   </TableCell>
   );
 
+ScheduleTableCell.defaultProps = {
+  disabled: false,
+  select24Hours: false,
+};
+
 ScheduleTableCell.propTypes = {
+  disabled: PropTypes.bool.isRequired,
   select24Hours: PropTypes.bool.isRequired,
   time: PropTypes.shape({
     value: PropTypes.oneOfType([
