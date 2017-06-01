@@ -40,18 +40,28 @@ storiesOf('ScheduleTableColumn')
   .add('default', () => (
     <ScheduleTableColumn
       dayName={dayName}
+      select24Hours
+      times={times}
+    />
+  ))
+  .add('12-hour time setting', () => (
+    <ScheduleTableColumn
+      dayName={dayName}
+      select24Hours={false}
       times={times}
     />
   ))
   .add('with a single time', () => (
     <ScheduleTableColumn
       dayName={dayName}
+      select24Hours
       times={timesSingle}
     />
   ))
   .add('without times', () => (
     <ScheduleTableColumn
       dayName={dayName}
+      select24Hours
       times={timesEmpty}
     />
   ));

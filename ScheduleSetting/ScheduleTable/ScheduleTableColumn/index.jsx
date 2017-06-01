@@ -23,23 +23,29 @@ const columnNoTimesStyle = {
 
 const ScheduleTableColumn = ({
   dayName,
+  select24Hours,
   times,
-}) => {
-  return (
-    <div style={(times.length === 0) ? columnNoTimesStyle : columnStyle}>
-      <ScheduleTableHeader
-        dayName={dayName}
-        postingTimesTotal={times.length}
-      />
-      {
-        times.map((time, index) => <ScheduleTableCell time={time} key={index} />)
-      }
-    </div>
+}) => (
+  <div style={(times.length === 0) ? columnNoTimesStyle : columnStyle}>
+    <ScheduleTableHeader
+      dayName={dayName}
+      postingTimesTotal={times.length}
+    />
+    {
+      times.map((time, index) =>
+        <ScheduleTableCell
+          key={index}
+          select24Hours={select24Hours}
+          time={time}
+        />,
+      )
+    }
+  </div>
   );
-};
 
 ScheduleTableColumn.propTypes = {
   dayName: PropTypes.string.isRequired,
+  select24Hours: PropTypes.bool.isRequired,
   times: PropTypes.arrayOf(
     PropTypes.shape({
       value: PropTypes.oneOfType([
