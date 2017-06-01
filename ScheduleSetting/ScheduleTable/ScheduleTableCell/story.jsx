@@ -17,8 +17,14 @@ const time = {
 storiesOf('ScheduleTableCell')
   .addDecorator(checkA11y)
   .add('default', () => (
+    <ScheduleTableCell time={time} />
+  ))
+  .add('disabled', () => (
+    <ScheduleTableCell disabled time={time} />
+  ))
+  .add('24-hour time setting', () => (
     <ScheduleTableCell select24Hours time={time} />
   ))
-  .add('select24Hours is false', () => (
-    <ScheduleTableCell select24Hours={false} time={time} />
+  .add('24-hour time setting, disabled', () => (
+    <ScheduleTableCell disabled select24Hours time={time} />
   ));
