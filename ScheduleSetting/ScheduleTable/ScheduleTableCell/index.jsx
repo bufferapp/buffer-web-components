@@ -12,6 +12,7 @@ import TableCell from '../../../TableCell';
 /* eslint-disable react/prop-types */
 const TableCellContents = ({
   hovered,
+  select24Hours,
   time,
 }) => {
   const style = calculateStyles({
@@ -49,22 +50,34 @@ const TableCellContents = ({
         :
         null
       }
-      <InputTime
-        input={time}
-        noStyle
-      />
+      { select24Hours ?
+        <InputTime
+          input={time}
+          noStyle
+          select24Hours
+        />
+        :
+        <InputTime
+          input={time}
+          noStyle
+        />
+      }
     </div>
   );
 };
 /* eslint-enable react/prop-types */
 
-const ScheduleTableCell = ({ time }) => (
+const ScheduleTableCell = ({
+  select24Hours,
+  time,
+}) => (
   <TableCell>
-    <TableCellContents time={time} />
+    <TableCellContents select24Hours={select24Hours} time={time} />
   </TableCell>
   );
 
 ScheduleTableCell.propTypes = {
+  select24Hours: PropTypes.bool.isRequired,
   time: PropTypes.shape({
     value: PropTypes.oneOfType([
       PropTypes.shape({
