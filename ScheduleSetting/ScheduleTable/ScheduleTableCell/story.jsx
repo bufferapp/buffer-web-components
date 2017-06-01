@@ -8,7 +8,7 @@ import ScheduleTableCell from './index';
 
 const time = {
   value: {
-    hours: 9,
+    hours: 19,
     minutes: 41,
   },
   onChange: action('on-change'),
@@ -17,5 +17,8 @@ const time = {
 storiesOf('ScheduleTableCell')
   .addDecorator(checkA11y)
   .add('default', () => (
-    <ScheduleTableCell time={time} />
+    <ScheduleTableCell select24Hours time={time} />
+  ))
+  .add('select24Hours is false', () => (
+    <ScheduleTableCell select24Hours={false} time={time} />
   ));
