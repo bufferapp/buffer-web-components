@@ -190,14 +190,32 @@ const someWithoutTimes = [
 storiesOf('ScheduleTable')
   .addDecorator(checkA11y)
   .add('default', () => (
-    <ScheduleTable day={days} />
+    <ScheduleTable
+      day={days}
+      select24Hours
+    />
+  ))
+  .add('12-hour time setting', () => (
+    <ScheduleTable
+      day={days}
+      select24Hours={false}
+    />
   ))
   .add('with a single time', () => (
-    <ScheduleTable day={withSingleTime} />
+    <ScheduleTable
+      day={withSingleTime}
+      select24Hours
+    />
   ))
   .add('without any times', () => (
-    <ScheduleTable day={withoutTimes} />
+    <ScheduleTable
+      day={withoutTimes}
+      select24Hours
+    />
   ))
   .add('some days without times', () => (
-    <ScheduleTable day={someWithoutTimes} />
+    <ScheduleTable
+      day={someWithoutTimes}
+      select24Hours
+    />
   ));

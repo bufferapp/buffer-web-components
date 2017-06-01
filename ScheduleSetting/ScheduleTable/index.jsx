@@ -20,6 +20,7 @@ const tableColumnWrapper = {
 
 const ScheduleTable = ({
   day,
+  select24Hours,
 }) => (
   <div style={tableStyle}>
     {
@@ -32,6 +33,7 @@ const ScheduleTable = ({
           <ScheduleTableColumn
             dayName={dayName}
             postingTimesTotal={postingTimesTotal}
+            select24Hours={select24Hours}
             times={times}
           />
         </div>,
@@ -59,6 +61,7 @@ ScheduleTable.propTypes = {
       ).isRequired,
     }),
   ).isRequired,
+  select24Hours: PropTypes.bool.isRequired,
 };
 
 export default ScheduleTable;
