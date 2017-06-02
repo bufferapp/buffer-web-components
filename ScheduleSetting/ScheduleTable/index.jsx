@@ -13,7 +13,7 @@ const tableStyle = {
   display: 'flex',
 };
 
-const tableColumnWrapper = {
+const tableColumnWrapperStyle = {
   display: 'flex',
   flexGrow: '1',
 };
@@ -30,7 +30,7 @@ const ScheduleTable = ({
         postingTimesTotal,
         times,
       }) =>
-        <div key={dayName} style={tableColumnWrapper}>
+        <div key={dayName} style={tableColumnWrapperStyle}>
           <ScheduleTableColumn
             dayName={dayName}
             disabled={disabled}
