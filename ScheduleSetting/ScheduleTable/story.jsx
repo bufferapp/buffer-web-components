@@ -73,7 +73,7 @@ const days = [
   },
 ];
 
-const withSingleTime = [
+const singleTime = [
   {
     dayName: 'Monday',
     postingTimesTotal: timesSingle.length,
@@ -111,7 +111,7 @@ const withSingleTime = [
   },
 ];
 
-const withoutTimes = [
+const noTimes = [
   {
     dayName: 'Monday',
     postingTimesTotal: timesEmpty.length,
@@ -149,7 +149,7 @@ const withoutTimes = [
   },
 ];
 
-const someWithoutTimes = [
+const partialTimes = [
   {
     dayName: 'Monday',
     postingTimesTotal: times.length,
@@ -192,30 +192,40 @@ storiesOf('ScheduleTable')
   .add('default', () => (
     <ScheduleTable
       day={days}
-      select24Hours
     />
   ))
-  .add('12-hour time setting', () => (
+  .add('disabled', () => (
     <ScheduleTable
       day={days}
-      select24Hours={false}
+      disabled
     />
   ))
-  .add('with a single time', () => (
+  .add('24-hour time setting', () => (
     <ScheduleTable
-      day={withSingleTime}
+      day={days}
       select24Hours
     />
   ))
-  .add('without any times', () => (
+  .add('24-hour time setting, disabled', () => (
     <ScheduleTable
-      day={withoutTimes}
+      day={days}
+      disabled
       select24Hours
+    />
+  ))
+  .add('single time', () => (
+    <ScheduleTable
+      day={singleTime}
+    />
+  ))
+  .add('no times', () => (
+    <ScheduleTable
+      day={noTimes}
     />
   ))
   .add('some days without times', () => (
     <ScheduleTable
-      day={someWithoutTimes}
+      day={partialTimes}
       select24Hours
     />
   ));
