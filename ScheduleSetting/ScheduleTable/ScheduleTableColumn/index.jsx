@@ -23,6 +23,7 @@ const columnNoTimesStyle = {
 
 const ScheduleTableColumn = ({
   dayName,
+  disabled,
   select24Hours,
   times,
 }) => (
@@ -34,6 +35,7 @@ const ScheduleTableColumn = ({
     {
       times.map((time, index) =>
         <ScheduleTableCell
+          disabled={disabled}
           key={index}
           select24Hours={select24Hours}
           time={time}
@@ -43,8 +45,14 @@ const ScheduleTableColumn = ({
   </div>
   );
 
+ScheduleTableColumn.defaultProps = {
+  disabled: false,
+  select24Hours: false,
+};
+
 ScheduleTableColumn.propTypes = {
   dayName: PropTypes.string.isRequired,
+  disabled: PropTypes.bool.isRequired,
   select24Hours: PropTypes.bool.isRequired,
   times: PropTypes.arrayOf(
     PropTypes.shape({
