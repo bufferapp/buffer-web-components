@@ -20,6 +20,7 @@ const tableColumnWrapper = {
 
 const ScheduleTable = ({
   day,
+  disabled,
   select24Hours,
 }) => (
   <div style={tableStyle}>
@@ -32,6 +33,7 @@ const ScheduleTable = ({
         <div key={dayName} style={tableColumnWrapper}>
           <ScheduleTableColumn
             dayName={dayName}
+            disabled={disabled}
             postingTimesTotal={postingTimesTotal}
             select24Hours={select24Hours}
             times={times}
@@ -41,6 +43,11 @@ const ScheduleTable = ({
     }
   </div>
 );
+
+ScheduleTable.defaultProps = {
+  disabled: false,
+  select24Hours: false,
+};
 
 ScheduleTable.propTypes = {
   day: PropTypes.arrayOf(
@@ -61,6 +68,7 @@ ScheduleTable.propTypes = {
       ).isRequired,
     }),
   ).isRequired,
+  disabled: PropTypes.bool.isRequired,
   select24Hours: PropTypes.bool.isRequired,
 };
 
