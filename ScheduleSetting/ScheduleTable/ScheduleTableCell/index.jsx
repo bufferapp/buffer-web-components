@@ -121,16 +121,16 @@ const TableCellContents = ({
         />
       </div>
     );
-  } else if (!disabled && !hovered && !select24Hours) {
-    return (
-      <div style={style}>
-        <InputTime
-          input={time}
-          noStyle
-        />
-      </div>
-    );
   }
+
+  return (
+    <div style={style}>
+      <InputTime
+        input={time}
+        noStyle
+      />
+    </div>
+  );
 };
 /* eslint-enable react/prop-types */
 
