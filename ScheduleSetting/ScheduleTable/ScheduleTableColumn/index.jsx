@@ -8,7 +8,7 @@ import ScheduleTableCell from '../ScheduleTableCell';
 const columnStyle = {
   borderRight: `${borderWidth} solid ${mystic}`,
   flexGrow: '1',
-  minHeight: '7.1875rem',
+  minHeight: '6.6875rem',
   textAlign: 'center',
 };
 
