@@ -4,6 +4,7 @@ import { borderWidth } from '@bufferapp/components/style/border';
 import {
   mystic,
   outerSpace,
+  shuttleGray,
 } from '@bufferapp/components/style/color';
 import {
   fontFamily,
@@ -13,6 +14,7 @@ import {
 
 const headerStyle = {
   borderBottom: `${borderWidth} solid ${mystic}`,
+  color: shuttleGray,
   fontFamily,
   fontSize: fontSizeSmall,
   padding: '0.25rem',
