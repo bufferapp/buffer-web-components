@@ -40,56 +40,97 @@ const TableCellContents = ({
     },
   });
 
-  const renderInputTime = () => {
-    if (disabled && select24Hours) {
-      return (
+  if (disabled && hovered && select24Hours) {
+    return (
+      <div style={style}>
         <InputTime
           disabled
           input={time}
           noStyle
           select24Hours
         />
-      );
-    } else if (!disabled && select24Hours) {
-      return (
-        <InputTime
-          input={time}
-          noStyle
-          select24Hours
-        />
-      );
-    } else if (disabled && !select24Hours) {
-      return (
+      </div>
+    );
+  } else if (disabled && !hovered && select24Hours) {
+    return (
+      <div style={style}>
         <InputTime
           disabled
           input={time}
           noStyle
+          select24Hours
         />
-      );
-    } else if (!disabled && !select24Hours) {
-      return (
-        <InputTime
-          input={time}
-          noStyle
-        />
-      );
-    }
-  };
-
-  return (
-    <div style={style}>
-      { hovered ?
+      </div>
+    );
+  } else if (!disabled && hovered && select24Hours) {
+    return (
+      <div style={style}>
         <div style={buttonStyle}>
           <Button noStyle>
             <CloseIcon />
           </Button>
         </div>
-        :
-        null
-      }
-      {renderInputTime()}
-    </div>
-  );
+        <InputTime
+          input={time}
+          noStyle
+          select24Hours
+        />
+      </div>
+    );
+  } else if (!disabled && !hovered && select24Hours) {
+    return (
+      <div style={style}>
+        <InputTime
+          input={time}
+          noStyle
+          select24Hours
+        />
+      </div>
+    );
+  } else if (disabled && hovered && !select24Hours) {
+    return (
+      <div style={style}>
+        <InputTime
+          disabled
+          input={time}
+          noStyle
+        />
+      </div>
+    );
+  } else if (disabled && !hovered && !select24Hours) {
+    return (
+      <div style={style}>
+        <InputTime
+          disabled
+          input={time}
+          noStyle
+        />
+      </div>
+    );
+  } else if (!disabled && hovered && !select24Hours) {
+    return (
+      <div style={style}>
+        <div style={buttonStyle}>
+          <Button noStyle>
+            <CloseIcon />
+          </Button>
+        </div>
+        <InputTime
+          input={time}
+          noStyle
+        />
+      </div>
+    );
+  } else if (!disabled && !hovered && !select24Hours) {
+    return (
+      <div style={style}>
+        <InputTime
+          input={time}
+          noStyle
+        />
+      </div>
+    );
+  }
 };
 /* eslint-enable react/prop-types */
 
