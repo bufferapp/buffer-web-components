@@ -4,42 +4,35 @@ import { borderWidth } from '@bufferapp/components/style/border';
 import {
   mystic,
   outerSpace,
-  shuttleGray,
 } from '@bufferapp/components/style/color';
 import {
   fontFamily,
   fontSizeSmall,
-  fontWeightBold,
+  fontWeight,
 } from '@bufferapp/components/style/font';
+
+const collectiveHeight = '2.75rem';
 
 const headerStyle = {
   borderBottom: `${borderWidth} solid ${mystic}`,
-  color: shuttleGray,
-  fontFamily,
-  fontSize: fontSizeSmall,
-  padding: '0.25rem',
-};
-
-const headerDayNameStyle = {
   color: outerSpace,
   fontFamily,
   fontSize: fontSizeSmall,
-  fontWeight: fontWeightBold,
+  fontWeight,
+  height: collectiveHeight,
+  lineHeight: collectiveHeight,
 };
 
 const ScheduleTableHeader = ({
   dayName,
-  postingTimesTotal,
 }) => (
   <div style={headerStyle}>
-    <span style={headerDayNameStyle}>{dayName}</span><br />
-    {postingTimesTotal} Posting Times
+    {dayName}
   </div>
 );
 
 ScheduleTableHeader.propTypes = {
   dayName: PropTypes.string.isRequired,
-  postingTimesTotal: PropTypes.number.isRequired,
 };
 
 export default ScheduleTableHeader;
