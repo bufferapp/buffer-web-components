@@ -8,19 +8,24 @@ import ScheduleTableCell from '../ScheduleTableCell';
 const columnHeight = '6.8125rem';
 
 const columnStyle = {
-  borderRight: `${borderWidth} solid ${mystic}`,
-  flexGrow: '1',
   minHeight: columnHeight,
   textAlign: 'center',
+  borderRight: `${borderWidth} solid ${mystic}`,
+  flexGrow: '1',
 };
 
 const columnNoTimesStyle = {
+  minHeight: columnHeight,
+  color: geyser,
+  textAlign: 'center',
   backgroundColor: aquaHaze,
   borderRight: `${borderWidth} solid ${mystic}`,
-  color: geyser,
   flexGrow: '1',
-  minHeight: columnHeight,
-  textAlign: 'center',
+};
+
+const columnWrapperStyle = {
+  paddingTop: '0.5rem',
+  paddingBottom: '0.5rem',
 };
 
 const ScheduleTableColumn = ({
@@ -34,16 +39,18 @@ const ScheduleTableColumn = ({
       dayName={dayName}
       postingTimesTotal={times.length}
     />
-    {
-      times.map((time, index) =>
-        <ScheduleTableCell
-          disabled={disabled}
-          key={index}
-          select24Hours={select24Hours}
-          time={time}
-        />,
-      )
-    }
+    <div style={columnWrapperStyle}>
+      {
+        times.map((time, index) =>
+          <ScheduleTableCell
+            disabled={disabled}
+            key={index}
+            select24Hours={select24Hours}
+            time={time}
+          />,
+        )
+      }
+    </div>
   </div>
   );
 
