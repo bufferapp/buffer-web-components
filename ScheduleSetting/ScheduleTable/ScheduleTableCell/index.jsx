@@ -5,7 +5,6 @@ import {
   CloseIcon,
   InputTime,
 } from '@bufferapp/components';
-import { boxShadowLevelOne } from '@bufferapp/components/style/dropShadow';
 import { calculateStyles } from '@bufferapp/components/lib/utils';
 import TableCell from '../../../TableCell';
 
@@ -16,26 +15,23 @@ const TableCellContents = ({
   select24Hours,
   time,
 }) => {
+  const cellHeight = '2rem';
+
   const style = calculateStyles({
     default: {
       alignItems: 'center',
       display: 'flex',
+      height: cellHeight,
       justifyContent: 'center',
-      paddingBottom: '0.5rem',
-      paddingTop: '0.5rem',
+      lineHeight: cellHeight,
       position: 'relative',
     },
-    hovered: {
-      boxShadow: boxShadowLevelOne,
-    },
-  }, {
-    hovered,
   });
 
   const buttonStyle = calculateStyles({
     default: {
       display: 'flex',
-      left: '0.5rem',
+      right: '0.5rem',
       position: 'absolute',
     },
   });
