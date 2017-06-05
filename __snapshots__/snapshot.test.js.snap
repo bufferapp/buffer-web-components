@@ -48175,8 +48175,8 @@ exports[`Snapshots ScheduleTable default 1`] = `
                   onChange={[Function]}
                   style={
                     Object {
-                      "-moz-appearance": "none",
-                      "-webkit-appearance": "none",
+                      "MozAppearance": "none",
+                      "WebkitAppearance": "none",
                       "background": "transparent",
                       "border": 0,
                       "display": "inline-flex",
@@ -48639,8 +48639,8 @@ exports[`Snapshots ScheduleTable default 1`] = `
                   onChange={[Function]}
                   style={
                     Object {
-                      "-moz-appearance": "none",
-                      "-webkit-appearance": "none",
+                      "MozAppearance": "none",
+                      "WebkitAppearance": "none",
                       "background": "transparent",
                       "border": 0,
                       "display": "inline-flex",
@@ -49148,8 +49148,8 @@ exports[`Snapshots ScheduleTable default 1`] = `
                   onChange={[Function]}
                   style={
                     Object {
-                      "-moz-appearance": "none",
-                      "-webkit-appearance": "none",
+                      "MozAppearance": "none",
+                      "WebkitAppearance": "none",
                       "background": "transparent",
                       "border": 0,
                       "display": "inline-flex",
@@ -49612,8 +49612,8 @@ exports[`Snapshots ScheduleTable default 1`] = `
                   onChange={[Function]}
                   style={
                     Object {
-                      "-moz-appearance": "none",
-                      "-webkit-appearance": "none",
+                      "MozAppearance": "none",
+                      "WebkitAppearance": "none",
                       "background": "transparent",
                       "border": 0,
                       "display": "inline-flex",
@@ -50121,8 +50121,8 @@ exports[`Snapshots ScheduleTable default 1`] = `
                   onChange={[Function]}
                   style={
                     Object {
-                      "-moz-appearance": "none",
-                      "-webkit-appearance": "none",
+                      "MozAppearance": "none",
+                      "WebkitAppearance": "none",
                       "background": "transparent",
                       "border": 0,
                       "display": "inline-flex",
@@ -50585,8 +50585,8 @@ exports[`Snapshots ScheduleTable default 1`] = `
                   onChange={[Function]}
                   style={
                     Object {
-                      "-moz-appearance": "none",
-                      "-webkit-appearance": "none",
+                      "MozAppearance": "none",
+                      "WebkitAppearance": "none",
                       "background": "transparent",
                       "border": 0,
                       "display": "inline-flex",
@@ -51094,8 +51094,8 @@ exports[`Snapshots ScheduleTable default 1`] = `
                   onChange={[Function]}
                   style={
                     Object {
-                      "-moz-appearance": "none",
-                      "-webkit-appearance": "none",
+                      "MozAppearance": "none",
+                      "WebkitAppearance": "none",
                       "background": "transparent",
                       "border": 0,
                       "display": "inline-flex",
@@ -51558,8 +51558,8 @@ exports[`Snapshots ScheduleTable default 1`] = `
                   onChange={[Function]}
                   style={
                     Object {
-                      "-moz-appearance": "none",
-                      "-webkit-appearance": "none",
+                      "MozAppearance": "none",
+                      "WebkitAppearance": "none",
                       "background": "transparent",
                       "border": 0,
                       "display": "inline-flex",
@@ -52067,8 +52067,8 @@ exports[`Snapshots ScheduleTable default 1`] = `
                   onChange={[Function]}
                   style={
                     Object {
-                      "-moz-appearance": "none",
-                      "-webkit-appearance": "none",
+                      "MozAppearance": "none",
+                      "WebkitAppearance": "none",
                       "background": "transparent",
                       "border": 0,
                       "display": "inline-flex",
@@ -52531,8 +52531,8 @@ exports[`Snapshots ScheduleTable default 1`] = `
                   onChange={[Function]}
                   style={
                     Object {
-                      "-moz-appearance": "none",
-                      "-webkit-appearance": "none",
+                      "MozAppearance": "none",
+                      "WebkitAppearance": "none",
                       "background": "transparent",
                       "border": 0,
                       "display": "inline-flex",
@@ -53040,8 +53040,8 @@ exports[`Snapshots ScheduleTable default 1`] = `
                   onChange={[Function]}
                   style={
                     Object {
-                      "-moz-appearance": "none",
-                      "-webkit-appearance": "none",
+                      "MozAppearance": "none",
+                      "WebkitAppearance": "none",
                       "background": "transparent",
                       "border": 0,
                       "display": "inline-flex",
@@ -53504,8 +53504,8 @@ exports[`Snapshots ScheduleTable default 1`] = `
                   onChange={[Function]}
                   style={
                     Object {
-                      "-moz-appearance": "none",
-                      "-webkit-appearance": "none",
+                      "MozAppearance": "none",
+                      "WebkitAppearance": "none",
                       "background": "transparent",
                       "border": 0,
                       "display": "inline-flex",
@@ -54013,8 +54013,8 @@ exports[`Snapshots ScheduleTable default 1`] = `
                   onChange={[Function]}
                   style={
                     Object {
-                      "-moz-appearance": "none",
-                      "-webkit-appearance": "none",
+                      "MozAppearance": "none",
+                      "WebkitAppearance": "none",
                       "background": "transparent",
                       "border": 0,
                       "display": "inline-flex",
@@ -54477,8 +54477,8 @@ exports[`Snapshots ScheduleTable default 1`] = `
                   onChange={[Function]}
                   style={
                     Object {
-                      "-moz-appearance": "none",
-                      "-webkit-appearance": "none",
+                      "MozAppearance": "none",
+                      "WebkitAppearance": "none",
                       "background": "transparent",
                       "border": 0,
                       "display": "inline-flex",
@@ -55002,8 +55002,8 @@ exports[`Snapshots ScheduleTable disabled 1`] = `
                   onChange={[Function]}
                   style={
                     Object {
-                      "-moz-appearance": "none",
-                      "-webkit-appearance": "none",
+                      "MozAppearance": "none",
+                      "WebkitAppearance": "none",
                       "background": "transparent",
                       "border": 0,
                       "display": "inline-flex",
@@ -55466,8 +55466,8 @@ exports[`Snapshots ScheduleTable disabled 1`] = `
                   onChange={[Function]}
                   style={
                     Object {
-                      "-moz-appearance": "none",
-                      "-webkit-appearance": "none",
+                      "MozAppearance": "none",
+                      "WebkitAppearance": "none",
                       "background": "transparent",
                       "border": 0,
                       "display": "inline-flex",
@@ -55975,8 +55975,8 @@ exports[`Snapshots ScheduleTable disabled 1`] = `
                   onChange={[Function]}
                   style={
                     Object {
-                      "-moz-appearance": "none",
-                      "-webkit-appearance": "none",
+                      "MozAppearance": "none",
+                      "WebkitAppearance": "none",
                       "background": "transparent",
                       "border": 0,
                       "display": "inline-flex",
@@ -56439,8 +56439,8 @@ exports[`Snapshots ScheduleTable disabled 1`] = `
                   onChange={[Function]}
                   style={
                     Object {
-                      "-moz-appearance": "none",
-                      "-webkit-appearance": "none",
+                      "MozAppearance": "none",
+                      "WebkitAppearance": "none",
                       "background": "transparent",
                       "border": 0,
                       "display": "inline-flex",
@@ -56948,8 +56948,8 @@ exports[`Snapshots ScheduleTable disabled 1`] = `
                   onChange={[Function]}
                   style={
                     Object {
-                      "-moz-appearance": "none",
-                      "-webkit-appearance": "none",
+                      "MozAppearance": "none",
+                      "WebkitAppearance": "none",
                       "background": "transparent",
                       "border": 0,
                       "display": "inline-flex",
@@ -57412,8 +57412,8 @@ exports[`Snapshots ScheduleTable disabled 1`] = `
                   onChange={[Function]}
                   style={
                     Object {
-                      "-moz-appearance": "none",
-                      "-webkit-appearance": "none",
+                      "MozAppearance": "none",
+                      "WebkitAppearance": "none",
                       "background": "transparent",
                       "border": 0,
                       "display": "inline-flex",
@@ -57921,8 +57921,8 @@ exports[`Snapshots ScheduleTable disabled 1`] = `
                   onChange={[Function]}
                   style={
                     Object {
-                      "-moz-appearance": "none",
-                      "-webkit-appearance": "none",
+                      "MozAppearance": "none",
+                      "WebkitAppearance": "none",
                       "background": "transparent",
                       "border": 0,
                       "display": "inline-flex",
@@ -58385,8 +58385,8 @@ exports[`Snapshots ScheduleTable disabled 1`] = `
                   onChange={[Function]}
                   style={
                     Object {
-                      "-moz-appearance": "none",
-                      "-webkit-appearance": "none",
+                      "MozAppearance": "none",
+                      "WebkitAppearance": "none",
                       "background": "transparent",
                       "border": 0,
                       "display": "inline-flex",
@@ -58894,8 +58894,8 @@ exports[`Snapshots ScheduleTable disabled 1`] = `
                   onChange={[Function]}
                   style={
                     Object {
-                      "-moz-appearance": "none",
-                      "-webkit-appearance": "none",
+                      "MozAppearance": "none",
+                      "WebkitAppearance": "none",
                       "background": "transparent",
                       "border": 0,
                       "display": "inline-flex",
@@ -59358,8 +59358,8 @@ exports[`Snapshots ScheduleTable disabled 1`] = `
                   onChange={[Function]}
                   style={
                     Object {
-                      "-moz-appearance": "none",
-                      "-webkit-appearance": "none",
+                      "MozAppearance": "none",
+                      "WebkitAppearance": "none",
                       "background": "transparent",
                       "border": 0,
                       "display": "inline-flex",
@@ -59867,8 +59867,8 @@ exports[`Snapshots ScheduleTable disabled 1`] = `
                   onChange={[Function]}
                   style={
                     Object {
-                      "-moz-appearance": "none",
-                      "-webkit-appearance": "none",
+                      "MozAppearance": "none",
+                      "WebkitAppearance": "none",
                       "background": "transparent",
                       "border": 0,
                       "display": "inline-flex",
@@ -60331,8 +60331,8 @@ exports[`Snapshots ScheduleTable disabled 1`] = `
                   onChange={[Function]}
                   style={
                     Object {
-                      "-moz-appearance": "none",
-                      "-webkit-appearance": "none",
+                      "MozAppearance": "none",
+                      "WebkitAppearance": "none",
                       "background": "transparent",
                       "border": 0,
                       "display": "inline-flex",
@@ -60840,8 +60840,8 @@ exports[`Snapshots ScheduleTable disabled 1`] = `
                   onChange={[Function]}
                   style={
                     Object {
-                      "-moz-appearance": "none",
-                      "-webkit-appearance": "none",
+                      "MozAppearance": "none",
+                      "WebkitAppearance": "none",
                       "background": "transparent",
                       "border": 0,
                       "display": "inline-flex",
@@ -61304,8 +61304,8 @@ exports[`Snapshots ScheduleTable disabled 1`] = `
                   onChange={[Function]}
                   style={
                     Object {
-                      "-moz-appearance": "none",
-                      "-webkit-appearance": "none",
+                      "MozAppearance": "none",
+                      "WebkitAppearance": "none",
                       "background": "transparent",
                       "border": 0,
                       "display": "inline-flex",
@@ -62160,8 +62160,8 @@ exports[`Snapshots ScheduleTable single time 1`] = `
                   onChange={[Function]}
                   style={
                     Object {
-                      "-moz-appearance": "none",
-                      "-webkit-appearance": "none",
+                      "MozAppearance": "none",
+                      "WebkitAppearance": "none",
                       "background": "transparent",
                       "border": 0,
                       "display": "inline-flex",
@@ -62669,8 +62669,8 @@ exports[`Snapshots ScheduleTable single time 1`] = `
                   onChange={[Function]}
                   style={
                     Object {
-                      "-moz-appearance": "none",
-                      "-webkit-appearance": "none",
+                      "MozAppearance": "none",
+                      "WebkitAppearance": "none",
                       "background": "transparent",
                       "border": 0,
                       "display": "inline-flex",
@@ -63178,8 +63178,8 @@ exports[`Snapshots ScheduleTable single time 1`] = `
                   onChange={[Function]}
                   style={
                     Object {
-                      "-moz-appearance": "none",
-                      "-webkit-appearance": "none",
+                      "MozAppearance": "none",
+                      "WebkitAppearance": "none",
                       "background": "transparent",
                       "border": 0,
                       "display": "inline-flex",
@@ -63687,8 +63687,8 @@ exports[`Snapshots ScheduleTable single time 1`] = `
                   onChange={[Function]}
                   style={
                     Object {
-                      "-moz-appearance": "none",
-                      "-webkit-appearance": "none",
+                      "MozAppearance": "none",
+                      "WebkitAppearance": "none",
                       "background": "transparent",
                       "border": 0,
                       "display": "inline-flex",
@@ -64196,8 +64196,8 @@ exports[`Snapshots ScheduleTable single time 1`] = `
                   onChange={[Function]}
                   style={
                     Object {
-                      "-moz-appearance": "none",
-                      "-webkit-appearance": "none",
+                      "MozAppearance": "none",
+                      "WebkitAppearance": "none",
                       "background": "transparent",
                       "border": 0,
                       "display": "inline-flex",
@@ -64705,8 +64705,8 @@ exports[`Snapshots ScheduleTable single time 1`] = `
                   onChange={[Function]}
                   style={
                     Object {
-                      "-moz-appearance": "none",
-                      "-webkit-appearance": "none",
+                      "MozAppearance": "none",
+                      "WebkitAppearance": "none",
                       "background": "transparent",
                       "border": 0,
                       "display": "inline-flex",
@@ -65214,8 +65214,8 @@ exports[`Snapshots ScheduleTable single time 1`] = `
                   onChange={[Function]}
                   style={
                     Object {
-                      "-moz-appearance": "none",
-                      "-webkit-appearance": "none",
+                      "MozAppearance": "none",
+                      "WebkitAppearance": "none",
                       "background": "transparent",
                       "border": 0,
                       "display": "inline-flex",
@@ -66689,8 +66689,8 @@ exports[`Snapshots ScheduleTableCell default 1`] = `
           onChange={[Function]}
           style={
             Object {
-              "-moz-appearance": "none",
-              "-webkit-appearance": "none",
+              "MozAppearance": "none",
+              "WebkitAppearance": "none",
               "background": "transparent",
               "border": 0,
               "display": "inline-flex",
@@ -67158,8 +67158,8 @@ exports[`Snapshots ScheduleTableCell disabled 1`] = `
           onChange={[Function]}
           style={
             Object {
-              "-moz-appearance": "none",
-              "-webkit-appearance": "none",
+              "MozAppearance": "none",
+              "WebkitAppearance": "none",
               "background": "transparent",
               "border": 0,
               "display": "inline-flex",
@@ -69724,8 +69724,8 @@ exports[`Snapshots ScheduleTableColumn default 1`] = `
               onChange={[Function]}
               style={
                 Object {
-                  "-moz-appearance": "none",
-                  "-webkit-appearance": "none",
+                  "MozAppearance": "none",
+                  "WebkitAppearance": "none",
                   "background": "transparent",
                   "border": 0,
                   "display": "inline-flex",
@@ -70188,8 +70188,8 @@ exports[`Snapshots ScheduleTableColumn default 1`] = `
               onChange={[Function]}
               style={
                 Object {
-                  "-moz-appearance": "none",
-                  "-webkit-appearance": "none",
+                  "MozAppearance": "none",
+                  "WebkitAppearance": "none",
                   "background": "transparent",
                   "border": 0,
                   "display": "inline-flex",
@@ -70692,8 +70692,8 @@ exports[`Snapshots ScheduleTableColumn disabled 1`] = `
               onChange={[Function]}
               style={
                 Object {
-                  "-moz-appearance": "none",
-                  "-webkit-appearance": "none",
+                  "MozAppearance": "none",
+                  "WebkitAppearance": "none",
                   "background": "transparent",
                   "border": 0,
                   "display": "inline-flex",
@@ -71156,8 +71156,8 @@ exports[`Snapshots ScheduleTableColumn disabled 1`] = `
               onChange={[Function]}
               style={
                 Object {
-                  "-moz-appearance": "none",
-                  "-webkit-appearance": "none",
+                  "MozAppearance": "none",
+                  "WebkitAppearance": "none",
                   "background": "transparent",
                   "border": 0,
                   "display": "inline-flex",
@@ -71660,8 +71660,8 @@ exports[`Snapshots ScheduleTableColumn single time 1`] = `
               onChange={[Function]}
               style={
                 Object {
-                  "-moz-appearance": "none",
-                  "-webkit-appearance": "none",
+                  "MozAppearance": "none",
+                  "WebkitAppearance": "none",
                   "background": "transparent",
                   "border": 0,
                   "display": "inline-flex",
