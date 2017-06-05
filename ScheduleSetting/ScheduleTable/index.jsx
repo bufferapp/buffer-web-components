@@ -11,11 +11,13 @@ const tableStyle = {
   border: `${borderWidth} solid ${mystic}`,
   borderRadius,
   display: 'flex',
+  overflow: 'hidden',
 };
 
 const tableColumnWrapperStyle = {
   display: 'flex',
   flexGrow: '1',
+  marginRight: '-1px',
 };
 
 const ScheduleTable = ({
