@@ -42,13 +42,23 @@ const TableCellContents = ({
   if (disabled && hovered && select24Hours) {
     return (
       <div style={style}>
-        <InputTime disabled input={time} noStyle select24Hours />
+        <InputTime
+          disabled
+          input={time}
+          noStyle
+          select24Hours
+        />
       </div>
     );
   } else if (disabled && !hovered && select24Hours) {
     return (
       <div style={style}>
-        <InputTime disabled input={time} noStyle select24Hours />
+        <InputTime
+          disabled
+          input={time}
+          noStyle
+          select24Hours
+        />
       </div>
     );
   } else if (!disabled && hovered && select24Hours) {
@@ -57,41 +67,63 @@ const TableCellContents = ({
         <div style={buttonStyle}>
           <Button noStyle><CloseSmallIcon /></Button>
         </div>
-        <InputTime input={time} noStyle select24Hours />
+        <InputTime
+          input={time}
+          noStyle
+          select24Hours
+        />
       </div>
     );
   } else if (!disabled && !hovered && select24Hours) {
     return (
       <div style={style}>
-        <InputTime input={time} noStyle select24Hours />
+        <InputTime
+          input={time}
+          noStyle
+          select24Hours
+        />
       </div>
     );
   } else if (disabled && hovered && !select24Hours) {
     return (
       <div style={style}>
-        <InputTime disabled input={time} noStyle />
+        <InputTime
+          disabled
+          input={time}
+          noStyle
+        />
       </div>
     );
   } else if (disabled && !hovered && !select24Hours) {
     return (
       <div style={style}>
-        <InputTime disabled input={time} noStyle />
+        <InputTime
+          disabled
+          input={time}
+          noStyle
+        />
       </div>
     );
   } else if (!disabled && hovered && !select24Hours) {
     return (
       <div style={style}>
         <div style={buttonStyle}>
-          <Button noStyle> <CloseSmallIcon /></Button>
+          <Button noStyle><CloseSmallIcon /></Button>
         </div>
-        <InputTime input={time} noStyle />
+        <InputTime
+          input={time}
+          noStyle
+        />
       </div>
     );
   }
 
   return (
     <div style={style}>
-      <InputTime input={time} noStyle />
+      <InputTime
+        input={time}
+        noStyle
+      />
     </div>
   );
 };
@@ -103,7 +135,11 @@ const ScheduleTableCell = ({
   time,
 }) => (
   <TableCell>
-    <TableCellContents disabled={disabled} select24Hours={select24Hours} time={time} />
+    <TableCellContents
+      disabled={disabled}
+      select24Hours={select24Hours}
+      time={time}
+    />
   </TableCell>
   );
 

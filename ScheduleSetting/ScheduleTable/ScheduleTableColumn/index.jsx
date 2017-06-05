@@ -1,7 +1,10 @@
 import React from 'react';
 import PropTypes from 'prop-types';
 import { borderWidth } from '@bufferapp/components/style/border';
-import { mystic, geyser } from '@bufferapp/components/style/color';
+import {
+  mystic,
+  geyser,
+} from '@bufferapp/components/style/color';
 import ScheduleTableHeader from '../ScheduleTableHeader';
 import ScheduleTableCell from '../ScheduleTableCell';
 
@@ -34,7 +37,10 @@ const ScheduleTableColumn = ({
   times,
 }) => (
   <div style={(times.length === 0) ? columnNoTimesStyle : columnStyle}>
-    <ScheduleTableHeader dayName={dayName} postingTimesTotal={times.length} />
+    <ScheduleTableHeader
+      dayName={dayName}
+      postingTimesTotal={times.length}
+    />
     <div style={columnWrapperStyle}>
       {
         times.map((time, index) =>
