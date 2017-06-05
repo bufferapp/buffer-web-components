@@ -18,7 +18,6 @@ const columnNoTimesStyle = {
   minHeight: columnHeight,
   color: geyser,
   textAlign: 'center',
-  backgroundColor: aquaHaze,
   borderRight: `${borderWidth} solid ${mystic}`,
   flexGrow: '1',
 };
