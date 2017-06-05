@@ -5,10 +5,12 @@ import { aquaHaze, geyser, mystic } from '@bufferapp/components/style/color';
 import ScheduleTableHeader from '../ScheduleTableHeader';
 import ScheduleTableCell from '../ScheduleTableCell';
 
+const columnHeight = '6.8125rem';
+
 const columnStyle = {
   borderRight: `${borderWidth} solid ${mystic}`,
   flexGrow: '1',
-  minHeight: '6.6875rem',
+  minHeight: columnHeight,
   textAlign: 'center',
 };
 
@@ -17,7 +19,7 @@ const columnNoTimesStyle = {
   borderRight: `${borderWidth} solid ${mystic}`,
   color: geyser,
   flexGrow: '1',
-  minHeight: '7.1875rem',
+  minHeight: columnHeight,
   textAlign: 'center',
 };
 
