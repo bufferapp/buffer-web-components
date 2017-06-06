@@ -2,7 +2,7 @@ import React from 'react';
 import PropTypes from 'prop-types';
 import {
   Button,
-  CloseSmallIcon,
+  CloseIcon,
   InputTime,
 } from '@bufferapp/components';
 import { calculateStyles } from '@bufferapp/components/lib/utils';
@@ -65,7 +65,7 @@ const TableCellContents = ({
     return (
       <div style={style}>
         <div style={buttonStyle}>
-          <Button noStyle><CloseSmallIcon /></Button>
+          <Button noStyle><CloseIcon size={'small'} /></Button>
         </div>
         <InputTime
           input={time}
@@ -108,7 +108,7 @@ const TableCellContents = ({
     return (
       <div style={style}>
         <div style={buttonStyle}>
-          <Button noStyle><CloseSmallIcon /></Button>
+          <Button noStyle><CloseIcon size={'small'} /></Button>
         </div>
         <InputTime
           input={time}
