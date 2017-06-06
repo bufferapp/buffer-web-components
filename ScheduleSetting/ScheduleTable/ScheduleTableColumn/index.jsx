@@ -8,7 +8,7 @@ import {
 import ScheduleTableHeader from '../ScheduleTableHeader';
 import ScheduleTableCell from '../ScheduleTableCell';
 
-const columnHeight = '6.8125rem';
+const columnHeight = '8rem';
 
 const columnStyle = {
   minHeight: columnHeight,
