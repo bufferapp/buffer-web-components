@@ -31,10 +31,10 @@ const TableCellContents = ({
   const buttonStyle = calculateStyles({
     default: {
       position: 'absolute',
+      top: '50%',
       right: '0.5rem',
       display: 'flex',
-      width: '0.59rem',
-      height: '0.59rem',
+      marginTop: '-0.375rem',
       textAlign: 'center',
     },
   });
