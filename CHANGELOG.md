@@ -1,5 +1,21 @@
 # Changelog
 
+## 0.1.14 (June 6, 2017)
+
+- Update `PostFooter` copy to `Please reschedule.`
+
+## 0.1.13 (June 6, 2017)
+
+- Remove `-` from post footer copy
+
+## 0.1.12 (June 5, 2017)
+
+- Update `DateTimeForm` to bring timezone display closer to time input
+
+## 0.1.11 (June 5, 2017)
+
+- Fix text padding in `PostFooter` text
+
 ## 0.1.10 (June 5, 2017)
 
 - Add `paddingTop` and `paddingBottom` styles to `ScheduleTableColumn`
