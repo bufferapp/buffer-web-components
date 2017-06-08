@@ -2602,7 +2602,7 @@ exports[`Snapshots DateTimeForm with 24 hour time selector 1`] = `
             "color": "#fff",
             "cursor": "pointer",
             "display": "inline-block",
-            "fontFamily": "\\"Open Sans\\" sans-serif",
+            "fontFamily": "\\"Open Sans\\", sans-serif",
             "fontSize": "0.8rem",
             "fontWeight": 400,
             "margin": "0",
@@ -3808,7 +3808,6 @@ exports[`Snapshots DateTimeForm with error 1`] = `
           onChange={[Function]}
           style={
             Object {
-              "display": "inline-flex",
               "marginRight": "0.25rem",
             }
           }
@@ -3850,7 +3849,7 @@ exports[`Snapshots DateTimeForm with error 1`] = `
             "color": "#fff",
             "cursor": "pointer",
             "display": "inline-block",
-            "fontFamily": "\\"Open Sans\\" sans-serif",
+            "fontFamily": "\\"Open Sans\\", sans-serif",
             "fontSize": "0.8rem",
             "fontWeight": 400,
             "margin": "0",
