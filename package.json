@@ -75,7 +75,7 @@
     "style-loader": "0.18.2"
   },
   "dependencies": {
-    "@bufferapp/components": "0.5.20",
+    "@bufferapp/components": "0.5.22",
     "prop-types": "^15.5.10",
     "redux-form": "6.7.0"
   }
