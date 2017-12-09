@@ -7,7 +7,7 @@
     "start": "start-storybook -p 9002",
     "deploy-storybook": "storybook-to-ghpages",
     "lint": "./node_modules/eslint/bin/eslint.js . --ignore-pattern coverage .storybook node_modules",
-    "test": "jest --coverage",
+    "test": "npm run lint && jest --coverage",
     "test-watch": "jest --watch",
     "test-update": "jest -u"
   },
