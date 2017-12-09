@@ -7,10 +7,10 @@ const profileName = 'Buffer Admin';
 const profileService = 'Twitter';
 const profileServiceType = 'Profile';
 const timezoneOptions = [
-  'London',
-  'New York',
-  'San Francisco',
-  'Tokyo',
+  { name: 'London', value: 'London' },
+  { name: 'New York', value: 'New York' },
+  { name: 'San Francisco', value: 'San Francisco' },
+  { name: 'Tokyo', value: 'Tokyo' },
 ];
 
 storiesOf('ScheduleSettingHeader')
