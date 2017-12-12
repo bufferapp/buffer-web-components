@@ -52,7 +52,7 @@ ScheduleSettingHeader.propTypes = {
   profileName: PropTypes.string.isRequired,
   profileService: PropTypes.string.isRequired,
   profileServiceType: PropTypes.string.isRequired,
-  timezoneOptions: PropTypes.arrayOf(PropTypes.string).isRequired,
+  timezoneOptions: PropTypes.arrayOf(PropTypes.object).isRequired,
 };
 
 export default ScheduleSettingHeader;
