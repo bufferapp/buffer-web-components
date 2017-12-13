@@ -38,7 +38,7 @@ const timesEmpty = [];
 const profileId = '12345678';
 const onPauseToggleClick = action('on-pause-toggle-click');
 
-storiesOf('ScheduleTableColumn')
+storiesOf('ScheduleTableColumn', module)
   .addDecorator(checkA11y)
   .add('default', () => (
     <ScheduleTableColumn
