@@ -11,8 +11,7 @@ it('should trigger onPauseToggleClick', () => {
       profileId={'12345678'}
     />,
   );
-  console.log('HELLO');
-  console.log(wrapper.find('button'));
+
   // click on the Turn on/off button
   wrapper
     .find('button')
