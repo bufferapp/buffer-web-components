@@ -9,7 +9,7 @@ Buffer Dashboard "Molecules" (concept from attomic design) http://bradfrost.com/
 major.minor.patch
 ```
 
-### Considered patche release
+### Considered patch release
 
 Can upgrade without changes to the codebase
 
